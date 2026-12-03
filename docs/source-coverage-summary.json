@@ -1,13 +1,13 @@
 {
   "summary": {
-    "publishedArticles": 154,
+    "publishedArticles": 202,
     "indexEntries": 3673,
-    "indexCovered": 1380,
-    "indexMissing": 2293,
-    "reviewedSupplementary": 58,
-    "reviewedSupplementaryCovered": 58,
-    "pendingSourceCandidates": 1663,
-    "pendingSourceHeadings": 63,
+    "indexCovered": 2184,
+    "indexMissing": 1489,
+    "reviewedSupplementary": 570,
+    "reviewedSupplementaryCovered": 570,
+    "pendingSourceCandidates": 1137,
+    "pendingSourceHeadings": 38,
     "fullBookComplete": false
   },
   "scope": "原书索引词头＋正文明确学习词/派生词；图示及搭配候选仍需复核。覆盖为已配置学习目标的词形对照，不等于所有词义与发音已人工验收。",
@@ -33,74 +33,74 @@
     {
       "chapter": 3,
       "indexTerms": 168,
-      "indexCovered": 62,
-      "indexMissing": 106,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 51
+      "indexCovered": 168,
+      "indexMissing": 0,
+      "reviewedNotes": 50,
+      "reviewedNotesCovered": 50,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 4,
       "indexTerms": 75,
-      "indexCovered": 18,
-      "indexMissing": 57,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 26
+      "indexCovered": 75,
+      "indexMissing": 0,
+      "reviewedNotes": 21,
+      "reviewedNotesCovered": 21,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 5,
       "indexTerms": 401,
-      "indexCovered": 69,
-      "indexMissing": 332,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 219
+      "indexCovered": 401,
+      "indexMissing": 0,
+      "reviewedNotes": 216,
+      "reviewedNotesCovered": 216,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 6,
       "indexTerms": 122,
-      "indexCovered": 63,
-      "indexMissing": 59,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 74
+      "indexCovered": 122,
+      "indexMissing": 0,
+      "reviewedNotes": 73,
+      "reviewedNotesCovered": 73,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 7,
       "indexTerms": 79,
-      "indexCovered": 58,
-      "indexMissing": 21,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 38
+      "indexCovered": 79,
+      "indexMissing": 0,
+      "reviewedNotes": 36,
+      "reviewedNotesCovered": 36,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 8,
       "indexTerms": 68,
-      "indexCovered": 60,
-      "indexMissing": 8,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 32
+      "indexCovered": 68,
+      "indexMissing": 0,
+      "reviewedNotes": 32,
+      "reviewedNotesCovered": 32,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 9,
       "indexTerms": 176,
-      "indexCovered": 60,
-      "indexMissing": 116,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 67
+      "indexCovered": 176,
+      "indexMissing": 0,
+      "reviewedNotes": 66,
+      "reviewedNotesCovered": 66,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 10,
       "indexTerms": 152,
-      "indexCovered": 47,
-      "indexMissing": 105,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 19
+      "indexCovered": 152,
+      "indexMissing": 0,
+      "reviewedNotes": 18,
+      "reviewedNotesCovered": 18,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 11,

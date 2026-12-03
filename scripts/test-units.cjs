@@ -5,7 +5,7 @@ const {IELTS_QUEST_MISSIONS:missions,IELTS_QUEST_UNITS:units,IELTS_QUEST_HIDDEN_
 assert.equal(missions.length,134);assert.equal(units.length,22);
 const ids=units.flatMap(u=>u.missionIds);assert.equal(ids.length,132);assert.equal(new Set(ids).size,132);
 assert.equal(units.reduce((sum,u)=>sum+u.baseCoverage,0),1137);
-assert.equal(units.filter(u=>u.hiddenReleased).length,3);assert.equal(units[0].hiddenReleased,true);
+assert.equal(units.filter(u=>u.hiddenReleased).length,11);assert.equal(units[0].hiddenReleased,true);
 assert.equal(articles.length,15);
 assert.deepEqual(Array.from(ctx.window.IELTS_QUEST_HIDDEN_CHAPTER2,m=>m.id),[13,14]);
 assert.deepEqual(Array.from(ctx.window.IELTS_QUEST_HIDDEN_CHAPTER2,m=>m.level),['Medium+','Hard']);
@@ -27,4 +27,4 @@ answers[a.newCoreWords[0].word]=a.newCoreWords[0].word;assert.equal(rules.grade(
 rules.recordFirst(state,a,rules.grade(a,answers));assert.equal(state.missions[a.id].bestScore,100);assert.equal(state.missions[a.id].attempts,2);
 assert.equal(JSON.stringify(Object.fromEntries(Object.entries(state.missions).filter(([id])=>!id.startsWith('ch1-hidden-')))),old,'Base Mission state must not change');
 for(const f of ['assets/unit.js','unit.html','data/additional-missions.js','data/units.js','assets/home.js']){const code=fs.readFileSync(f,'utf8');assert(!/targetQuizCount|supplementalItems|function candidates\(|slice\(0, unit|50 题/.test(code),`${f}: retired checkpoint remains`);}
-console.log('PASS: 134 Missions, original 98 IDs retained; Chapter 1, 2 and 22 released; 15 connected stories; 180 new source terms; 241 index entries partitioned; 90% gate; correction isolation; no legacy checkpoint.');
+console.log('PASS: 134 Missions, original 98 IDs retained; Chapters 1–10 and 22 released; 15 connected stories; 180 new source terms; 241 index entries partitioned; 90% gate; correction isolation; no legacy checkpoint.');

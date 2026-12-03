@@ -14,7 +14,7 @@ function setup(seed,search='?chapter=1',extra=[]){
 const base={missions:Object.fromEntries([1,2,3,4,5,6].map(id=>[id,{bestScore:94,lastScore:94,progressScore:94,completed:true,completionScore:94,completionRuleVersion:3,completionMethod:'first-submit-90-plus',attempts:3}])),words:{beach:{seen:3}},units:{'unit-ch1':{bestScore:100,completed:true,attempts:1}}};
 const locked=setup({missions:{}});assert(locked.element('hiddenToggle').disabled);assert(locked.element('articleShell').hidden);
 const bypass=setup({missions:{}},'?chapter=1&article=1');assert(bypass.element('articleShell').hidden);
-for(const chapter of [3,4,5]){const t=setup(base,`?chapter=${chapter}&article=1`);assert(t.element('hiddenToggle').disabled);assert(t.element('articleShell').hidden);assert(!t.element('articlePath').innerHTML);}
+for(const chapter of [11,12,21]){const t=setup(base,`?chapter=${chapter}&article=1`);assert(t.element('hiddenToggle').disabled);assert(t.element('articleShell').hidden);assert(!t.element('articlePath').innerHTML);}
 const chapter2base={missions:Object.fromEntries([7,8,9,10,11,12].map(id=>[id,{bestScore:94,progressScore:94,completed:true,completionMethod:'first-submit-90-plus',attempts:1}]))};
 const locked2=setup(base,'?chapter=2&article=1');assert(locked2.element('hiddenToggle').disabled);assert(!locked2.href().includes('mission.html'));
 const chapter2=setup(chapter2base,'?chapter=2');assert(!chapter2.element('hiddenToggle').disabled);const entries2=chapter2.element('articlePath').querySelectorAll('[data-index]');assert.equal(entries2.length,6);assert.equal(entries2[0].disabled,false);assert.equal(entries2[1].disabled,true);entries2[1].onclick();assert(!chapter2.href().includes('mission.html'));entries2[0].onclick();assert.equal(chapter2.href(),'mission.html?id=13');assert.deepEqual(chapter2.record(),chapter2base);
@@ -35,4 +35,41 @@ const supplement=setup(nativeDone,'?chapter=2&article=3');assert(!supplement.ele
 get('startStoryQuiz').onclick();get('storyBody').querySelectorAll('.story-input').forEach((x,i)=>{x.value=i===0?'incorrect':x.dataset.word;x.oninput();});get('submitStoryQuiz').onclick();const formal=Number(get('formalBest').textContent.replace('%',''));assert(formal>=90&&formal<100);get('storyBody').querySelectorAll('.story-input').forEach(x=>{x.value=x.dataset.word;x.oninput()});get('submitStoryQuiz').onclick();assert.equal(Number(get('formalBest').textContent.replace('%','')),formal);assert.equal(get('formalAttempts').textContent,'1');assert.equal(supplement.record().missions[13].bestScore,95);assert.equal(supplement.record().missions[14].bestScore,95);
 const lastBase={missions:Object.fromEntries([95,96,97,98,133,134].map(id=>[id,{bestScore:94,progressScore:94,completed:true,completionMethod:'first-submit-90-plus',attempts:1}]))};
 const lastChapter=setup(lastBase,'?chapter=22&article=1');assert(!lastChapter.element('hiddenToggle').disabled);assert(!lastChapter.element('articleShell').hidden);assert(lastChapter.element('courseHeading').textContent.includes('时间与变化'));const wrongBase=setup(base,'?chapter=22&article=1');assert(wrongBase.element('hiddenToggle').disabled);assert(wrongBase.element('articleShell').hidden);
-console.log('PASS actual UI controller: prerequisites, URL guard, Chapter 2 native/supplement routing and correction isolation; Chapter 22 independent gate; Chapter 3–5 blocked, study/test isolation, 92→correction100 keeps formal92/attempts1, result retained, next by click, unrelated user data preserved.');
+console.log('PASS actual UI controller: prerequisites, URL guard, Chapter 2 native/supplement routing and correction isolation; Chapter 22 independent gate; Chapters 11, 12 and 21 blocked, study/test isolation, 92→correction100 keeps formal92/attempts1, result retained, next by click, unrelated user data preserved.');
+// Exercise all 48 newly authored articles through the actual controller, not a parallel grading model.
+const catalog=setup({missions:{}}).context.window,allCourses=catalog.IELTS_QUEST_HIDDEN_COURSES;
+let tested=0;
+for(let chapter=3;chapter<=10;chapter++){
+ const baseIds=catalog.IELTS_QUEST_MISSIONS.filter(m=>m.chapter===chapter&&m.courseTrack!=='hidden').map(m=>m.id);
+ const passed={bestScore:94,lastScore:94,progressScore:94,completed:true,completionMethod:'first-submit-90-plus',attempts:2};
+ const seed={missions:Object.fromEntries(baseIds.map(id=>[id,{...passed}])),words:{retained:{seen:7}},units:{retained:{score:81}}};
+ const initial=setup(seed,`?chapter=${chapter}`);assert(!initial.element('hiddenToggle').disabled);assert.equal(initial.element('articlePath').children.length,allCourses[chapter].length);
+ const otherBase=setup(base,`?chapter=${chapter}&article=1`);assert(otherBase.element('hiddenToggle').disabled);assert(otherBase.element('articleShell').hidden);
+ for(let i=0;i<allCourses[chapter].length;i++){
+  const article=allCourses[chapter][i],trial=setup(seed,`?chapter=${chapter}&article=${i+1}`),el=trial.element;
+  assert(!el('articleShell').hidden,article.id);assert(el('articleTitle').textContent===article.title);
+  el('startStoryQuiz').onclick();let fields=el('storyBody').querySelectorAll('.story-input');
+  const words=new Set(fields.map(f=>f.dataset.word));assert.equal(words.size,article.newCoreWords.length,article.id+': obscured/overlapping target has no field');
+  const wrong=article.newCoreWords[0].word;fields.forEach(f=>{f.value=f.dataset.word===wrong?'deliberately-wrong':f.dataset.word;f.oninput();});
+  const url=trial.href();el('submitStoryQuiz').onclick();const official=Math.round((article.newCoreWords.length-1)/article.newCoreWords.length*100);
+  assert.equal(el('formalBest').textContent,`${official}%`);assert.equal(el('formalAttempts').textContent,'1');assert(!el('resultPanel').hidden);assert.equal(trial.href(),url);
+  fields=el('storyBody').querySelectorAll('.story-input');fields.forEach(f=>{f.value=f.dataset.word;f.oninput();});el('submitStoryQuiz').onclick();
+  assert.equal(el('roundScore').textContent,'100%');assert.equal(el('formalBest').textContent,`${official}%`);assert.equal(el('formalAttempts').textContent,'1');assert.equal(trial.href(),url);
+  const result=trial.record();for(const id of baseIds)assert.deepEqual(result.missions[id],seed.missions[id]);assert.deepEqual(result.words,seed.words);assert.deepEqual(result.units,seed.units);
+  // A genuine new clean round may improve the official best; assisted resubmission above did not.
+  el('newStoryRound').onclick();el('storyBody').querySelectorAll('.story-input').forEach(f=>{f.value=f.dataset.word;f.oninput();});el('submitStoryQuiz').onclick();
+  assert.equal(el('formalBest').textContent,'100%');assert.equal(el('formalAttempts').textContent,'2');
+  seed.missions[article.id]={...passed};tested++;
+ }
+}
+assert.equal(tested,48);
+console.log('PASS 48 new actual-controller article flows across Chapters 3–10: own-chapter six-Mission gate, all 1316 targets visible as quiz fields, first-score/correction isolation, results retained, fresh-round improvement, unrelated state preserved.');
+// Pronunciation request uses the word's declared accent; no real-device sound quality is claimed.
+for(const [chapter,index,word,accent] of [[3,0,'buffalo','en-US'],[4,2,'synthetic','en-GB']]){
+ const articles=allCourses[chapter],ids=catalog.IELTS_QUEST_MISSIONS.filter(a=>a.chapter===chapter&&a.courseTrack!=='hidden').map(a=>a.id),pass={bestScore:94,progressScore:94,completed:true,completionMethod:'first-submit-90-plus'};
+ const seed={missions:Object.fromEntries([...ids,...articles.slice(0,index).map(a=>a.id)].map(id=>[id,{...pass}]))};
+ const h=setup(seed,`?chapter=${chapter}&article=${index+1}`);let utterance;
+ h.context.SpeechSynthesisUtterance=function(word){this.text=word;};h.context.speechSynthesis=h.context.window.speechSynthesis={cancel(){},speak(u){utterance=u}};
+ const button=h.element('storyBody').querySelectorAll('.story-word').find(b=>b.dataset.word===word);assert(button);button.onclick();h.element('speakWord').onclick();assert.equal(utterance.lang,accent);assert.equal(utterance.text,word);
+}
+console.log('PASS hidden word accent label and en-US/en-GB speech request routing.');

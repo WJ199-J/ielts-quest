@@ -1,4 +1,4 @@
-/* Chapter 1 hidden connected stories replace the retired checkpoint page. */
+/* Chapter-specific connected stories replace the retired checkpoint page. */
 (function () {
   'use strict';
   const $=id=>document.getElementById(id);
@@ -21,8 +21,21 @@
   function drawList() {
     const enabled=chapter>=1&&chapter<=22&&articles.length>0;
     if(chapter!==1&&enabled){
-      $('courseHeading').textContent=chapter===2?'植物研究：从设计到综合论证':chapter===22?'时间与变化：检验时间记录':'本章隐藏故事';
-      $('courseIntro').textContent=chapter===2?'基础六篇后继续进阶：从森林风险与植物园设计，进入现场验证、证据分类、遗传研究和综合论证。':'基础学习后，继续通过完整故事分析时间尺度、记录先后与因果推断。';
+      const introductions={
+        2:['植物研究：从设计到综合论证','基础六篇后继续进阶：从森林风险与植物园设计，进入现场验证、证据分类、遗传研究和综合论证。'],
+        3:['动物保护：从观察到生态判断','从农场普查进入繁育、疾病、声光记录与动物通道，比较不同解释，再形成有条件的保护建议。'],
+        4:['太空探索：从信号到任务决策','从月面信号排查进入彗星成分、样本证据和考察决策，逐步分析测量误差、竞争解释与证据边界。'],
+        5:['教育与学习：从参与到证据评估','围绕一场学习展览，经历招生、学科、图书、数学、实验与调查，逐步进入评估、公平性和综合论证。'],
+        6:['科技与发明：从原型到可靠系统','围绕工坊设备试验，分析水路、测量、操作与记录，比较技术方案，并核查修复是否真正解决原问题。'],
+        7:['文化与历史：从遗迹到多元叙事','从老城参观规则进入考古证据与迁居者记录，逐步辨析解释、权力和展示边界。'],
+        8:['语言与交流：从标牌到协商','先比较文字、语音、手势与位置，再进入多语讨论和协商，检验不同沟通方式对理解的影响。'],
+        9:['媒体与休闲：从宣传到活动设计','围绕社区节庆，分析媒体、艺术、音乐、运动和旅行，逐步权衡表达、参与、安全与实际条件。'],
+        10:['材料与制造：从物品到系统核查','从储物间盘点进入接待、清洁、工坊和冷藏展示，逐步分析用途、材料、维护与责任之间的联系。'],
+        22:['时间与变化：检验时间记录','基础学习后，继续通过完整故事分析时间尺度、记录先后与因果推断。']
+      };
+      const intro=introductions[chapter]||['本章隐藏故事','通过连贯故事比较证据，逐步进入条件推理与综合判断。'];
+      $('courseHeading').textContent=intro[0];
+      $('courseIntro').textContent=intro[1];
       $('scopeNote').textContent='按原书词条及明确列出的注释补入连贯文章；已有正式成绩保持，后续文章逐篇过关解锁。';
       $('hiddenChapterLabel').textContent=`CHAPTER ${chapter} · HIDDEN STORIES`;
     }
@@ -34,7 +47,7 @@
     if($('hiddenToggle').disabled){$('hiddenToggle').checked=false;$('articlePath').hidden=true;}
     $('articlePath').innerHTML=enabled?articles.map((a,i)=>{
       const unlocked=rules.gate(state,articles,i),r=progress()[a.id]||{};
-      return `<button class="story-entry" data-index="${i}" ${unlocked?'':'disabled'}><span>${String(i+1).padStart(2,'0')}</span><span><b>${escape(a.titleZh)}</b><small>${escape(a.title)} · ${escape(a.level)} · ${a.newCoreWords.length}个新词${Number(r.attempts)?` · 正式最高${Number(r.bestScore)||0}%`:''}</small></span><span>${!unlocked?'未解锁':rules.formal(r)?'✓ 复习':'阅读'}</span></button>`;
+      return `<button class="story-entry" data-index="${i}" ${unlocked?'':'disabled'}><span>${String(i+1).padStart(2,'0')}</span><span><b>${escape(a.titleZh)}</b><small>${escape(a.title)} · ${escape(a.level)} · ${a.newCoreWords.length}个目标词/词组${Number(r.attempts)?` · 正式最高${Number(r.bestScore)||0}%`:''}</small></span><span>${!unlocked?'未解锁':rules.formal(r)?'✓ 复习':'阅读'}</span></button>`;
     }).join(''):'';
     $('articlePath').querySelectorAll('[data-index]').forEach(b=>b.onclick=()=>openArticle(Number(b.dataset.index)));
     const finished=articles.filter(a=>rules.formal(progress()[a.id])).length;
@@ -56,7 +69,9 @@
     return a.story.map(p=>`<p>${decorate(p.en,a,false)}</p>`).join('');
   }
   function decorate(text,a,quiz) {
-    const matches=window.IELTS_QUEST_VOCABULARY.matches(text,a.newCoreWords);
+    // A named derivative (e.g. understanding) takes priority over an automatic
+    // inflection of a shorter target (understand), so each configured word has a field.
+    const matches=window.IELTS_QUEST_VOCABULARY.matches(text,[...a.newCoreWords].sort((a,b)=>b.word.length-a.word.length));
     let cursor=0,html='';
     matches.forEach(m=>{
       html+=escape(text.slice(cursor,m.start));cursor=m.end;
@@ -95,8 +110,8 @@
     $('nextStory').textContent=index+1>=articles.length?'本章隐藏文章已到最后一篇':'阅读下一篇';
     $('storyBody').querySelectorAll('.story-word').forEach(b=>b.onclick=()=>{
       const item=a.newCoreWords.find(w=>w.word===b.dataset.word);feedbackWord=item;
-      $('wordDetail').innerHTML=`<b>${escape(item.word)}</b><small>${escape(item.ipa)} · ${escape(item.pos)}</small><p>${escape(item.meaning)}</p><small>原书第${item.sourcePage}页</small> <button id="speakWord" type="button">听发音</button>`;
-      $('speakWord').onclick=()=>speak(item.word);
+      $('wordDetail').innerHTML=`<b>${escape(item.word)}</b><small>${escape(item.ipa)} · ${item.ipaAccent==='en-US'?'美式':'英式'} · ${escape(item.pos)}</small><p>${escape(item.meaning)}</p><small>原书第${item.sourcePage}页</small> <button id="speakWord" type="button">听发音</button>`;
+      $('speakWord').onclick=()=>speak(item.word,item.ipaAccent);
     });
     $('storyBody').querySelectorAll('.story-input').forEach(input=>input.oninput=()=>{
       draft.answers[input.dataset.word]=input.value;
@@ -104,9 +119,9 @@
       persist();
     });
   }
-  function speak(word) {
+  function speak(word,accent='en-GB') {
     if(!('speechSynthesis' in window)){ $('saveNotice').textContent='当前浏览器不支持发音，请换用系统浏览器。';return; }
-    const utterance=new SpeechSynthesisUtterance(word);utterance.lang='en-GB';utterance.rate=.85;
+    const utterance=new SpeechSynthesisUtterance(word);utterance.lang=accent;utterance.rate=.85;
     utterance.onerror=()=>{$('saveNotice').textContent='发音暂不可用，请检查系统英语语音或稍后重试。';};
     speechSynthesis.cancel();speechSynthesis.speak(utterance);
   }

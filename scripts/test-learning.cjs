@@ -19,7 +19,7 @@ const ctx = { window: { location: { search: '?id=4' }, matchMedia: () => ({ matc
   localStorage: { getItem: k => memory.get(k) ?? null, setItem: (k, v) => memory.set(k, v) },
   URLSearchParams, URL, console, Date, Set, Map };
 vm.createContext(ctx);
-for (const file of ['data/missions.js', ...Array.from({ length: 21 }, (_, i) => `data/chapter${i + 2}.js`), 'data/additional-missions.js', 'data/review-vocabulary.js', 'assets/vocabulary-pattern.js', 'assets/quiz-session.js','assets/hidden-course.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), ctx);
+for (const file of ['data/missions.js', ...Array.from({ length: 21 }, (_, i) => `data/chapter${i + 2}.js`), 'data/additional-missions.js', 'data/hidden-supplements.js','data/review-vocabulary.js', 'assets/vocabulary-pattern.js', 'assets/quiz-session.js','assets/hidden-course.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), ctx);
 const html = fs.readFileSync(path.join(root, 'mission.html'), 'utf8');
 const inline = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)].map(m => m[1]).find(s => s.includes('function gradeQuiz'));
 new Function(inline);
@@ -101,6 +101,7 @@ memory.set('ieltsQuestV1',JSON.stringify(trackSeed));run('appState=loadAppState(
 run('currentMission=missions.find(m=>m.id===13);currentQuizWords=getAllCoreWords(currentMission).filter(w=>storyContainsWord(currentMission,w));quizSubmitted=false;quizSession={signature:quizSignature(),words:currentQuizWords.map(w=>w.word),answers:{},assisted:false}');
 inputs=run('currentQuizWords').map((word,i)=>input(word.word,i?'wrong':word.word));run('gradeQuiz()');const lowScore=run('getMissionState(13).bestScore');inputs.forEach(x=>x.value=x.dataset.word);run('resubmitAnswers()');assert.equal(run('getMissionState(13).bestScore'),lowScore);assert.equal(run('getMissionState(13).attempts'),1);assert.equal(run('canOpenMission(missions.find(m=>m.id===14))'),false,'Correction cannot unlock second hidden story');
 run('quizSubmitted=false;quizSession={signature:quizSignature(),words:currentQuizWords.map(w=>w.word),answers:{},assisted:false};gradeQuiz()');assert.equal(run('canOpenMission(missions.find(m=>m.id===14))'),true,'Clean formal pass unlocks the next story');
+run("appState.missions[14]={completed:true,bestScore:94,progressScore:94,completionMethod:'first-submit-90-plus'};currentMission=missions.find(m=>m.id===14);goToNextMission()");assert.equal(ctx.window.location.href,'unit.html?chapter=2&article=3','Manual next enters the first new supplement after the retained native stories');
 run('window.IELTS_QUEST_QUIZ_SESSIONS.save(4,{signature:"test",words:["weather"]})');
 assert.equal(run('window.IELTS_QUEST_QUIZ_SESSIONS.get(4,"other")'), null);
 memory.set('ieltsQuestAuthSession', JSON.stringify({ user: { id: 'test-user' } }));

@@ -179,7 +179,7 @@
     container.classList.remove("hidden");
     const base = chapterProgress(selectedChapter);
     const unlocked = base.total > 0 && base.completed === base.total;
-    const stories = (selectedChapter===2 ? window.IELTS_QUEST_HIDDEN_CHAPTER2 : window.IELTS_QUEST_HIDDEN_CHAPTER1) || [];
+    const stories = window.IELTS_QUEST_HIDDEN_COURSES?.[selectedChapter] || (selectedChapter===2 ? window.IELTS_QUEST_HIDDEN_CHAPTER2 : window.IELTS_QUEST_HIDDEN_CHAPTER1) || [];
     document.getElementById("unitChapterLabel").textContent = `CHAPTER ${selectedChapter} · HIDDEN STORIES`;
     const done = stories.filter(a => isFormalCompletion(missionState(a.id))).length;
     const percent = stories.length ? Math.round(stories.reduce((n,a)=>n+missionProgressScore(missionState(a.id)),0)/stories.length) : 0;

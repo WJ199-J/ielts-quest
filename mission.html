@@ -773,13 +773,14 @@
   <script src="data/chapter21.js?v=20261124-6"></script>
   <script src="data/chapter22.js?v=20261124-6"></script>
   <script src="data/additional-missions.js?v=20261124-6"></script>
+<script src="data/hidden-supplements.js?v=20261203-2"></script>
   <script src="data/review-vocabulary.js?v=20261112-1"></script>
   <script src="assets/mission-theme.js?v=20261104-2"></script>
   <script src="assets/auth-config.js?v=20261105-1"></script>
   <script src="assets/auth-client.js?v=20261105-1"></script>
   <script src="assets/cloud-progress.js?v=20261123-1"></script>
   <script src="assets/vocabulary-pattern.js?v=20261112-1"></script>
-  <script src="assets/hidden-course.js?v=20261203-1"></script>
+  <script src="assets/hidden-course.js?v=20261203-2"></script>
   <script src="assets/quiz-session.js?v=20261124-7"></script>
 
   <script>
@@ -805,7 +806,7 @@
     }
     function canOpenMission(mission) {
       if(mission.courseTrack!=='hidden') return true;
-      const hidden=navigationTrack(mission);
+      const hidden=window.IELTS_QUEST_HIDDEN_COURSES?.[mission.chapter] || navigationTrack(mission);
       return !!window.IELTS_QUEST_HIDDEN_RULES?.gate(loadAppState(),hidden,hidden.findIndex(m=>m.id===mission.id));
     }
     function guardMission(mission) {
@@ -2361,6 +2362,12 @@
         return;
       }
 
+      const hiddenCourse=window.IELTS_QUEST_HIDDEN_COURSES?.[currentMission.chapter] || [];
+      const following=hiddenCourse[hiddenCourse.findIndex(a=>a.id===currentMission.id)+1];
+      if(currentMission.courseTrack==='hidden' && following){
+        window.location.href=`unit.html?chapter=${currentMission.chapter}&article=${hiddenCourse.indexOf(following)+1}`;
+        return;
+      }
       document.getElementById("courseComplete").classList.remove("hidden");
 
       window.scrollTo({

@@ -5,7 +5,7 @@
   const rules=window.IELTS_QUEST_HIDDEN_RULES;
   const sessions=window.IELTS_QUEST_QUIZ_SESSIONS;
   const chapter=Number(new URLSearchParams(location.search).get('chapter'))||1;
-  const articles=(chapter===2?window.IELTS_QUEST_HIDDEN_CHAPTER2:window.IELTS_QUEST_HIDDEN_CHAPTER1)||[];
+  const articles=window.IELTS_QUEST_HIDDEN_COURSES?.[chapter] || (chapter===1?window.IELTS_QUEST_HIDDEN_CHAPTER1:chapter===2?window.IELTS_QUEST_HIDDEN_CHAPTER2:[])||[];
   const escape=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const read=()=>{try{return JSON.parse(localStorage.getItem('ieltsQuestV1'))||{missions:{},words:{},units:{}};}catch(_){return {missions:{},words:{},units:{}};}};
   const owner=()=>{try{return JSON.parse(localStorage.getItem('ieltsQuestAuthSession'))?.user?.id||'guest';}catch(_){return 'guest';}};
@@ -19,9 +19,15 @@
     $('saveNotice').textContent=ok?'本轮作答已保存在本设备，刷新后可继续。':'本设备保存失败，请不要关闭页面。正式成绩保存状态见下方提示。';
   }
   function drawList() {
-    const enabled=(chapter===1||chapter===2)&&articles.length>0;
-    if(chapter===2){$('courseHeading').textContent='植物研究：从风险分析到综合设计';$('courseIntro').textContent='基础六篇后继续进阶：先分析森林面临的风险，再综合设计未来植物园。两篇保留原文、题库和已有正式成绩。';$('scopeNote').textContent='原Chapter 2 Mission 7、8移入隐藏故事；不是额外增加词卡或单句测验。';$('hiddenChapterLabel').textContent='CHAPTER 2 · HIDDEN STORIES';}
-    if(!enabled){$('courseHeading').textContent=`Chapter ${chapter} 拓展尚未开放`;$('courseIntro').textContent='请先完成Chapter 1隐藏故事测试与验收。';}
+    const enabled=chapter>=1&&chapter<=22&&articles.length>0;
+    if(chapter!==1&&enabled){
+      $('courseHeading').textContent=chapter===2?'植物研究：从设计到综合论证':chapter===22?'时间与变化：检验时间记录':'本章隐藏故事';
+      $('courseIntro').textContent=chapter===2?'基础六篇后继续进阶：从森林风险与植物园设计，进入现场验证、证据分类、遗传研究和综合论证。':'基础学习后，继续通过完整故事分析时间尺度、记录先后与因果推断。';
+      $('scopeNote').textContent='按原书词条及明确列出的注释补入连贯文章；已有正式成绩保持，后续文章逐篇过关解锁。';
+      $('hiddenChapterLabel').textContent=`CHAPTER ${chapter} · HIDDEN STORIES`;
+    }
+    if(!enabled){$('courseHeading').textContent=`Chapter ${chapter} 拓展尚未开放`;$('courseIntro').textContent='本章隐藏故事正在编写与逐词核对，完成后开放。';}
+
     const base=rules.prerequisites(articles).filter(id=>rules.formal(progress()[id])).length;
     $('gateNote').textContent=enabled?`基础 Mission：${base}/6 过关。六篇正式成绩均达到90%后，可打开隐藏文章开关；随后逐篇过关解锁。`:'本章拓展文章尚未开放。旧独立单句测验已移除，请先测试Chapter 1。';
     $('hiddenToggle').disabled=!enabled||base<6;
@@ -32,12 +38,12 @@
     }).join(''):'';
     $('articlePath').querySelectorAll('[data-index]').forEach(b=>b.onclick=()=>openArticle(Number(b.dataset.index)));
     const finished=articles.filter(a=>rules.formal(progress()[a.id])).length;
-    $('hiddenProgress').textContent=enabled?`${finished}/${articles.length} 篇过关`:'等待Chapter 1验收';
+    $('hiddenProgress').textContent=enabled?`${finished}/${articles.length} 篇过关`:'本章内容尚未开放';
   }
   function openArticle(i) {
     state=read();
-    if(![1,2].includes(chapter) || !rules.gate(state,articles,i)){drawList();return;}
-    if(chapter===2){ location.href=`mission.html?id=${articles[i].id}`;return; }
+    if(!articles.length || !rules.gate(state,articles,i)){drawList();return;}
+    if(typeof articles[i].id==='number'){ location.href=`mission.html?id=${articles[i].id}`;return; }
     index=i;feedbackWord=null;const a=articles[i];draft=sessions.get(a.id,signature(a));
     $('articleTitle').textContent=a.title;
     $('articleTitleZh').textContent=`隐藏文章 ${i+1}/${articles.length} · ${a.titleZh} · ${a.level} · ${a.time}`;
@@ -158,7 +164,7 @@
     }else if(index>=0)renderArticle();
     else {
       const n=Number(new URLSearchParams(location.search).get('article'));
-      if(n>0&&[1,2].includes(chapter)&&rules.gate(state,articles,n-1)){
+      if(n>0&&articles.length>0&&rules.gate(state,articles,n-1)){
         $('hiddenToggle').checked=true;$('articlePath').hidden=false;openArticle(n-1);
       }
     }

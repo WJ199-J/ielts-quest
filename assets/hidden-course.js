@@ -5,10 +5,13 @@
     return record.completed === true && ['first-submit-90-plus','first-submit-100','user-confirmed-legacy-completion'].includes(record.completionMethod) && Number(record.progressScore || record.completionScore || record.bestScore) >= 90;
   }
   function prerequisites(articles) {
-    return Number(articles[0]?.chapter)===2 ? [7,8,9,10,11,12] : [1,2,3,4,5,6];
+    const chapter=Number(articles[0]?.chapter)||1;
+    const base=(window.IELTS_QUEST_MISSIONS||[]).filter(m=>m.chapter===chapter&&m.courseTrack!=='hidden').map(m=>m.id);
+    if(base.length===6)return base;
+    return chapter===1?[1,2,3,4,5,6]:chapter===2?[7,8,9,10,11,12]:[];
   }
   function gate(state, articles, index) {
-    if (!prerequisites(articles).every(id=>formal(state.missions?.[id]))) return false;
+    if (prerequisites(articles).length!==6 || !prerequisites(articles).every(id=>formal(state.missions?.[id]))) return false;
     return index >= 0 && index < articles.length && articles.slice(0,index).every(a=>formal(state.missions?.[a.id]));
   }
   function normalize(value) { return String(value || '').trim().toLowerCase().normalize('NFKC').replace(/[’]/g,"'").replace(/[.!?,;:]/g,'').replace(/\s+/g,' '); }

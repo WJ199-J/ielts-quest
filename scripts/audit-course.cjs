@@ -48,7 +48,7 @@ const summary = {
   unmatched: rows.flatMap(r => r.unmatched.map(word => ({ id: r.id, word }))),
   unknownReviews: rows.flatMap(r => r.unknownReviews.map(word => ({ id: r.id, word }))),
   fullPoolQuizzes: rows.filter(r => r.actualQuestions === r.candidates).length,
-  sourceCoverage: 'Printed-index coverage remains 1,352 chapter entries. After Chapter 2 relocation: 1,137 base + 180 Chapter 1 hidden + 35 Chapter 2 hidden-only entries (9 further Chapter 2 hidden entries overlap base). This is not full-book/all-meaning coverage.'
+  sourceCoverage: 'See docs/source-coverage-summary.json for current book-index and note coverage; this audit covers the retained numeric Mission registry, not string-ID supplements.'
 };
 const report = { summary, missions: rows };
 if (process.argv.includes('--write')) fs.writeFileSync(path.join(root, 'docs/course-audit.json'), JSON.stringify(report, null, 2) + '\n');

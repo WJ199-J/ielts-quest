@@ -5,7 +5,7 @@
   const totals = [241,130,168,75,401,122,79,68,176,152,113,173,134,134,149,171,117,212,121,268,417,52];
   const baseCoverage = [61,80,62,18,69,63,58,60,60,47,41,51,58,52,52,48,45,40,46,43,44,39];
   function hydrate(missions = window.IELTS_QUEST_MISSIONS || []) {
-    return titles.map(([titleZh,title],index) => Object.freeze({id:`unit-ch${index+1}`,chapter:index+1,titleZh,title,sourceItemCount:totals[index],baseCoverage:baseCoverage[index],hiddenReleased:index<=1,missionIds:missions.filter(m=>Number(m.chapter)===index+1 && m.courseTrack!=="hidden").map(m=>m.id)}));
+    return titles.map(([titleZh,title],index) => Object.freeze({id:`unit-ch${index+1}`,chapter:index+1,titleZh,title,sourceItemCount:totals[index],baseCoverage:baseCoverage[index],hiddenReleased:(window.IELTS_QUEST_HIDDEN_COURSES?.[index+1]||[]).length>0,missionIds:missions.filter(m=>Number(m.chapter)===index+1 && m.courseTrack!=="hidden").map(m=>m.id)}));
   }
   window.IELTS_QUEST_UNITS = hydrate();
   window.IELTS_QUEST_UNIT_HELPERS = Object.freeze({hydrate});

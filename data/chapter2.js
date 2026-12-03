@@ -1347,6 +1347,8 @@ const data=[
   },
   {
     "id": 13,
+    "courseTrack": "hidden",
+    "hiddenOrder": 1,
     "chapter": 2,
     "title": "When a Forest Is Under Threat",
     "titleZh": "森林受到威胁时",
@@ -1621,6 +1623,8 @@ const data=[
   },
   {
     "id": 14,
+    "courseTrack": "hidden",
+    "hiddenOrder": 2,
     "chapter": 2,
     "title": "Designing the Future Garden",
     "titleZh": "设计未来植物园",
@@ -1900,5 +1904,6 @@ const data=[
     ]
   }
 ];
+window.IELTS_QUEST_HIDDEN_CHAPTER2=data.filter(m=>m.courseTrack==="hidden").sort((a,b)=>a.hiddenOrder-b.hiddenOrder);
 window.IELTS_QUEST_MISSIONS=[...(window.IELTS_QUEST_MISSIONS||[]),...data.filter(m=>!(window.IELTS_QUEST_MISSIONS||[]).some(old=>Number(old.id)===Number(m.id)))];
 })();

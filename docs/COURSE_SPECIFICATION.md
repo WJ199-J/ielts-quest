@@ -1,15 +1,15 @@
 # IELTS Quest — Course Specification
 
-Version: 1.1 — active requirements, 2026-11-24
+Version: 1.2 — active requirements, 2026-12-03
 
 - Connected stories replace the retired isolated word cards / 50-question Unit checkpoint.
-- 134 base Missions: 6 per chapter except Chapter 2, whose 8 existing articles remain.
+- 132 base Missions: 6 per chapter. Chapter 2 original Missions 7–8 (IDs 13–14) now form its sequentially unlocked hidden track, preserving their original grading engine and scores.
 - Original numeric IDs 1–98 and their stories / progress are preserved; new IDs 99–134 add articles 5–6 to Chapters 5–22. Navigation follows chapter order rather than numeric ID order.
-- Chapter 1 has 15 separately tracked hidden follow-on investigations, progressing in five stages from its original Mission 6. Other hidden chapters remain closed pending acceptance.
+- Chapter 1 has 15 separately tracked hidden follow-on investigations, progressing in five stages from its original Mission 6. Chapter 2 has the two relocated stories, Medium+ then Hard, requiring its own six base passes; Chapter 3–22 hidden chapters remain closed pending acceptance.
 - A clean first submission of each round at >=90 passes. Progress retains the real score; corrections after answers are shown never change official best/last score, attempts or completion.
 - Keep result pages until the learner chooses an action. No automatic navigation.
 - Existing pronunciation is retained. Missing broad IPA uses declared CMU American English data or manually edited British English; the page labels American entries and requests the corresponding speech locale. Actual audio availability depends on the device.
-- The larger base-course denominator is 134. Existing earned records remain; a lower overall percentage after expansion is not deletion of those records.
+- The base-course denominator is now 132; relocated IDs 13–14 are counted only in Chapter 2 hidden progress. Existing earned records remain; a lower overall percentage after expansion is not deletion of those records.
 - Source-index coverage is distinct from completion of all book content. New articles use 216 previously uncovered chapter-specific index entries; outstanding words still require future connected stories.
 
 ---

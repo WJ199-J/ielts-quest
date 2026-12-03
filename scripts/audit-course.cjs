@@ -35,7 +35,10 @@ const rows = missions.map(m => {
 });
 const ids = missions.map(m => m.id);
 const summary = {
-  missions: rows.length, chapters: new Set(missions.map(m => m.chapter)).size,
+  missions: rows.length,
+  baseMissions: missions.filter(m=>m.courseTrack!=='hidden').length,
+  relocatedHiddenMissions: missions.filter(m=>m.courseTrack==='hidden').length,
+  chapters: new Set(missions.map(m => m.chapter)).size,
   uniqueIds: new Set(ids).size, continuousIds: ids.slice().sort((a, b) => a - b).every((id, i) => id === i + 1),
   newWordRecords: rows.reduce((n, r) => n + r.newWords, 0),
   uniqueNewWords: newWordsCount,
@@ -45,7 +48,7 @@ const summary = {
   unmatched: rows.flatMap(r => r.unmatched.map(word => ({ id: r.id, word }))),
   unknownReviews: rows.flatMap(r => r.unknownReviews.map(word => ({ id: r.id, word }))),
   fullPoolQuizzes: rows.filter(r => r.actualQuestions === r.candidates).length,
-  sourceCoverage: 'Printed-index baseline: 956 original + 216 newly integrated base-story chapter entries; Chapter 1 hidden stories add 180. This is not full-book/all-meaning coverage.'
+  sourceCoverage: 'Printed-index coverage remains 1,352 chapter entries. After Chapter 2 relocation: 1,137 base + 180 Chapter 1 hidden + 35 Chapter 2 hidden-only entries (9 further Chapter 2 hidden entries overlap base). This is not full-book/all-meaning coverage.'
 };
 const report = { summary, missions: rows };
 if (process.argv.includes('--write')) fs.writeFileSync(path.join(root, 'docs/course-audit.json'), JSON.stringify(report, null, 2) + '\n');

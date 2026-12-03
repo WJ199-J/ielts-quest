@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  const missions = Array.isArray(window.IELTS_QUEST_MISSIONS) ? window.IELTS_QUEST_MISSIONS : [];
+  const missions = (Array.isArray(window.IELTS_QUEST_MISSIONS) ? window.IELTS_QUEST_MISSIONS : []).filter(m=>m.courseTrack!=="hidden");
   const units = Array.isArray(window.IELTS_QUEST_UNITS) ? window.IELTS_QUEST_UNITS : [];
   const STORAGE_KEY = "ieltsQuestV1";
   const THEME_KEY = "ieltsQuestTheme";
@@ -179,19 +179,20 @@
     container.classList.remove("hidden");
     const base = chapterProgress(selectedChapter);
     const unlocked = base.total > 0 && base.completed === base.total;
-    const stories = window.IELTS_QUEST_HIDDEN_CHAPTER1 || [];
+    const stories = (selectedChapter===2 ? window.IELTS_QUEST_HIDDEN_CHAPTER2 : window.IELTS_QUEST_HIDDEN_CHAPTER1) || [];
+    document.getElementById("unitChapterLabel").textContent = `CHAPTER ${selectedChapter} · HIDDEN STORIES`;
     const done = stories.filter(a => isFormalCompletion(missionState(a.id))).length;
     const percent = stories.length ? Math.round(stories.reduce((n,a)=>n+missionProgressScore(missionState(a.id)),0)/stories.length) : 0;
     document.getElementById("unitItemCount").textContent = `${done}/${stories.length} 篇过关`;
     document.getElementById("unitCoverageBar").style.width = `${percent}%`;
     document.getElementById("unitCoverageBar").parentElement.setAttribute("aria-valuenow",String(percent));
     document.getElementById("unitCoverageNote").textContent = unlocked
-      ? "15篇连贯故事承载180个新增目标词。进入后打开开关，按顺序阅读与测试；正式90%过关，进度保留真实分数。"
+      ? `${stories.length}篇连贯故事按由易到难排序。进入后打开开关，逐篇正式90%过关；进度保留真实分数。`
       : `本章${base.total}篇基础Mission正式成绩均达到90%后，解锁隐藏文章。`;
     const action = document.getElementById("unitAction");
     action.textContent = unlocked ? "进入隐藏故事" : "基础Mission过关后解锁";
     action.disabled = !unlocked;
-    action.onclick = unlocked ? () => { window.location.href = "unit.html?chapter=1"; } : null;
+    action.onclick = unlocked ? () => { window.location.href = `unit.html?chapter=${selectedChapter}`; } : null;
   }
 
   function setupFilters() {

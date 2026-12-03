@@ -4,8 +4,11 @@
   function formal(record = {}) {
     return record.completed === true && ['first-submit-90-plus','first-submit-100','user-confirmed-legacy-completion'].includes(record.completionMethod) && Number(record.progressScore || record.completionScore || record.bestScore) >= 90;
   }
+  function prerequisites(articles) {
+    return Number(articles[0]?.chapter)===2 ? [7,8,9,10,11,12] : [1,2,3,4,5,6];
+  }
   function gate(state, articles, index) {
-    if (![1,2,3,4,5,6].every(id=>formal(state.missions?.[id]))) return false;
+    if (!prerequisites(articles).every(id=>formal(state.missions?.[id]))) return false;
     return index >= 0 && index < articles.length && articles.slice(0,index).every(a=>formal(state.missions?.[a.id]));
   }
   function normalize(value) { return String(value || '').trim().toLowerCase().normalize('NFKC').replace(/[’]/g,"'").replace(/[.!?,;:]/g,'').replace(/\s+/g,' '); }
@@ -31,5 +34,5 @@
     if(result.score>=90){record.completed=true;record.completionMethod='first-submit-90-plus';record.completionScore=record.bestScore;record.completedAt ||= new Date().toISOString();}
     return record;
   }
-  window.IELTS_QUEST_HIDDEN_RULES=Object.freeze({formal,gate,grade,recordFirst});
+  window.IELTS_QUEST_HIDDEN_RULES=Object.freeze({formal,prerequisites,gate,grade,recordFirst});
 })();

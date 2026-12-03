@@ -1,6 +1,8 @@
 {
   "summary": {
     "missions": 134,
+    "baseMissions": 132,
+    "relocatedHiddenMissions": 2,
     "chapters": 22,
     "uniqueIds": 134,
     "continuousIds": true,
@@ -12,7 +14,7 @@
     "unmatched": [],
     "unknownReviews": [],
     "fullPoolQuizzes": 65,
-    "sourceCoverage": "Printed-index baseline: 956 original + 216 newly integrated base-story chapter entries; Chapter 1 hidden stories add 180. This is not full-book/all-meaning coverage."
+    "sourceCoverage": "Printed-index coverage remains 1,352 chapter entries. After Chapter 2 relocation: 1,137 base + 180 Chapter 1 hidden + 35 Chapter 2 hidden-only entries (9 further Chapter 2 hidden entries overlap base). This is not full-book/all-meaning coverage."
   },
   "missions": [
     {

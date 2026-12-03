@@ -3,9 +3,9 @@
   'use strict';
   const $=id=>document.getElementById(id);
   const rules=window.IELTS_QUEST_HIDDEN_RULES;
-  const articles=window.IELTS_QUEST_HIDDEN_CHAPTER1 || [];
   const sessions=window.IELTS_QUEST_QUIZ_SESSIONS;
   const chapter=Number(new URLSearchParams(location.search).get('chapter'))||1;
+  const articles=(chapter===2?window.IELTS_QUEST_HIDDEN_CHAPTER2:window.IELTS_QUEST_HIDDEN_CHAPTER1)||[];
   const escape=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const read=()=>{try{return JSON.parse(localStorage.getItem('ieltsQuestV1'))||{missions:{},words:{},units:{}};}catch(_){return {missions:{},words:{},units:{}};}};
   const owner=()=>{try{return JSON.parse(localStorage.getItem('ieltsQuestAuthSession'))?.user?.id||'guest';}catch(_){return 'guest';}};
@@ -19,9 +19,10 @@
     $('saveNotice').textContent=ok?'本轮作答已保存在本设备，刷新后可继续。':'本设备保存失败，请不要关闭页面。正式成绩保存状态见下方提示。';
   }
   function drawList() {
-    const enabled=chapter===1;
+    const enabled=(chapter===1||chapter===2)&&articles.length>0;
+    if(chapter===2){$('courseHeading').textContent='植物研究：从风险分析到综合设计';$('courseIntro').textContent='基础六篇后继续进阶：先分析森林面临的风险，再综合设计未来植物园。两篇保留原文、题库和已有正式成绩。';$('scopeNote').textContent='原Chapter 2 Mission 7、8移入隐藏故事；不是额外增加词卡或单句测验。';$('hiddenChapterLabel').textContent='CHAPTER 2 · HIDDEN STORIES';}
     if(!enabled){$('courseHeading').textContent=`Chapter ${chapter} 拓展尚未开放`;$('courseIntro').textContent='请先完成Chapter 1隐藏故事测试与验收。';}
-    const base=[1,2,3,4,5,6].filter(id=>rules.formal(progress()[id])).length;
+    const base=rules.prerequisites(articles).filter(id=>rules.formal(progress()[id])).length;
     $('gateNote').textContent=enabled?`基础 Mission：${base}/6 过关。六篇正式成绩均达到90%后，可打开隐藏文章开关；随后逐篇过关解锁。`:'本章拓展文章尚未开放。旧独立单句测验已移除，请先测试Chapter 1。';
     $('hiddenToggle').disabled=!enabled||base<6;
     if($('hiddenToggle').disabled){$('hiddenToggle').checked=false;$('articlePath').hidden=true;}
@@ -35,7 +36,8 @@
   }
   function openArticle(i) {
     state=read();
-    if(chapter!==1 || !rules.gate(state,articles,i)){drawList();return;}
+    if(![1,2].includes(chapter) || !rules.gate(state,articles,i)){drawList();return;}
+    if(chapter===2){ location.href=`mission.html?id=${articles[i].id}`;return; }
     index=i;feedbackWord=null;const a=articles[i];draft=sessions.get(a.id,signature(a));
     $('articleTitle').textContent=a.title;
     $('articleTitleZh').textContent=`隐藏文章 ${i+1}/${articles.length} · ${a.titleZh} · ${a.level} · ${a.time}`;
@@ -156,7 +158,7 @@
     }else if(index>=0)renderArticle();
     else {
       const n=Number(new URLSearchParams(location.search).get('article'));
-      if(n>0&&chapter===1&&rules.gate(state,articles,n-1)){
+      if(n>0&&[1,2].includes(chapter)&&rules.gate(state,articles,n-1)){
         $('hiddenToggle').checked=true;$('articlePath').hidden=false;openArticle(n-1);
       }
     }

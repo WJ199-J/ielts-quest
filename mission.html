@@ -751,7 +751,7 @@
 
   <!-- COURSE DATA -->
   <script src="data/missions.js?v=20261124-6"></script>
-  <script src="data/chapter2.js?v=20261124-7"></script>
+  <script src="data/chapter2.js?v=20261203-1"></script>
   <script src="data/chapter3.js?v=20261124-6"></script>
   <script src="data/chapter4.js?v=20261124-6"></script>
   <script src="data/chapter5.js?v=20261124-6"></script>
@@ -779,6 +779,7 @@
   <script src="assets/auth-client.js?v=20261105-1"></script>
   <script src="assets/cloud-progress.js?v=20261123-1"></script>
   <script src="assets/vocabulary-pattern.js?v=20261112-1"></script>
+  <script src="assets/hidden-course.js?v=20261203-1"></script>
   <script src="assets/quiz-session.js?v=20261124-7"></script>
 
   <script>
@@ -799,6 +800,19 @@
 
     const missions = window.IELTS_QUEST_MISSIONS || [];
 
+    function navigationTrack(mission) {
+      return missions.filter(m=>mission.courseTrack==='hidden' ? m.chapter===mission.chapter && m.courseTrack==='hidden' : m.courseTrack!=='hidden');
+    }
+    function canOpenMission(mission) {
+      if(mission.courseTrack!=='hidden') return true;
+      const hidden=navigationTrack(mission);
+      return !!window.IELTS_QUEST_HIDDEN_RULES?.gate(loadAppState(),hidden,hidden.findIndex(m=>m.id===mission.id));
+    }
+    function guardMission(mission) {
+      if(canOpenMission(mission)) return true;
+      window.location.href=`unit.html?chapter=${mission.chapter}`;
+      return false;
+    }
     const STORAGE_KEY = "ieltsQuestV1";
 
     let appState = loadAppState();
@@ -1140,6 +1154,7 @@
 
 
     function generateQuiz() {
+      if(!guardMission(currentMission)) return;
 
       const words =
         getAllCoreWords(currentMission)
@@ -1548,6 +1563,7 @@
     // =========================================================
 
     function gradeQuiz() {
+      if(!guardMission(currentMission)) return;
 
       const inputs = [
         ...document.querySelectorAll(
@@ -1830,6 +1846,7 @@
 
 
     function resubmitAnswers() {
+      if(!guardMission(currentMission)) return;
 
       /*
        * Resubmission grades the same quiz,
@@ -2089,7 +2106,7 @@
         missions.filter(
           mission =>
             mission.chapter ===
-            currentMission.chapter
+            currentMission.chapter && (mission.courseTrack==='hidden') === (currentMission.courseTrack==='hidden')
         );
 
       container.innerHTML =
@@ -2109,7 +2126,7 @@
                 data-id="${mission.id}"
                 title="${mission.titleZh || mission.title}"
               >
-                Mission ${index + 1}
+                ${currentMission.courseTrack==='hidden'?'隐藏故事':'Mission'} ${index + 1}
               </button>
             `
           )
@@ -2146,11 +2163,14 @@
           item => item.id === id
         );
 
-      if (!mission) return;
+      if (!mission || !guardMission(mission)) return;
 
       currentMissionId = id;
 
       currentMission = mission;
+      document.querySelectorAll(".home-link").forEach(link=>{
+        link.href=mission.courseTrack==='hidden'?`unit.html?chapter=${mission.chapter}`:'index.html#course';
+      });
       quizSession = null;
 
       const missionUrl = new URL(window.location.href);
@@ -2171,7 +2191,7 @@
       document.getElementById(
         "chapterLabel"
       ).textContent =
-        `Chapter ${mission.chapter} · Mission ${mission.order || mission.id}`;
+        `Chapter ${mission.chapter} · ${mission.courseTrack==='hidden' ? '隐藏故事 ' + mission.hiddenOrder : 'Mission ' + (mission.order || mission.id)}`;
 
       document.getElementById(
         "missionTitle"
@@ -2322,18 +2342,19 @@
         document.getElementById(
           "resultMessage"
         ).textContent =
-          "请开始新一轮测试，并在首次提交时达到 100%，再进入下一关。";
+          "请开始新一轮测试，并在首次提交时达到 90%及以上，再进入下一关。";
         return;
       }
 
+      const track=navigationTrack(currentMission);
       const currentIndex =
-        missions.findIndex(
+        track.findIndex(
           mission =>
             mission.id === currentMission.id
         );
 
       const nextMission =
-        missions[currentIndex + 1];
+        track[currentIndex + 1];
 
       if (nextMission) {
         loadMission(nextMission.id);
@@ -2361,7 +2382,7 @@
     // =========================================================
     window.IELTS_QUEST_FEEDBACK_CONTEXT = () => ({
       chapter: currentMission?.chapter,
-      mission: currentMission ? missions.filter(m=>m.chapter===currentMission.chapter).findIndex(m=>m.id===currentMission.id)+1 : null,
+      mission: currentMission ? (currentMission.courseTrack==='hidden'?'隐藏故事 '+currentMission.hiddenOrder:missions.filter(m=>m.chapter===currentMission.chapter&&m.courseTrack!=='hidden').findIndex(m=>m.id===currentMission.id)+1) : null,
       title: currentMission?.titleZh || currentMission?.title || "",
       word: selectedSpeechWord || "",
       ipa: (findVocabulary(selectedSpeechWord || "") || findSupportWord(selectedSpeechWord || ""))?.ipa || ""
@@ -2517,6 +2538,7 @@
 
       window.addEventListener("ieltsquest:progress-synced", () => {
         appState = loadAppState();
+        if(currentMission && !guardMission(currentMission)) return;
         renderMissionRecord();
         renderWordProgress();
       });

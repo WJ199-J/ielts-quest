@@ -19,7 +19,7 @@ const ctx = { window: { location: { search: '?id=4' }, matchMedia: () => ({ matc
   localStorage: { getItem: k => memory.get(k) ?? null, setItem: (k, v) => memory.set(k, v) },
   URLSearchParams, URL, console, Date, Set, Map };
 vm.createContext(ctx);
-for (const file of ['data/missions.js', ...Array.from({ length: 21 }, (_, i) => `data/chapter${i + 2}.js`), 'data/additional-missions.js', 'data/hidden-supplements.js','data/review-vocabulary.js', 'assets/vocabulary-pattern.js', 'assets/quiz-session.js','assets/hidden-course.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), ctx);
+for (const file of ['data/missions.js', ...Array.from({ length: 21 }, (_, i) => `data/chapter${i + 2}.js`), 'data/additional-missions.js', 'data/hidden-chapters16-22.js','data/hidden-supplements.js','data/review-vocabulary.js', 'assets/vocabulary-pattern.js', 'assets/quiz-session.js','assets/hidden-course.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), ctx);
 const html = fs.readFileSync(path.join(root, 'mission.html'), 'utf8');
 const inline = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)].map(m => m[1]).find(s => s.includes('function gradeQuiz'));
 new Function(inline);

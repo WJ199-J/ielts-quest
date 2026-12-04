@@ -1,12 +1,12 @@
 {
   "summary": {
-    "publishedArticles": 230,
+    "publishedArticles": 299,
     "indexEntries": 3673,
-    "indexCovered": 2633,
-    "indexMissing": 1040,
-    "reviewedSupplementary": 854,
-    "reviewedSupplementaryCovered": 854,
-    "pendingSourceCandidates": 851,
+    "indexCovered": 3673,
+    "indexMissing": 0,
+    "reviewedSupplementary": 1573,
+    "reviewedSupplementaryCovered": 1573,
+    "pendingSourceCandidates": 115,
     "pendingSourceHeadings": 38,
     "fullBookComplete": false
   },
@@ -150,65 +150,65 @@
     {
       "chapter": 16,
       "indexTerms": 171,
-      "indexCovered": 48,
-      "indexMissing": 123,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 144
+      "indexCovered": 171,
+      "indexMissing": 0,
+      "reviewedNotes": 143,
+      "reviewedNotesCovered": 143,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 17,
       "indexTerms": 117,
-      "indexCovered": 45,
-      "indexMissing": 72,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 72
+      "indexCovered": 117,
+      "indexMissing": 0,
+      "reviewedNotes": 70,
+      "reviewedNotesCovered": 70,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 18,
       "indexTerms": 212,
-      "indexCovered": 40,
-      "indexMissing": 172,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 128
+      "indexCovered": 212,
+      "indexMissing": 0,
+      "reviewedNotes": 125,
+      "reviewedNotesCovered": 125,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 19,
       "indexTerms": 121,
-      "indexCovered": 46,
-      "indexMissing": 75,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 58
+      "indexCovered": 121,
+      "indexMissing": 0,
+      "reviewedNotes": 60,
+      "reviewedNotesCovered": 60,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 20,
       "indexTerms": 268,
-      "indexCovered": 43,
-      "indexMissing": 225,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 112
+      "indexCovered": 268,
+      "indexMissing": 0,
+      "reviewedNotes": 111,
+      "reviewedNotesCovered": 111,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 21,
       "indexTerms": 417,
-      "indexCovered": 44,
-      "indexMissing": 373,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 217
+      "indexCovered": 417,
+      "indexMissing": 0,
+      "reviewedNotes": 208,
+      "reviewedNotesCovered": 208,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 22,
       "indexTerms": 52,
       "indexCovered": 52,
       "indexMissing": 0,
-      "reviewedNotes": 5,
-      "reviewedNotesCovered": 5,
-      "pendingSourceReview": 5
+      "reviewedNotes": 7,
+      "reviewedNotesCovered": 7,
+      "pendingSourceReview": 0
     }
   ]
 }

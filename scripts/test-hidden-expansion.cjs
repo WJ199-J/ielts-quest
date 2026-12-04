@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert/strict'),zlib=require('zlib');
-const c={window:{}};vm.createContext(c);for(const f of ['missions',...Array.from({length:21},(_,i)=>'chapter'+(i+2)),'additional-missions','hidden-chapter1','hidden-supplements'])vm.runInContext(fs.readFileSync(`data/${f}.js`,'utf8'),c);vm.runInContext(fs.readFileSync('assets/vocabulary-pattern.js','utf8'),c);
+const c={window:{}};vm.createContext(c);for(const f of ['missions',...Array.from({length:21},(_,i)=>'chapter'+(i+2)),'additional-missions','hidden-chapter1','hidden-chapters16-22','hidden-supplements'])vm.runInContext(fs.readFileSync(`data/${f}.js`,'utf8'),c);vm.runInContext(fs.readFileSync('assets/vocabulary-pattern.js','utf8'),c);
 const all=c.window.IELTS_QUEST_HIDDEN_SUPPLEMENTS,added=all.filter(a=>a.chapter>=3&&a.chapter<=10),expected=[6,4,17,5,3,2,6,5];assert.equal(added.length,48);assert.equal(added.reduce((n,a)=>n+a.newCoreWords.length,0),1316);assert.equal(new Set(all.map(a=>a.id)).size,all.length);
 for(let ch=3;ch<=10;ch++){
  const articles=added.filter(a=>a.chapter===ch);assert.equal(articles.length,expected[ch-3]);assert.equal(articles[0].progressionStage,1);assert.equal(articles.at(-1).progressionStage,5);
@@ -12,5 +12,5 @@ for(let ch=3;ch<=10;ch++){
 }
 const report=JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/source-coverage-current.json.gz')));
 for(let ch=3;ch<=10;ch++){const chapter=report.chapters.find(c=>c.chapter===ch);assert.equal(chapter.indexMissing,0);assert.equal(chapter.reviewedNotes,chapter.reviewedNotesCovered);assert.equal(chapter.pendingSourceReview,0);}
-assert.equal(report.summary.fullBookComplete,false);assert.equal(report.summary.indexCovered,2633);assert.equal(report.summary.indexMissing,1040);
+assert.equal(report.summary.fullBookComplete,false);assert.equal(report.summary.indexCovered,3673);assert.equal(report.summary.indexMissing,0);
 console.log('PASS 48 connected bilingual stories/1316 targets; 8 chapter coverage partitions; real maskable fields incl derivatives/phrases/trademark; ordered stages following base Mission 6; honest whole-book gate.');

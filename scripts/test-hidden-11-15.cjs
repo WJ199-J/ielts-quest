@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert/strict'),zlib=require('zlib');
-const c={window:{}};vm.createContext(c);for(const f of ['missions',...Array.from({length:21},(_,i)=>'chapter'+(i+2)),'additional-missions','hidden-chapter1','hidden-supplements'])vm.runInContext(fs.readFileSync(`data/${f}.js`,'utf8'),c);vm.runInContext(fs.readFileSync('assets/vocabulary-pattern.js','utf8'),c);
+const c={window:{}};vm.createContext(c);for(const f of ['missions',...Array.from({length:21},(_,i)=>'chapter'+(i+2)),'additional-missions','hidden-chapter1','hidden-chapters16-22','hidden-supplements'])vm.runInContext(fs.readFileSync(`data/${f}.js`,'utf8'),c);vm.runInContext(fs.readFileSync('assets/vocabulary-pattern.js','utf8'),c);
 const all=c.window.IELTS_QUEST_HIDDEN_SUPPLEMENTS,added=all.filter(a=>a.chapter>=11&&a.chapter<=15),expected=[4,6,5,5,8];
 assert.equal(added.length,28);assert.equal(added.reduce((n,a)=>n+a.newCoreWords.length,0),730);
 for(let ch=11;ch<=15;ch++){
@@ -13,7 +13,7 @@ for(let ch=11;ch<=15;ch++){
 }
 const report=JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/source-coverage-current.json.gz')));
 for(let ch=11;ch<=15;ch++){const chapter=report.chapters.find(c=>c.chapter===ch);assert.equal(chapter.indexMissing,0);assert.equal(chapter.reviewedNotes,chapter.reviewedNotesCovered);assert.equal(chapter.pendingSourceReview,0);}
-assert.equal(report.summary.fullBookComplete,false);assert.equal(report.summary.indexCovered,2633);assert.equal(report.summary.indexMissing,1040);
+assert.equal(report.summary.fullBookComplete,false);assert.equal(report.summary.indexCovered,3673);assert.equal(report.summary.indexMissing,0);
 console.log('PASS Chapter 11–15: 28 added connected stories, 730 source targets; all chapter index entries and approved notes in stories; whole-source gate remains honest.');
 
 const crypto=require('crypto'),baseline=JSON.parse(fs.readFileSync('docs/hidden-11-15-preserved-hashes.json'));

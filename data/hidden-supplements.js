@@ -1,4 +1,4 @@
-/* Connected source-based supplements. Released chapters: 2–10 and 22. Full-book coverage remains gated by the source audit. */
+/* Connected source-based supplements. Released chapters: 2–15 and 22. Other chapter drafts remain unpublished. */
 (function(){
  const extra=[
   {
@@ -17387,6 +17387,9100 @@
     "reviewWords": [],
     "publicationStatus": "content-reviewed-device-acceptance-pending",
     "quizCount": 8
+  },
+  {
+    "chapter": 11,
+    "title": "The Wardrobe with Two Owners",
+    "titleZh": "有两个主人的衣橱",
+    "story": [
+      {
+        "en": "After comparing a portrait with its uniform, Lena helped catalogue a wardrobe donated to the town museum. Two families claimed that the clothing belonged to their relative. The curator separated the ownership question from the appearance of the clothes: a familiar dress could suggest a connection without proving who had worn it.",
+        "zh": "比较肖像与制服后，莉娜整理捐赠衣橱。两家都称衣物属于自家亲属。馆员将所有权与外观分开，熟悉裙装能提示联系，却不能证明谁穿过。"
+      },
+      {
+        "en": "A gown and a robe occupied one rail, while a cloak and an overcoat hung beside a uniform. A vest, skirt and pair of trousers had later labels. Someone had added jeans to the collection for a school display, so their presence could not establish that every object came from the same period or owner.",
+        "zh": "长礼服和袍子在一架，斗篷、大衣与制服相邻。背心、裙子及长裤贴后来标签，牛仔裤则为学校展示补入，不能认定物件同年代同主人。"
+      },
+      {
+        "en": "A single stocking lay beside a sock, a boot and a slipper. Lena checked whether the glove matched another item before photographing it. A hat and a cap carried different initials; a belt had none. Counting them as complete outfits would conceal the gaps and make an uncertain collection appear more coherent than it was. The shabby cuff showed repeated wear, although its condition alone could not identify an owner.",
+        "zh": "单只长袜旁有短袜、靴子和拖鞋。莉娜先查手套是否配套再拍照，帽子和便帽字母不同，腰带无标。全计完整套装会掩盖缺件。破旧袖口说明反复穿用，但不能单凭状态辨认主人。"
+      },
+      {
+        "en": "A laundry receipt supplied a date, but it named the person who had paid rather than the person who had worn the garments. The museum’s earlier project to clothe actors had also mixed reproductions with donations. Lena traced those movements instead of assuming that every old object in one cupboard shared one history.",
+        "zh": "洗衣收据只标付款者不标穿者。博物馆曾给演员配衣，也混了复制品与捐赠物。莉娜追流转，不假设同柜旧物同历史。"
+      },
+      {
+        "en": "The revised catalogue preserved both families’ accounts and marked the uncertain links. Visitors could follow how a claim developed from material evidence, records and memory. The display did not resolve every ownership question, but it stopped a tidy arrangement from becoming an unsupported story that later researchers would mistake for an established fact.",
+        "zh": "新目录保留两家叙述，标不确定联系。访客能看主张如何来自实物、记录与记忆。虽未解决所有权，却防止整齐陈列变无据定论。"
+      }
+    ],
+    "id": "ch11-hidden-01",
+    "order": 1,
+    "level": "Advanced+ · 条件与证据核对",
+    "progressionStage": 1,
+    "progressionBasis": "承接本章第六篇；核对观察与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "cap",
+        "meaning": "有帽舌的帽子；上限",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "boot",
+        "meaning": "靴子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbut/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "belt",
+        "meaning": "腰带，皮带；地带，地区",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɛlt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cloak",
+        "meaning": "斗篷；覆盖物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkloʊk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "clothe",
+        "meaning": "给……穿衣；为……提供衣服",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkloʊð/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dress",
+        "meaning": "衣服；连衣裙",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɹɛs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "gown",
+        "meaning": "长外衣；女礼服",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡaʊn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "glove",
+        "meaning": "手套",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡlʌv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hat",
+        "meaning": "帽子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhæt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "jeans",
+        "meaning": "牛仔裤",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒinz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "laundry",
+        "meaning": "洗衣店；要（或正在）洗的衣物，刚洗好的衣物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɔndɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "overcoat",
+        "meaning": "大衣",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈoʊvɚˌkoʊt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "robe",
+        "meaning": "长袍；浴袍",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹoʊb/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "shabby",
+        "meaning": "破旧的；衣衫褴褛的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʃæbi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "skirt",
+        "meaning": "裙子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈskɝt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "slipper",
+        "meaning": "拖鞋",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈslɪpɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stocking",
+        "meaning": "长筒袜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɑkɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sock",
+        "meaning": "短袜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɑk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "uniform",
+        "meaning": "制服",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈjunəˌfɔɹm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "trousers",
+        "meaning": "长裤",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɹaʊzɚz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vest",
+        "meaning": "背心；汗衫",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvɛst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wardrobe",
+        "meaning": "衣柜；（某人的）全部服装",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwɔɹˌdɹoʊb/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "clothes",
+        "meaning": "衣服",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkloʊðz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "clothing",
+        "meaning": "衣服",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkloʊðɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 24
+  },
+  {
+    "chapter": 11,
+    "title": "The Thread across the Repair Table",
+    "titleZh": "修补桌上的线",
+    "story": [
+      {
+        "en": "The wardrobe investigation raised a practical question: which objects could safely be repaired for display? Lena placed a sample of wool beside velvet and lace, but kept the original garments untouched until a conservator assessed them. A ribbon that looked strong might have weakened where its colour had faded.",
+        "zh": "衣橱调查引出哪些物件可修。莉娜比较羊毛、天鹅绒和蕾丝，原衣待保护人员评估。看似坚韧的丝带也可能在褪色处变弱。"
+      },
+      {
+        "en": "The conservator demonstrated how to spin a short length of fibre and thread a needle using practice material. A piece of string could hold a label, while a pin could damage fragile fabric if used carelessly. A stripe running across two fragments suggested a former connection, but the pattern repeated often enough that it was not proof by itself.",
+        "zh": "保护人员用练习材料演示纺线及穿针。细绳可系标签，别针却可能伤脆布。两残片的条纹提示联系，但花纹重复，不足单独证明。"
+      },
+      {
+        "en": "A rag from a repair box had a ragged edge and several patches. The class initially called it waste; a local maker recognised patchwork assembled from meaningful scraps. Lena wrote down that interpretation before asking whether the fragments could be linked to the wardrobe. Respect for a skilled explanation did not remove the need to check its basis.",
+        "zh": "修补箱一块破布边缘参差、有多补片，学生先当废料，地方手工者认出有意义碎片拼成的拼布。莉娜先记解释再查与衣橱关系，尊重技艺不免除核据。"
+      },
+      {
+        "en": "A slender fastening was slightly bent. Staff would unbutton the practice garment and loosen a tight tie rather than tighten it further. Even a slight alteration could change the way a delicate object carried its own weight. They used a suitable stainless tool for the demonstration and did not wrap a damaged original merely to make it look complete.",
+        "zh": "纤细搭扣稍弯，员工解练习衣纽扣并松开过紧系带，不再收紧。微改也影响脆物承重。演示用合适不锈工具，不包裹破原件只求完整外观。"
+      },
+      {
+        "en": "A stain and an ink blot remained visible in the final display. The team rejected an offer to whitewash the repair room while uncovered objects were nearby. Lena’s account explained why preserving evidence sometimes meant leaving a mark in place: restoration should not erase the very history the museum was trying to understand.",
+        "zh": "污渍和墨迹保留展示。物件未遮护时，团队拒绝粉刷房间。记录解释为何保存证据有时应留痕，修复不能抹掉欲理解的历史。"
+      }
+    ],
+    "id": "ch11-hidden-02",
+    "order": 2,
+    "level": "Advanced+ · 解释比较",
+    "progressionStage": 2,
+    "progressionBasis": "比较证据及竞争解释",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "blot",
+        "meaning": "污点",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈblɑt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lace",
+        "meaning": "鞋带；花边",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈleɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pin",
+        "meaning": "别针，大头针",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "rag",
+        "meaning": "破布",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹæɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ribbon",
+        "meaning": "缎带，丝带",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹɪbən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "slender",
+        "meaning": "苗条的；微弱的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 143,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈslɛndɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "slight",
+        "meaning": "纤细的；轻微的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 143,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈslaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "spin",
+        "meaning": "纺线；旋转",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈspɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stain",
+        "meaning": "污渍；弄脏",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsteɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "string",
+        "meaning": "线；一串",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɹɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stripe",
+        "meaning": "条纹",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɹaɪp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tight",
+        "meaning": "紧的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wrap",
+        "meaning": "披肩",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹæp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "velvet",
+        "meaning": "丝绒，天鹅绒",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvɛlvət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wool",
+        "meaning": "羊毛；毛线",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwʊl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unbutton",
+        "meaning": "解开…… 的纽扣；如解开纽扣一样解开",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ənˈbʌtən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "patchwork",
+        "meaning": "拼布工艺；混杂物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpætʃˌwɝk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ragged",
+        "meaning": "破旧的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɹæɡəd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tighten",
+        "meaning": "（使）变紧；使更加严格",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈtaɪtən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "whitewash",
+        "meaning": "粉刷，刷石灰水",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈwaɪˌtwɑʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stainless",
+        "meaning": "无瑕疵的；不锈钢制的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsteɪnləs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "slightly",
+        "meaning": "稍微",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 143,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈslaɪtli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "thread a needle",
+        "meaning": "穿针，纫针",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈθɹɛd ə ˈnidəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 23
+  },
+  {
+    "chapter": 11,
+    "title": "The Necklace in the Photograph",
+    "titleZh": "照片里的项链",
+    "story": [
+      {
+        "en": "A photograph appeared to identify the wardrobe’s owner because a necklace matched one in a donated purse. Lena asked a jeweller to compare the objects without first reading the family names. A gem and a piece of jade looked similar under the display light, while a bead on the chain had been replaced after the photograph was taken.",
+        "zh": "照片中项链与捐赠手袋内物相似，似能识别主人。莉娜请珠宝师盲比，发现展示灯下宝石与玉相像，链上一珠拍照后曾换。"
+      },
+      {
+        "en": "The purse held a wallet and a handkerchief carrying a different initial. One jewel could have been borrowed, inherited or copied, so resemblance alone would not settle ownership. The team recorded the chain’s construction and asked for any dated repair information rather than describing every bright stone as valuable jewellery.",
+        "zh": "手袋内钱包和手帕字母不同。珠宝可能借来、继承或仿制，相似不能定归属。团队记录链结构并索带日期维修资料，不将所有亮石都称贵重首饰。"
+      },
+      {
+        "en": "The picture also showed cosmetics and equipment for hairdressing. A make-up container had changed colour with age. White paper had become yellow, pink cloth appeared almost purple, and a brown stain lay beside a grey shadow. A tan patch on the print could therefore be damage rather than evidence of the wearer’s skin or the original fabric.",
+        "zh": "图中有化妆品和美发工具，化妆盒已变色。白纸泛黄，粉布近紫，棕渍旁有灰影，照片褐斑可能是损坏，不是肤色或布原色。"
+      },
+      {
+        "en": "An early caption called the woman beautiful and her companion handsome, while a later visitor dismissed the clothes as ugly. Lena kept those judgments separate from identification. A pretty arrangement could attract attention, but it could also hide the very detail a researcher needed. The exhibit would explain how lighting and reproduction affected comparison.",
+        "zh": "早注称女子美、同伴英俊，后来访客又说衣服难看。莉娜将审美与辨认分开。好看的布置会吸睛，也可能遮研究细节，展览应解释照明和复制影响。"
+      },
+      {
+        "en": "The final label offered two plausible connections and the reasons neither was conclusive. Families were invited to correct factual details without being asked to endorse one another’s memories. The museum gained a more useful account by showing how uncertainty arose than it would have gained by choosing the most attractive photograph and declaring the search complete.",
+        "zh": "终标签给两种可能联系及未能定论理由。两家可纠事实，不必认可对方记忆。说明不确定如何产生，比选最好看照片就宣布结案更有用。"
+      }
+    ],
+    "id": "ch11-hidden-03",
+    "order": 3,
+    "level": "Advanced+ · 反证与局限",
+    "progressionStage": 4,
+    "progressionBasis": "辨析误差、反证及证据边界",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "brown",
+        "meaning": "褐色的 褐色",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɹaʊn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bead",
+        "meaning": "珠子；（液体的）小滴",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbid/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "beautiful",
+        "meaning": "美丽的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbjutəfəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "chain",
+        "meaning": "链子，链条",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃeɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cosmetics",
+        "meaning": "化妆品",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/kɑˈzmɛtɪks/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "colour",
+        "meaning": "颜色；颜料",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkʌlɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "gem",
+        "meaning": "宝石；珍品",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒɛm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "grey",
+        "meaning": "灰色；灰色的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡɹeɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hairdressing",
+        "meaning": "美发，理发",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɛɹˌdɹɛsɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "handkerchief",
+        "meaning": "手帕",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 139,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhæŋkɚtʃɪf/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "handsome",
+        "meaning": "数量大的；英俊的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhænsəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "jade",
+        "meaning": "玉石，翡翠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒeɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "make-up",
+        "meaning": "化妆品；组成成分；性格",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmeɪk ˈʌp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "jewel",
+        "meaning": "宝石",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒuəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "necklace",
+        "meaning": "项链",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 141,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈnɛkləs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pink",
+        "meaning": "粉红色的；粉红色",
+        "pos": "adj./n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɪŋk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pretty",
+        "meaning": "漂亮的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɹɪti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "purple",
+        "meaning": "紫色的；紫色",
+        "pos": "adj./n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɝpəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "purse",
+        "meaning": "钱包",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɝs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ugly",
+        "meaning": "丑陋的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʌɡli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tan",
+        "meaning": "棕褐色的；棕褐色",
+        "pos": "adj./n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtæn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "white",
+        "meaning": "白色的；白色",
+        "pos": "adj./n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "yellow",
+        "meaning": "黄色的；黄色",
+        "pos": "adj./n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈjɛloʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wallet",
+        "meaning": "钱包，皮夹子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 140,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwɔlət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 24
+  },
+  {
+    "chapter": 11,
+    "title": "The Fashion Show That Changed Its Question",
+    "titleZh": "改变问题的时装展示",
+    "story": [
+      {
+        "en": "A sponsor proposed a fashionable display beside the wardrobe exhibition. Its stylish posters promised a perfect history of local dress, but Lena questioned that promise of perfection. The prevailing account reflected what wealthy donors had preserved. A luxurious garment could appear frequently in the collection without having been popular among most residents.",
+        "zh": "赞助人提议时髦展示，海报承诺完美服装史。莉娜质疑：现有叙述偏向富裕捐赠者保存物，奢华衣频见不等于多数人常穿。"
+      },
+      {
+        "en": "A chart showed a current tendency for one style to come into fashion while another became out of fashion. Popularity in photographs was not the same as prevalence in everyday life. A style might be in vogue among performers yet rarely prevail in work clothes. People also tend to keep special garments longer than ordinary ones, changing the surviving evidence.",
+        "zh": "图示某式样流行、另一式样过时。照片受欢迎度不等于日常普遍程度，表演者流行款未必主导工作服。人也倾向久留礼服，改变存世证据。"
+      },
+      {
+        "en": "One graceful pose seemed to show natural grace, while an elegant jacket and a charming caption could fascinate visitors. Lena asked whether a fascinating figure had been selected because the wearer was an idol. Going against the current of the publicity campaign meant examining who had never been photographed, not simply choosing a different celebrity.",
+        "zh": "优雅姿态、雅致外套和动人注释很吸引人。莉娜问迷人形象是否因偶像身份被选。逆宣传潮流应调查从未入镜的人，而非换个名人。"
+      },
+      {
+        "en": "A curator pointed out two misleading comparisons in a proposed text. A fashion’s spread was compared first with a gene and then with a germ, although neither comparison established a biological mechanism. The phrase “in the pink” described someone looking well; pink fabric in a faded portrait could not establish the wearer’s health. The curator explained that vogue meant prevailing fashion, while popularity alone did not establish quality.",
+        "zh": "馆员指出草稿把时尚传播比基因和病菌，却不能由此建立生物机制。容光焕发是习语，褪色肖像的粉布不能证明穿者健康。馆员解释流行风尚的含义，受欢迎本身不证明质量。"
+      },
+      {
+        "en": "The revised show helped visitors figure out how evidence and selection shaped the story. Memories might fade away, but the team could preserve their dates and sources. Lena’s final panel invited comparison rather than imitation, showing that a successful display could question the ideal of a single beautiful standard while still celebrating the skill and imagination of its makers.",
+        "zh": "新展示帮助访客弄清遴选如何塑造叙述。记忆会淡，日期来源可留。莉娜邀请比较而非模仿：质疑单一美标准，也能赞赏制作者技艺与想象。"
+      }
+    ],
+    "id": "ch11-hidden-04",
+    "order": 4,
+    "level": "Advanced+ · 综合判断",
+    "progressionStage": 5,
+    "progressionBasis": "在约束下形成可复核且可修订的判断",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "charming",
+        "meaning": "迷人的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃɑɹmɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "current",
+        "meaning": "潮流，趋势",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkʌrənt/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "fascinate",
+        "meaning": "迷住",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfæsəˌneɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "figure",
+        "meaning": "身材；人物；数字",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɪɡjɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "grace",
+        "meaning": "优美，优雅",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡɹeɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "idol",
+        "meaning": "偶像，受到崇拜的人或物；神像",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈaɪdəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "popularity",
+        "meaning": "流行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌpɑpjəˈlɛɹəti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "perfect",
+        "meaning": "完美的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɝfɪkt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "prevail",
+        "meaning": "盛行；获胜",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/pɹɪˈveɪl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tendency",
+        "meaning": "趋势；倾向",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɛndənsi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vogue",
+        "meaning": "流行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvoʊɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stylish",
+        "meaning": "时髦的，有格调的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈstaɪlɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tend",
+        "meaning": "趋向；易于",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈtɛnd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "popular",
+        "meaning": "流行的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpɑpjəlɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "prevalence",
+        "meaning": "流行，普遍存在",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpɹɛvələns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "prevailing",
+        "meaning": "盛行的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹɪˈveɪlɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "luxurious",
+        "meaning": "奢侈的，豪华的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ləɡˈʒɝiəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "gene",
+        "meaning": "基因",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdʒin/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "germ",
+        "meaning": "细菌",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/dʒɜːm/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "课程编辑英式宽式音标；待真机试听"
+      },
+      {
+        "word": "fascinating",
+        "meaning": "迷人的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 137,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfæsəˌneɪtɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "graceful",
+        "meaning": "优雅的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɡɹeɪsfəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "perfection",
+        "meaning": "完美",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɚˈfɛkʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "appear",
+        "meaning": "出现",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 138,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈpɪɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "come into fashion",
+        "meaning": "流行起来，开始风行",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈkʌm ˈɪntu ˈfæʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "out of fashion",
+        "meaning": "过时的",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈaʊt ˈʌv ˈfæʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "against the current",
+        "meaning": "逆流而行的；与潮流相反的",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/əˈɡɛnst ðə ˈkɝənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "in vogue",
+        "meaning": "流行的",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 136,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ɪn ˈvoʊɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "in the pink",
+        "meaning": "容光焕发",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ɪn ðə ˈpɪŋk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "fade away",
+        "meaning": "逐渐消失；衰退",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈfeɪd əˈweɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "figure out",
+        "meaning": "理解，弄明白",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 11",
+        "sourcePage": 142,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈfɪɡjɚ ˈaʊt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 30
+  },
+  {
+    "chapter": 12,
+    "title": "The Menu before the Harvest",
+    "titleZh": "收获之前的菜单",
+    "story": [
+      {
+        "en": "After tracing a crop into a loaf, Amir helped a community kitchen plan its harvest supper. The proposed menu was written before the farm could reap its crop. A promise to reap crops in time was not the same as a confirmed provision of food, so the team needed alternatives that did not waste the growers’ work.",
+        "zh": "追踪作物成面包后，阿米尔帮社区厨房筹收获晚餐。菜单早于收割，及时收成承诺不等于确认供货，需不浪费农户劳动的备选。"
+      },
+      {
+        "en": "A vegetable delivery included carrot, cabbage and corn, while onion and scallion came from a different grower. A crate held pea samples beside potato, radish and turnip. Amir checked the tomato and mushroom labels separately. Their appearance in one delivery did not establish that they had been grown, stored or transported under identical conditions.",
+        "zh": "蔬菜有胡萝卜、卷心菜、玉米，洋葱与葱来自别家。豌豆样与土豆、萝卜、芜菁同箱，番茄蘑菇标签另查。同批到达不等于同种储运条件。"
+      },
+      {
+        "en": "The kitchen also compared beef, pork and mutton with chicken and turkey. A livestock record could help trace a supply, but it did not answer every question about the final dish. Staff kept each source record connected to the appropriate ingredient instead of using a farm’s good reputation as evidence for an unrelated delivery.",
+        "zh": "厨房比较牛肉猪肉羊肉及鸡火鸡。牲畜记录助溯源，不回答成菜所有问题。员工将记录与具体配料关联，不以农场声誉证明无关交货。"
+      },
+      {
+        "en": "A volunteer offered fish from a pond and brought a rod to demonstrate the local method of fishing. The kitchen could discuss that practice without accepting an undocumented catch for the supper. Amir explained the distinction carefully so that declining one offer did not become a judgment about the value of a resident’s knowledge. A salad offered a cold alternative, while a small pudding supplied a dessert; neither was treated as a substitute for every guest’s main meal.",
+        "zh": "志愿者提议供池塘鱼并带钓竿讲本地方法。可讨论实践，却不收无记录鱼作晚宴。阿米尔说明拒此供货非否定居民知识。沙拉提供冷食选项，小份布丁作为甜点，两者都不被当作所有人的主餐替代品。"
+      },
+      {
+        "en": "The final menu named confirmed ingredients and the substitutions available if the harvest was late. The kitchen consulted qualified staff about food handling rather than deriving safety from an attractive story of local supply. Amir’s report showed how hospitality depended on honest limits: guests could make informed choices only when the menu described what would actually reach their plates.",
+        "zh": "终菜单列确认配料与晚收时替换。厨房问专业人员处理规范，不从本地供应故事推出安全。待客靠诚实界限，菜单真实才能让宾客知情选择。"
+      }
+    ],
+    "id": "ch12-hidden-01",
+    "order": 1,
+    "level": "Advanced+ · 条件与证据核对",
+    "progressionStage": 1,
+    "progressionBasis": "承接本章第六篇；核对观察与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "carrot",
+        "meaning": "胡萝卜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæɹət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "beef",
+        "meaning": "牛肉",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbif/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cabbage",
+        "meaning": "洋白菜，卷心菜，甘蓝",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæbədʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "corn",
+        "meaning": "玉米；谷物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɔɹn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "chicken",
+        "meaning": "鸡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃɪkən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "fish",
+        "meaning": "鱼",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "food",
+        "meaning": "食物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfud/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "livestock",
+        "meaning": "家畜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlaɪvˌstɑk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mushroom",
+        "meaning": "蘑菇",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmʌʃɹum/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mutton",
+        "meaning": "羊肉",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmʌtən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "onion",
+        "meaning": "洋葱",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʌnjən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pond",
+        "meaning": "池塘",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɑnd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pea",
+        "meaning": "豌豆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pork",
+        "meaning": "猪肉",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɔɹk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "potato",
+        "meaning": "马铃薯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/pəˈteɪˌtoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "radish",
+        "meaning": "樱桃萝卜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹædɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "provision",
+        "meaning": "供应；预备",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/pɹəˈvɪʒən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pudding",
+        "meaning": "冷布丁",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpʊdɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "scallion",
+        "meaning": "大葱",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈskæljən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "rod",
+        "meaning": "杆，竿",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹɑd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "salad",
+        "meaning": "色拉",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsæləd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tomato",
+        "meaning": "番茄",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/təˈmeɪˌtoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "turkey",
+        "meaning": "火鸡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɝki/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "turnip",
+        "meaning": "芜菁",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɝnəp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vegetable",
+        "meaning": "蔬菜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvedʒtəbl/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "课程编辑英式宽式音标；待真机试听"
+      },
+      {
+        "word": "reap crops",
+        "meaning": "收割庄稼",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈɹip ˈkɹɑps/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 26
+  },
+  {
+    "chapter": 12,
+    "title": "The Bowl That Changed the Order",
+    "titleZh": "改变点单的一只碗",
+    "story": [
+      {
+        "en": "The harvest supper moved from a restaurant room to a school refectory when bookings increased. A cafeteria supervisor warned that a buffet and a banquet required different service arrangements. Amir could cater for more guests only after checking those conditions; adding a barbecue to the order would create another task, not merely another line on a menu.",
+        "zh": "订位增加，晚餐从餐厅房间移至学校食堂。管理员说明自助餐与宴会服务不同。阿米尔核条件才扩大接待，烧烤不是菜单加一行那么简单。"
+      },
+      {
+        "en": "The cook revised the recipe around the available cooker, stove and oven. A microwave oven in the staff room was not automatically part of the kitchen equipment. An old furnace shown in a heritage display had no role in preparing the meal. Amir recorded which appliance served which process before calculating capacity.",
+        "zh": "厨师按可用炊具、炉灶和烤箱改食谱。员工室微波炉不能自动算厨房设备，遗产展旧熔炉也不参与做饭。先记用途再算容量。"
+      },
+      {
+        "en": "A pan and a pot occupied the main bench, while a kettle stood near a bowl and a lidded dish. A missing lid changed the storage arrangement. Staff used a tray to carry the correct set rather than borrowing an attractive ceramic container from the exhibition. A fish bowl on a display table was clearly separated from equipment intended for food.",
+        "zh": "长柄锅、罐锅在台上，水壶靠碗与带盖盘。缺盖改变储放。员工用托盘搬正确器具，不借展览陶器。展桌鱼缸明确与食具分开。"
+      },
+      {
+        "en": "The service team compared porcelain with a silver-coloured set, then checked the actual material instead of relying on appearance. A fork, knife and spoon were counted for each place. A saucer belonged with a cup, while a mug and a glass required different handling. The number of clean seats did not establish the number of complete settings.",
+        "zh": "服务组比瓷器与银色餐具，查实际材质不凭外观。逐席数叉刀勺，碟配杯，带柄杯和玻璃杯处理不同。干净座位数不代表完整餐位数。"
+      },
+      {
+        "en": "The supervisor called the larger service “a different kettle of fish”, meaning a different kind of problem. Amir’s final plan linked each dish to equipment, staff and timing. The meal could now be delivered without pretending that the successful service of a small group proved the kitchen could serve any number of people in the same way.",
+        "zh": "管理员以另一码事形容扩大服务。终计划将菜与设备人员时序相连，不把小组接待成功当可无限复制的证明。"
+      }
+    ],
+    "id": "ch12-hidden-02",
+    "order": 2,
+    "level": "Advanced+ · 解释比较",
+    "progressionStage": 2,
+    "progressionBasis": "比较证据及竞争解释",
+    "time": "25–45 min",
+    "newCoreWords": [
+      {
+        "word": "banquet",
+        "meaning": "宴会",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbæŋkwət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "barbecue",
+        "meaning": "烧烤野餐；烤架",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɑɹbɪˌkju/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "buffet",
+        "meaning": "自助餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/bəˈfeɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "cater",
+        "meaning": "为……提供饮食；满足……的需要",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkeɪtɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cafeteria",
+        "meaning": "自助餐厅",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌkæfəˈtɪɹiə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bowl",
+        "meaning": "碗",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈboʊl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ceramic",
+        "meaning": "陶瓷的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/sɚˈæmɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cook",
+        "meaning": "烹调，烧，煮",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkʊk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dish",
+        "meaning": "碟；菜肴",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "fork",
+        "meaning": "餐叉；分岔处",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɔɹk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "furnace",
+        "meaning": "熔炉",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɝnəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "glass",
+        "meaning": "玻璃；玻璃杯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡlæs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "knife",
+        "meaning": "刀",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈnaɪf/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lid",
+        "meaning": "盖子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "kettle",
+        "meaning": "水壶",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɛtəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mug",
+        "meaning": "大杯，马克杯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmʌɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pan",
+        "meaning": "平底锅",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpæn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "order",
+        "meaning": "订单；点的餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɔɹdɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "oven",
+        "meaning": "烤炉，烤箱",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʌvən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "porcelain",
+        "meaning": "瓷器；瓷",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɔɹsələn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pot",
+        "meaning": "锅；壶",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɑt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "recipe",
+        "meaning": "食谱；秘诀",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹɛsəpi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "refectory",
+        "meaning": "（学校或其他机构的）食堂，餐厅",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/rɪˈfɛktəri/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "restaurant",
+        "meaning": "餐馆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹɛstɚˌɑnt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "silver",
+        "meaning": "银；银器",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɪlvɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "saucer",
+        "meaning": "茶托，茶碟",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɔsɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "spoon",
+        "meaning": "匙，调羹",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈspun/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stove",
+        "meaning": "炉子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstoʊv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tray",
+        "meaning": "盘，托盘",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɹeɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cooker",
+        "meaning": "炊具",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkʊkɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a fish bowl",
+        "meaning": "鱼缸",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈfɪʃ ˈboʊl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a different kettle of fish",
+        "meaning": "截然不同的人；另一码事",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈdɪfɚənt ˈkɛtəl ˈʌv ˈfɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a microwave oven",
+        "meaning": "微波炉",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈmaɪkɹəˌweɪv ˈʌvən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 33
+  },
+  {
+    "chapter": 12,
+    "title": "The Labels on the Fruit Table",
+    "titleZh": "水果桌上的标签",
+    "story": [
+      {
+        "en": "Amir’s next task was a fruit table whose labels had become detached. One berry tray contained strawberry samples, another blueberry, and a third cherry. Grape, lemon and orange deliveries carried supplier codes, while pear and plum boxes had handwritten notes. He kept uncertain labels aside instead of matching them solely by colour.",
+        "zh": "阿米尔整理脱落水果标签。莓果盘分别是草莓、蓝莓和樱桃，葡萄柠檬橙有供货码，梨李箱只有手写注。待核标签先放一边，不只按颜色猜。"
+      },
+      {
+        "en": "A kiwi, papaya and watermelon were intended for a demonstration of preparation, alongside a nut sample with its hull. A fruit core was displayed separately from edible portions. Staff would slice or squeeze suitable demonstration pieces under the kitchen procedure; visitors were not invited to assume that every object on the table was ready to eat.",
+        "zh": "猕猴桃木瓜西瓜供准备演示，另放带壳坚果。果核与可食份分开，员工按厨房流程切榨，访客不能以为展物都可即食。"
+      },
+      {
+        "en": "A jar of jam had been prepared with sugar, but the label did not state how much had been used to sweeten it. Sweet, sour and salty described different tastes, not reliable measures of composition. Amir asked the cook to stir and soak practice ingredients only within the planned demonstration, keeping the recorded recipe available for questions.",
+        "zh": "果酱用了糖却未标添加量。甜、酸和咸是味觉描述，不是可靠成分测量。搅拌浸泡依既定演示，食谱记录供核问。"
+      },
+      {
+        "en": "A separate station compared a paste with ketchup, mustard and wasabi. A dry spice could make a dish spicy without being the same ingredient as a sauce. A strip of paper carrying the source code was not a serving utensil, and a dip container required its own label rather than borrowing the name of the nearest dish.",
+        "zh": "另站比糊状物、番茄酱、芥末酱及山葵。干香料可使菜辣，却非同一种酱。写溯源码的纸条不当食具，蘸料容器也需自身标签。"
+      },
+      {
+        "en": "The corrected table showed the ingredient, intended use and source record for each sample. Amir added plain descriptions where a local name might be unfamiliar. Guests could enjoy the variety without having to infer contents from appearance, and the kitchen could explain a substitution without making a confident claim that its labels no longer supported.",
+        "zh": "更正桌标每样配料、用途与来源，并补陌生地方名说明。宾客无需凭外观猜内容，厨房换料也能给有记录依据的解释。"
+      }
+    ],
+    "id": "ch12-hidden-03",
+    "order": 3,
+    "level": "Advanced+ · 多变量推理",
+    "progressionStage": 3,
+    "progressionBasis": "同时考虑测量、机制与参与条件",
+    "time": "25–45 min",
+    "newCoreWords": [
+      {
+        "word": "berry",
+        "meaning": "浆果",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "core",
+        "meaning": "果核",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/kɔː/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "cherry",
+        "meaning": "樱桃；樱桃树",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dip",
+        "meaning": "蘸；浸",
+        "pos": "v./n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɪp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "grape",
+        "meaning": "葡萄",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡɹeɪp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hull",
+        "meaning": "（果实等的）外壳；船体",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhʌl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "kiwi",
+        "meaning": "猕猴桃",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkiwi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "jam",
+        "meaning": "果酱",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒæm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ketchup",
+        "meaning": "番茄酱",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɛtʃəp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lemon",
+        "meaning": "柠檬",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɛmən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mustard",
+        "meaning": "芥末；芥菜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmʌstɚd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "nut",
+        "meaning": "坚果；螺母",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈnʌt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "orange",
+        "meaning": "橙子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɔɹəndʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "papaya",
+        "meaning": "番木瓜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/pəˈpaɪə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "plum",
+        "meaning": "李子；梅子",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈplʌm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "paste",
+        "meaning": "糊状物；面团",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpeɪst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pear",
+        "meaning": "梨",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɛɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "slice",
+        "meaning": "薄片；切片",
+        "pos": "n./v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 158,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈslaɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "spicy",
+        "meaning": "辛辣的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈspaɪsi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sugar",
+        "meaning": "糖",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʃʊɡɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stir",
+        "meaning": "搅动；（使）行动",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɝ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "soak",
+        "meaning": "浸泡；使湿透",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsoʊk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "squeeze",
+        "meaning": "挤压",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈskwiz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "strip",
+        "meaning": "剥去，除去",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɹɪp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sour",
+        "meaning": "酸的；闷闷不乐的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsaʊɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sweet",
+        "meaning": "甜的；愉快的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈswit/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wasabi",
+        "meaning": "山葵；山葵根",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/wəˈsɑbi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "strawberry",
+        "meaning": "草莓",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈstɹɔˌbɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "blueberry",
+        "meaning": "蓝莓",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbluˌbɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "watermelon",
+        "meaning": "西瓜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 151,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈwɔtɚˌmɛlən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "salty",
+        "meaning": "咸的；含盐的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsɔlti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sweeten",
+        "meaning": "使变甜；收买，讨好",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈswitən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a dry spice",
+        "meaning": "干香料",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈdɹaɪ ˈspaɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 33
+  },
+  {
+    "chapter": 12,
+    "title": "The Bakery beside the Supper Room",
+    "titleZh": "晚餐厅旁的面包房",
+    "story": [
+      {
+        "en": "A baker offered to supply the supper from a nearby bakery. The first list mixed a biscuit order with plans for pancake, pie and pizza demonstrations. Amir asked which items would arrive prepared and which required work on site. A successful breakfast delivery did not establish the bakery’s capacity for the later meal.",
+        "zh": "附近面包师愿供晚餐。首单把饼干与薄饼、派、比萨演示混合。阿米尔问哪些成品送达、哪些现场做，早餐送货成功不证明晚餐容量。"
+      },
+      {
+        "en": "The service schedule separated breakfast, lunch, brunch and dinner from the community supper. A hamburger and a sausage option needed different preparation from pasta or spaghetti. Cheese, milk and cream appeared in several recipes, so recording only the name of the finished dish would conceal important differences between versions.",
+        "zh": "时间表区分早饭午饭早午餐正餐与社区晚餐。汉堡香肠与意面要求不同。奶酪牛奶奶油用于多配方，只记成菜名会隐藏版本差异。"
+      },
+      {
+        "en": "A creamy topping did not identify every ingredient. Yogurt and ice cream were listed separately, while chocolate and vanilla described flavours that could be combined in different products. Candy for a display and popcorn for the waiting area were not counted as replacements for the meal that had been promised.",
+        "zh": "奶油状顶料不识别全成分，酸奶和冰淇淋另列，巧克力香草可在不同产品组合。展示糖果与候场爆米花不替代承诺的餐食。"
+      },
+      {
+        "en": "The toaster demonstration used toast prepared for that purpose. A tin of supplies stood beside coffee, lemonade and soda, each with its own service plan. Staff checked that the drinks table did not obstruct the main route. Amir kept the demonstration timetable separate from the timetable on which guests depended for their actual food.",
+        "zh": "烤面包机用专门面包片演示。物资罐旁咖啡柠檬饮汽水各有服务计划，饮料桌不能挡路线，演示排程与正式供餐分开。"
+      },
+      {
+        "en": "The final agreement named quantities, preparation responsibilities and the point at which a delayed item would be replaced. The bakery retained the ability to decline extra work it could not support. Amir found that a clear, limited offer produced a more generous event than an impressive list whose practical demands had never been agreed.",
+        "zh": "终协议定数量责任与延迟替换点，面包房可拒承接不了的加单。清楚有限承诺，比需求未协商的长清单更能支持慷慨活动。"
+      }
+    ],
+    "id": "ch12-hidden-04",
+    "order": 4,
+    "level": "Advanced+ · 多变量推理",
+    "progressionStage": 3,
+    "progressionBasis": "同时考虑测量、机制与参与条件",
+    "time": "25–45 min",
+    "newCoreWords": [
+      {
+        "word": "candy",
+        "meaning": "糖果",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkændi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "biscuit",
+        "meaning": "饼干",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɪskət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "coffee",
+        "meaning": "咖啡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɑfi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cheese",
+        "meaning": "奶酪",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃiz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "chocolate",
+        "meaning": "巧克力",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃɔklət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cream",
+        "meaning": "奶油",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɹim/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hamburger",
+        "meaning": "汉堡包；汉堡牛肉饼",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhæmbɚɡɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ice cream",
+        "meaning": "冰激凌",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈaɪs ˈkɹim/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "milk",
+        "meaning": "奶",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmɪlk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pasta",
+        "meaning": "意大利面食",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɑstə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pie",
+        "meaning": "馅饼，派",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpaɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pizza",
+        "meaning": "比萨饼",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpitsə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sausage",
+        "meaning": "香肠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɔsədʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "soda",
+        "meaning": "苏打水；碳酸钠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsoʊdə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "supper",
+        "meaning": "晚餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsʌpɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "spaghetti",
+        "meaning": "意大利细面条",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 154,
+        "sourceKind": "index-headword",
+        "ipa": "/spəˈɡɛti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tin",
+        "meaning": "锡；罐头",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "toast",
+        "meaning": "向……祝酒，为……干杯；烤",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtoʊst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vanilla",
+        "meaning": "香草",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 155,
+        "sourceKind": "index-headword",
+        "ipa": "/vəˈnɪlə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "yogurt",
+        "meaning": "酸奶",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈjoʊɡɚt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "breakfast",
+        "meaning": "早餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbɹɛkfəst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lunch",
+        "meaning": "午餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈlʌntʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "brunch",
+        "meaning": "早午餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbɹʌntʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dinner",
+        "meaning": "（中午或晚上吃的）正餐",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdɪnɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pancake",
+        "meaning": "烙饼，薄饼",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 148,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpænˌkeɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lemonade",
+        "meaning": "柠檬饮料",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈlɛməˈneɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "popcorn",
+        "meaning": "爆米花",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpɑpˌkɔɹn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "creamy",
+        "meaning": "含乳脂的；奶油色的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkɹimi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "baker",
+        "meaning": "面包师",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbeɪkɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bakery",
+        "meaning": "面包店",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbeɪkɚi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "toaster",
+        "meaning": "烤面包片机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈtoʊstɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 31
+  },
+  {
+    "chapter": 12,
+    "title": "The Guest Whose Choices Were Missing",
+    "titleZh": "选择未被记录的宾客",
+    "story": [
+      {
+        "en": "A guest described herself as a foodie, while a reviewer called the cook a gourmet. Neither description told Amir what the guest could comfortably eat. The kitchen’s chief concern was to record dietary requests clearly, not infer them from someone’s appearance, appetite or reputation for enjoying delicious food.",
+        "zh": "宾客自称吃货，评论者称厨师美食家，都不说明她能舒适吃什么。厨房首要关注饮食要求，不凭外貌食量和爱美食名声推断。"
+      },
+      {
+        "en": "One guest was on a diet; another arrived hungry after a long journey. A beefy volunteer assumed that everyone would want his portion size. Amir asked the team to treat each request individually. The treatment of a guest mattered as much as the menu, and a cheerful promise that everything was yummy could not replace an accurate account of ingredients.",
+        "zh": "有人节食，有人长途后饥饿。壮实志愿者误认人人要同份量。阿米尔要求逐人对待，待遇同菜单重要，夸都好吃不能代替配料说明。"
+      },
+      {
+        "en": "A demonstration model explained how people chew and swallow without turning the event into a lesson in individual digestion. A child wanted to lick a display spoon and suck a sweet left beside it. Staff moved the demonstration objects away from serving food, keeping a piece of gum and an inedible model out of the meal area.",
+        "zh": "模型解释咀嚼吞咽，不评个人消化。孩子想舔演示勺、吮旁边糖，员工将演示物、口香糖和不可食模型与供餐区分开。"
+      },
+      {
+        "en": "A strong perfume near the tasting table affected one visitor’s experience. The organiser recorded that problem in a diary rather than assuming the guest had chosen to look sour. Personal reactions could differ, and a serving complaint did not justify an improvised diagnosis. Qualified staff would handle any health concern within their responsibility.",
+        "zh": "浓香水影响一访客品尝。组织者记入日记，不认定她故意拉长脸。感受可不同，服务投诉不支持临场诊断，健康问题交责任专业人员。"
+      },
+      {
+        "en": "The revised welcome process let guests ask questions privately and decline a dish without explanation. Amir’s report linked hospitality with informed choice rather than universal praise. The kitchen could reap the benefits of careful preparation only if people retained control over what they ate and if the record of their needs reached the staff actually serving them.",
+        "zh": "新接待允许私问和无须解释地拒菜。阿米尔将待客连到知情选择而非统一称赞。准备要见效，宾客须能决定吃什么，其需要也须传至实际服务者。"
+      }
+    ],
+    "id": "ch12-hidden-05",
+    "order": 5,
+    "level": "Advanced+ · 反证与局限",
+    "progressionStage": 4,
+    "progressionBasis": "辨析误差、反证及证据边界",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "chew",
+        "meaning": "咀嚼",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtʃu/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "delicious",
+        "meaning": "美味的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/dɪˈlɪʃəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "gourmet",
+        "meaning": "美食家",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡʊɹˌmeɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "gum",
+        "meaning": "口香糖；树胶",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡʌm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lick",
+        "meaning": "舔",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "perfume",
+        "meaning": "香味，芳香；香水",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/pɚˈfjum/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "reap",
+        "meaning": "收割；收获",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 152,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹip/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "suck",
+        "meaning": "吮吸",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsʌk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "swallow",
+        "meaning": "咽下，吞下",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 157,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈswɑloʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "treat",
+        "meaning": "款待；对待；治疗",
+        "pos": "n./v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɹit/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "yummy",
+        "meaning": "美味的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈjʌmi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "foodie",
+        "meaning": "美食家，吃货",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfudi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "treatment",
+        "meaning": "对待；处理；治疗",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈtɹitmənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "inedible",
+        "meaning": "不宜食用的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪˈnɛdəbəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "chief",
+        "meaning": "首领，头目",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 147,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈtʃif/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "beefy",
+        "meaning": "强壮的；肥胖的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbifi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "diary",
+        "meaning": "日记",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 153,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdaɪɚi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hungry",
+        "meaning": "饥饿的；渴望的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈhʌŋɡɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "digestion",
+        "meaning": "消化；消化能力",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/daɪˈdʒɛstʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "on a diet",
+        "meaning": "进行节食",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈɑn ə ˈdaɪət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "look sour",
+        "meaning": "满脸不高兴",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 156,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈlʊk ˈsaʊɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 21
+  },
+  {
+    "chapter": 12,
+    "title": "The Bar with a Different Purpose",
+    "titleZh": "用途不同的吧台",
+    "story": [
+      {
+        "en": "The final room plan placed a temporary bar beside the family tasting area. Amir questioned the arrangement before approving the sign. A drink station could serve several purposes, but the word bar did not tell visitors whether alcohol would be offered or which part of the programme was intended for them.",
+        "zh": "终布局把临时吧台设家庭品尝区旁。阿米尔先问用途：饮料站有多功能，吧台一词不说明是否供酒或面向谁。"
+      },
+      {
+        "en": "A heritage display included sealed examples of brandy, whisky and other liquor. An alcoholic beverage in an exhibition was not automatically a serving option. The organisers kept display stock separate from anything offered to guests and used clear, specific labels instead of a single decorative sign suggesting that every bottle had the same purpose.",
+        "zh": "历史展有密封白兰地、威士忌等烈酒，展览酒不自动成为供应选项。展品与供餐存货分开，用具体标签，不以装饰牌混同所有瓶用途。"
+      },
+      {
+        "en": "An actor rehearsing a scene was instructed to appear drunk. The director used an empty prop, while the volunteer managing the service remained sober. Amir recorded the distinction because a photograph of the rehearsal could otherwise be mistaken for evidence of how staff had behaved during the public event.",
+        "zh": "演员排演需显醉态，导演用空道具，服务志愿者保持清醒。阿米尔记录区分，避免排练照被误当公众活动中员工行为证据。"
+      },
+      {
+        "en": "A cigarette packet, a cigar case and a tobacco advertisement belonged to the historical display. They were presented as records of past marketing, not as items for visitors to try. The team checked sight lines so that a commercial image would not appear to be a current endorsement when seen without its explanatory caption.",
+        "zh": "烟盒、雪茄盒与烟草广告属于历史记录，不供试用。团队查视线，防脱离说明的商业图被当今背书。"
+      },
+      {
+        "en": "The completed plan separated interpretation, performance and service. Amir’s final report described those boundaries and retained the decisions behind them. The event could discuss familiar products critically without treating familiarity as permission to use them, and visitors could understand what was actually offered before making a choice about taking part.",
+        "zh": "终方案分开诠释、表演和服务，报告保存界限及理由。活动可批判讨论熟悉产品，不把熟悉当使用许可，访客先知道供什么再选择参与。"
+      }
+    ],
+    "id": "ch12-hidden-06",
+    "order": 6,
+    "level": "Advanced+ · 综合判断",
+    "progressionStage": 5,
+    "progressionBasis": "在约束下形成可复核且可修订的判断",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "alcohol",
+        "meaning": "酒精，乙醇；酒",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈælkəˌhɑl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "brandy",
+        "meaning": "白兰地酒",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɹændi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bar",
+        "meaning": "酒吧；吧台",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 146,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɑɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cigarette",
+        "meaning": "香烟",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌsɪɡɚˈɛt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "drink",
+        "meaning": "饮，喝；喝酒",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɹɪŋk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "drunk",
+        "meaning": "醉的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɹʌŋk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "liquor",
+        "meaning": "烈性酒",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɪkɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sober",
+        "meaning": "清醒的；头脑清醒的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsoʊbɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tobacco",
+        "meaning": "烟草",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "index-headword",
+        "ipa": "/təˈbæˌkoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "whisky",
+        "meaning": "威士忌酒",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwɪski/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "alcoholic",
+        "meaning": "酒精的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 149,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌælkəˈhɑlɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cigar",
+        "meaning": "雪茄烟",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 12",
+        "sourcePage": 150,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/sɪˈɡɑɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 12
+  },
+  {
+    "chapter": 13,
+    "title": "The Building beside the Model",
+    "titleZh": "模型旁的建筑",
+    "story": [
+      {
+        "en": "After comparing a drawing with the ground beneath it, Eva joined an architect reviewing a proposed community building. A model showed where staff hoped to build, but the site had not yet been assessed for every intended use. The class would distinguish an established fact from an attractive feature of the drawing.",
+        "zh": "比较图纸与地基后，伊娃参加社区建筑评审。模型标拟建处，但场地尚未按全部用途评估，须区分已确认事实与好看设计。"
+      },
+      {
+        "en": "The founder of the project wanted to establish a permanent workshop. A foundation supported the idea, while the structural foundation required a different kind of investigation. Eva kept the organisation’s history separate from the question of whether the ground could support the proposed structure. One kind of confidence could not replace the other. A skyscraper in the neighbouring model demonstrated height, but its scale could not determine whether this much smaller building met local needs.",
+        "zh": "发起者想设永久工坊。基金支持想法，而结构地基需另一调查。伊娃将机构历史与地面能否承载分开，一类信心不能代替另一证据。旁边模型中的摩天楼展示高度，但尺度不能决定这座小建筑是否满足本地需求。"
+      },
+      {
+        "en": "A steel frame appeared simple on the model’s grid. The erection and construction of a full building would involve connections that the miniature did not represent. The team could construct a classroom demonstration without claiming authority over the actual work. A steely determination to finish was not evidence of stability.",
+        "zh": "模型网格上钢架简单，实际竖立建造涉及模型未表现连接。班级能搭课堂示范，不能据此主导实际工程，坚决完成也不证明稳定。"
+      },
+      {
+        "en": "The location was situated beside a familiar landmark at the edge of a residential block. Staff needed to locate access routes, not just the building itself. An unstable temporary barrier had already changed one route. Eva asked the planners to explain concretely which conditions were stable enough to support their proposal and which still required specialist checking.",
+        "zh": "地点在住宅街区边地标旁，不仅要定位楼，还要定位通路。不稳临时屏障已改路线，伊娃要求具体说明哪些条件稳定、哪些待专家查。"
+      },
+      {
+        "en": "The revised plan listed assumptions beside the decisions they affected. The establishment of the workshop could proceed in stages, leaving room to change the design when new evidence arrived. Eva’s report showed why a model was valuable as a tool for asking questions, while remaining an incomplete representation of the place people would eventually enter.",
+        "zh": "新方案把假设放在受影响决策旁，工坊成立分阶段，可据新证据改。报告说明模型能提问题，但仍非人最终进入之处的完整代表。"
+      }
+    ],
+    "id": "ch13-hidden-01",
+    "order": 1,
+    "level": "Advanced+ · 条件与证据核对",
+    "progressionStage": 1,
+    "progressionBasis": "承接本章第六篇；核对观察与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "build",
+        "meaning": "建造；开发",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɪld/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "block",
+        "meaning": "街区；大楼；阻挡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈblɑk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "construct",
+        "meaning": "建造",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/kənˈstɹʌkt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "erection",
+        "meaning": "建筑，建造",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ɪˈɹɛkʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "grid",
+        "meaning": "栅栏；网格；输电网",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡɹɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "landmark",
+        "meaning": "地标；里程碑",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlændˌmɑɹk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "locate",
+        "meaning": "放置，建立；找到",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈloʊˌkeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "site",
+        "meaning": "地点",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "situated",
+        "meaning": "位于…… 的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɪtʃuˌeɪtɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "skyscraper",
+        "meaning": "摩天大楼",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈskaɪˌskɹeɪpɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "steel",
+        "meaning": "钢铁",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstil/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stability",
+        "meaning": "稳定（性）",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/stəˈbɪlɪti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "structure",
+        "meaning": "建筑物；结构",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɹʌktʃɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "architect",
+        "meaning": "建筑师",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɑɹkəˌtɛkt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "structural",
+        "meaning": "结构上的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈstɹʌktʃɚəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "construction",
+        "meaning": "建造；建造物；结构",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/kənˈstɹʌkʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "established",
+        "meaning": "已确立的，已被确认的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɪˈstæblɪʃt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "establishment",
+        "meaning": "建立，成立；机构",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɪˈstæblɪʃmənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "building",
+        "meaning": "建筑物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbɪldɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "foundation",
+        "meaning": "基础；基金会",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/faʊˈndeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "founder",
+        "meaning": "创建者",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfaʊndɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "concretely",
+        "meaning": "具体地",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkɑnˌkɹitli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "steely",
+        "meaning": "强硬的，坚决的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈstili/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stable",
+        "meaning": "稳定的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsteɪbəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unstable",
+        "meaning": "不稳定的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ənˈsteɪbəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "location",
+        "meaning": "地点",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/loʊˈkeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 26
+  },
+  {
+    "chapter": 13,
+    "title": "A Room for More than One Life",
+    "titleZh": "容纳不同生活的一间房",
+    "story": [
+      {
+        "en": "The workshop proposal included temporary accommodation, but the first plan described every room as a flat. Eva compared an apartment with the shared facilities of a hostel. A dwelling suitable for a short visit did not automatically become a place where a family could reside for months. Habitable conditions depended on the actual use.",
+        "zh": "工坊拟含临住，首案却都叫公寓。伊娃比较独立套房与旅舍共享设施，适合短访的居所不自动适合家庭住数月，宜居看用途。"
+      },
+      {
+        "en": "Residents discussed migration and the practical choice to migrate for work. One family hoped to immigrate; another planned to emigrate. The settlement of an administrative question was different from a settlement where people would settle down. Eva kept those meanings clear while recording what a residential service needed to provide.",
+        "zh": "居民谈为工作迁移，一家想移入，一家想移出。行政事项解决与居住定居点是不同词义，伊娃分清并记录住宅服务需求。"
+      },
+      {
+        "en": "A cabin, hut and lodge appeared among the suggested designs. Promotional images also showed a villa, a mansion and a castle, none of which established what the project could afford or maintain. A shed could shelter tools without becoming accommodation. People who would inhabit the space needed more than a name that sounded welcoming.",
+        "zh": "小屋、棚屋、旅舍皆被提议，宣传还画别墅豪宅城堡，却不证明项目负担维护得起。棚可蔽工具不等于住人，居者需要超过好听名称。"
+      },
+      {
+        "en": "The team planned how to furnish a room, checking the furniture needed for a living room, a parlour used for meetings and a shared kitchen. A parent asked where a cradle could stand without blocking a route. A recording of a cradle song enriched the exhibition about home, but it did not solve that practical question. A family could settle in the district without immediately obtaining a permanent home.",
+        "zh": "团队按起居室、会客厅及共厨用途配家具。家长问摇篮如何放不挡路。摇篮曲录音丰富家的展览，却不解决摆放。一家人可在当地安顿，却未必立即拥有永久住所。"
+      },
+      {
+        "en": "The revised residence plan named the intended occupants, length of stay and facilities actually available. It left a small room unallocated until access requirements were known. Eva concluded that a responsible housing description should explain what life the space could support, rather than borrow an attractive building type and assume that its promise would become real.",
+        "zh": "新居住计划注明谁住、多久、有什么，留小房待明确通行需要。报告认为描述应说明空间支持哪种生活，而非借建筑名称许愿。"
+      }
+    ],
+    "id": "ch13-hidden-02",
+    "order": 2,
+    "level": "Advanced+ · 解释比较",
+    "progressionStage": 2,
+    "progressionBasis": "比较证据及竞争解释",
+    "time": "25–45 min",
+    "newCoreWords": [
+      {
+        "word": "apartment",
+        "meaning": "公寓套房",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈpɑɹtmənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "castle",
+        "meaning": "城堡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæsəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cabin",
+        "meaning": "小木屋；（船上的）小舱",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæbən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cradle",
+        "meaning": "摇篮；发源地",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɹeɪdəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dwelling",
+        "meaning": "住所",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdwɛlɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flat",
+        "meaning": "单元房，公寓",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/flæt/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "furnish",
+        "meaning": "为……配备家具陈设",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɝnɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hostel",
+        "meaning": "廉价招待所",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɑstəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hut",
+        "meaning": "小屋，棚屋",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhʌt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "inhabit",
+        "meaning": "居住于",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌɪnˈhæbət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "kitchen",
+        "meaning": "厨房，灶间",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɪtʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mansion",
+        "meaning": "宅第，公馆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmænʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "living room",
+        "meaning": "客厅，起居室",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɪvɪŋ ˈɹum/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lodge",
+        "meaning": "租住",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɑdʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "migrate",
+        "meaning": "迁徙；移居",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmaɪˌɡɹeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "parlour",
+        "meaning": "客厅",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɑɹlɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "room",
+        "meaning": "房间；空间",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹum/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "reside",
+        "meaning": "居住",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ɹɪˈzaɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "shed",
+        "meaning": "棚屋",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʃɛd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "shelter",
+        "meaning": "庇护处；掩蔽 庇护；遮蔽",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʃɛltɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "settle",
+        "meaning": "解决；在……定居，使定居",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɛtəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "villa",
+        "meaning": "乡间别墅",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvɪlə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "residence",
+        "meaning": "居住；住处",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɹɛzɪdəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "residential",
+        "meaning": "住宅",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɹɛzɪˈdɛnʃəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "habitable",
+        "meaning": "适合居住的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈhæbətəbəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "migration",
+        "meaning": "迁徙；移居",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/maɪˈɡɹeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "immigrate",
+        "meaning": "（从外地）",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɪməˌɡɹeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "emigrate",
+        "meaning": "移居国外",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɛməˌɡɹeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "settlement",
+        "meaning": "解决；定居点",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsɛtəlmənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "settle down",
+        "meaning": "定居下来；平静下来",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 161,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈsɛtəl ˈdaʊn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a cradle song",
+        "meaning": "摇篮曲",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈkɹeɪdəl ˈsɔŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 31
+  },
+  {
+    "chapter": 13,
+    "title": "The Entrance Nobody Had Drawn",
+    "titleZh": "图上遗漏的入口",
+    "story": [
+      {
+        "en": "At the next review, Eva discovered that the model’s main entry was not the entrance visitors would use. A delivery obstruction blocked it. To enter through a side door, people would have to cross an outside path absent from the drawing. The exit route also differed once temporary equipment occupied the inner hall.",
+        "zh": "复审时发现模型主入口不是实际访客入口，交货阻挡需走图上未画外路，临设还改变出口和内厅路线。"
+      },
+      {
+        "en": "An inward-opening door and an outward-opening door required different clear spaces. The plan placed a stair beside an escalator without explaining which storey each reached. A sign for upstairs could not replace information for someone who needed a route downstairs. Eva asked the team to test the journey in both directions.",
+        "zh": "内开门与外开门留空不同。楼梯和扶梯相邻却未说明到哪层，上楼标牌不替代需下楼者路线。伊娃要求双向走测。"
+      },
+      {
+        "en": "At reception, a receptionist tried to reserve a room while checking a delivery into the store. A photo booth had been placed beside an information booth, drawing a queue across the passage. Moving a bench helped one corner but shifted the obstacle to the next. The team traced the whole route instead of celebrating the first uncluttered view.",
+        "zh": "接待员边订房边核入库。一照相亭靠信息亭，队列横过通道，移长凳改善一角却把障碍推下一处。团队追全程不只看第一眼整齐。"
+      },
+      {
+        "en": "A nearby mall and plaza were proposed as alternative venues. A travel plaza on the main road served another purpose, while a former casino had different access arrangements again. The expanse visible on an overhead image did not establish the usable space at ground level. Peripheral services on the periphery of the site still affected the building’s daily operation.",
+        "zh": "附近购物中心广场可替代，公路服务区另有用途，旧赌场通行又不同。俯拍大片空间不证明地面可用，边缘服务也影响楼内运行。"
+      },
+      {
+        "en": "The revised venue plan recorded the route, its constraints and who would check temporary changes. Expansion was postponed until the original arrangement had been tested with users. Eva’s report linked a clear entrance to the wider system of movement, storage and service, showing why a single doorway could not be judged independently of what happened on either side.",
+        "zh": "新场地方案记路线约束与临变核查人，原安排经用户测试再扩。报告说明入口关联移动储存服务，不能独立于两侧活动判断。"
+      }
+    ],
+    "id": "ch13-hidden-03",
+    "order": 3,
+    "level": "Advanced+ · 多变量推理",
+    "progressionStage": 3,
+    "progressionBasis": "同时考虑测量、机制与参与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "casino",
+        "meaning": "赌场",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/kəˈsinoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "booth",
+        "meaning": "售货摊；电话亭；小隔间",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbuθ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bench",
+        "meaning": "长凳",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɛntʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "escalator",
+        "meaning": "自动扶梯，滚梯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛskəˌleɪtɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "enter",
+        "meaning": "进入",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛntɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "exit",
+        "meaning": "出口；退场；离去 离去",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛɡzɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "entry",
+        "meaning": "进入；进入权",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛntɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "expanse",
+        "meaning": "广阔，辽阔",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/ɪkˈspæns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "inner",
+        "meaning": "内部的；内心的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 169,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɪnɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "inward",
+        "meaning": "向内的；内心的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 169,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɪnwɚd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mall",
+        "meaning": "购物中心",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmɔl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "peripheral",
+        "meaning": "外围的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/pɚˈɪfɚəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "plaza",
+        "meaning": "广场；购物中心",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈplɑzə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "outside",
+        "meaning": "外部；在外面",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈaʊˈtsaɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "outward",
+        "meaning": "向外的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈaʊtwɚd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "reception",
+        "meaning": "接待处",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "index-headword",
+        "ipa": "/ɹɪˈsɛpʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "reserve",
+        "meaning": "储备（量）；自然保护区 预订",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ɹɪˈzɝv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "store",
+        "meaning": "商店；贮存物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɔɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "storey",
+        "meaning": "楼层",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɔɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stair",
+        "meaning": "楼梯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɛɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "venue",
+        "meaning": "发生地点，举行场所",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvɛnju/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "obstacle",
+        "meaning": "障碍；障碍物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɑbstəkəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "obstruction",
+        "meaning": "妨碍",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əbˈstɹʌkʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "upstairs",
+        "meaning": "在楼上",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əpˈstɛɹz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "downstairs",
+        "meaning": "在楼下",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdaʊnˈstɛɹz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "receptionist",
+        "meaning": "接待员",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɹɪˈsɛpʃənɪst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "periphery",
+        "meaning": "外围，边缘",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɚˈɪfɚi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "space",
+        "meaning": "空间",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈspeɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a photo booth",
+        "meaning": "自助快照亭",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈfoʊˌtoʊ ˈbuθ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a travel plaza",
+        "meaning": "公路服务区",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈtɹævəl ˈplɑzə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 30
+  },
+  {
+    "chapter": 13,
+    "title": "The Water beneath the Floor",
+    "titleZh": "地板下的水",
+    "story": [
+      {
+        "en": "A damp patch delayed the building trial. The carpenter could see damage in one layer of the floor, but its source remained uncertain. Cutting with a saw or removing a screw would change the evidence, so Eva recorded the condition before qualified staff decided how to investigate. A hook and a loose pole were secured away from the working area.",
+        "zh": "湿斑推迟试用。木匠见一层地板受损却未明来源，锯切或拆螺钉会改证据，伊娃先记录，再由专业人调查，松钩和杆移离工作区。"
+      },
+      {
+        "en": "The team studied a safe model of a lever and a masonry wall. A brick in a miniature structure could be moved easily; a load-bearing part of the actual building could not. A specialist would check whether the wall was plumb. Eva kept a clear boundary between a teaching model and permission to alter the site.",
+        "zh": "团队研究安全杠杆及砖石模型。小模型砖易移，实际承重构件不能随移，墙是否垂直须专家查。教学模型不赋现场改造权。"
+      },
+      {
+        "en": "A basin in the lavatory had been labelled a washbowl on an older drawing. The bath was elsewhere, and a place to bathe was not intended as a store. Instructions to flush the toilet belonged beside the correct fixture. The team checked names and connections rather than assume that two similar symbols represented the same equipment.",
+        "zh": "洗手间水盆旧图称洗脸盆，浴盆另处，洗浴区也非仓库。冲厕指令需贴对设备。团队核名称连接，不把相似符号当同物。"
+      },
+      {
+        "en": "The water supply record mentioned a reservoir behind a dam, while the wet patch lay near a cellar fireplace. Neither fact alone identified the cause. An airtight cover might change ventilation, and a surface could radiate heat unevenly. Qualified staff considered those conditions before recommending an installation or modification. The toilet also needed an accessible handle rather than a change in its label alone.",
+        "zh": "供水记录提水坝后水库，湿斑却近地下室壁炉，二者都不单独定因。密闭盖可能改变通风，表面散热不同，专业人员先考条件再改装。厕所还需便于使用的把手，不能只改标签。"
+      },
+      {
+        "en": "The public assembly used another room while maintenance continued. Eva’s final record linked each observation to the decision it supported and named the work still incomplete. The delay became a useful test of the project’s discipline: the team preserved uncertainty where necessary instead of treating an urgent opening date as evidence that the building was ready.",
+        "zh": "公众集会暂换房，维护继续。记录关联观察与决定，列未完工。开业急迫不能作为楼已就绪的证据，延迟检验了项目守住不确定性的能力。"
+      }
+    ],
+    "id": "ch13-hidden-04",
+    "order": 4,
+    "level": "Advanced+ · 反证与局限",
+    "progressionStage": 4,
+    "progressionBasis": "辨析误差、反证及证据边界",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "airtight",
+        "meaning": "密封的，不透气的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛɹˌtaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "carpenter",
+        "meaning": "木匠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɑɹpəntɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "basin",
+        "meaning": "盆；盆地",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbeɪsən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bath",
+        "meaning": "洗澡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbæθ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cellar",
+        "meaning": "地窖；地下室",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɛlɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dam",
+        "meaning": "水坝",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 167,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdæm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "fireplace",
+        "meaning": "壁炉",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfaɪɚˌpleɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hook",
+        "meaning": "钩，钩状物；勾拳",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhʊk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lever",
+        "meaning": "杠杆；操纵杆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɛvɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lavatory",
+        "meaning": "盥洗室，厕所",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlævəˌtɔɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "layer",
+        "meaning": "层",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 162,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈleɪɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "plumb",
+        "meaning": "（表示垂直度等的）铅锤",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 167,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈplʌm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pole",
+        "meaning": "竿，杆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "index-headword",
+        "ipa": "/pəʊl/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "saw",
+        "meaning": "锯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 167,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɔ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "screw",
+        "meaning": "螺丝钉；螺旋桨",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 167,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈskɹu/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "toilet",
+        "meaning": "抽水马桶",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɔɪlət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "radiate",
+        "meaning": "散发（热）；发射（光）",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈreɪdiˌeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "bathe",
+        "meaning": "用水清洗",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbeɪð/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "washbowl",
+        "meaning": "洗脸盆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈwɑʃˌboʊl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "reservoir",
+        "meaning": "水库",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 165,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈrezəvwɑː/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "masonry",
+        "meaning": "砖石建筑；石工行业",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈmeɪsənɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "brick",
+        "meaning": "砖",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbɹɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "maintenance",
+        "meaning": "维持；维护，保养",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 167,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈmeɪntənəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "modification",
+        "meaning": "修改，改进",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 167,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌmɑdəfəˈkeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "assembly",
+        "meaning": "集会",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈsɛmbli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "installation",
+        "meaning": "安装的设备；安装",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪnstəˈleɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flush the toilet",
+        "meaning": "冲厕所",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈflʌʃ ðə ˈtɔɪlət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 27
+  },
+  {
+    "chapter": 13,
+    "title": "The Terrace in the Public Record",
+    "titleZh": "公共记录中的露台",
+    "story": [
+      {
+        "en": "The final proposal placed public seating on a terrace beneath a vaulted passage. A columnist praised the design as a return to the building’s original use, but Eva could not find the cited plan. An arched opening in a photograph established a shape; it did not establish who had been allowed to use the passage or how the space had functioned.",
+        "zh": "终案在拱顶通道下露台设公共座。专栏作家称恢复原用途，伊娃却找不到所引图。照片拱口只证形状，不证谁能用或用途。"
+      },
+      {
+        "en": "The archive also used vault for a secure room below the building. Visitors could easily confuse that room with the vaulted passage if the guide offered no explanation. Eva prepared separate descriptions and asked a reader unfamiliar with architecture to trace each place on the plan. Technical accuracy was not enough if the labels still led people to the wrong location.",
+        "zh": "档案另以保险库称地下安全室，容易与拱顶通道混。伊娃分写描述，让不懂建筑者按图定位。术语正确仍可能把人引错。"
+      },
+      {
+        "en": "A lobbyist supporting expansion described the plan as universally popular. The committee’s notes showed a more complex discussion, including concerns about furniture, noise and access. A reference to a cabinet meeting came from a different institution’s history and had been copied into the briefing by mistake. Eva removed the false connection without deleting the record of the error.",
+        "zh": "扩建说客称全民支持，会议记却含家具噪声通行争议。一条内阁会议引用来自另机构历史，误贴简报；伊娃删假联系而保留纠错记录。"
+      },
+      {
+        "en": "The project’s founders wanted to found a lasting community service rather than another temporary exhibition. They agreed that establishing it required a process for revising decisions after opening. The terrace could be useful under the tested arrangement while still requiring another review if visitor numbers or uses changed.",
+        "zh": "发起者要创建长久社区服务，非又一临展，遂同意开放后复审流程。试定安排可用，不等于人数用途变后仍无需检查。"
+      },
+      {
+        "en": "The published record distinguished a design intention, an observed condition and an authorised decision. Eva retained the unanswered historical question instead of resolving it through confident wording. The project could now explain both why the terrace had been chosen and what evidence would justify changing that choice, making the final plan a basis for stewardship rather than an ending to inquiry.",
+        "zh": "公开记录区分设计意图、观测条件与授权决定，保留未答历史问题。项目既能解释为何选露台，也说明何证支持改变，使终案成为维护起点。"
+      }
+    ],
+    "id": "ch13-hidden-05",
+    "order": 5,
+    "level": "Advanced+ · 综合判断",
+    "progressionStage": 5,
+    "progressionBasis": "在约束下形成可复核且可修订的判断",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "establish",
+        "meaning": "建立，设立",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ɪˈstæblɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "found",
+        "meaning": "创建，创办",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 160,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfaʊnd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "terrace",
+        "meaning": "大阳台，露天平台",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɛɹəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vault",
+        "meaning": "拱顶；金库，保险库",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvɔlt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "columnist",
+        "meaning": "专栏作家",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkɑləmnəst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vaulted",
+        "meaning": "有拱顶的，拱形的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈvɔltɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "arched",
+        "meaning": "拱形的，弧形的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 163,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɑɹtʃt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lobbyist",
+        "meaning": "说客",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈlɑbiəst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "expansion",
+        "meaning": "膨胀，扩展，扩大",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 166,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɪkˈspænʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "furniture",
+        "meaning": "家具",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 168,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfɝnɪtʃɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a cabinet meeting",
+        "meaning": "内阁会议",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 13",
+        "sourcePage": 164,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈkæbənət ˈmitɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 11
+  },
+  {
+    "chapter": 14,
+    "title": "The Journey beyond the Booking Screen",
+    "titleZh": "预订页面之外的旅程",
+    "story": [
+      {
+        "en": "After examining a route beyond its timetable, Mei planned an international field visit. The booking screen listed an airline and a flight, but it did not resolve the practical conditions of travel. A visa might expire before a proposed return, and a document already overdue for renewal could not be treated as current merely because the booking had been accepted.",
+        "zh": "梅计划国际考察，订票屏列航空公司航班却未解决旅行条件。签证可能回程前过期，待更新文件也不能因订票成功便算有效。"
+      },
+      {
+        "en": "The aviation display at the departure hall offered a useful comparison. Airplane and aeroplane named the same kind of aircraft in different varieties of English. A jet, helicopter and propeller aircraft did not share identical operating arrangements. Mei read the information without assuming that a classroom comparison qualified her to judge the safety of a real flight.",
+        "zh": "出发厅航空展比较飞机的英美叫法，喷气机、直升机及螺旋桨飞机安排不同。梅不以课堂比较自认能评真实航班安全。"
+      },
+      {
+        "en": "A model connected a turbine with power measured in horsepower, while another chart compared velocity and speed. A swift journey was not necessarily the one with the shortest flight time once transfers were included. Mei checked when the group was due to arrive and who would confirm the arrival rather than infer it from a departure notice. Before the permit’s expiration, passengers could cross the border by rail or sail from the port; each option needed its own booking.",
+        "zh": "模型关联涡轮与马力，图比速度和矢量速度。最快飞行不一定最短全程，还需换乘。梅核预计到达及谁确认，不从起飞通知推定抵达。许可到期前，乘客可乘铁路过境或从港口航行，每种路线都需分别预订。"
+      },
+      {
+        "en": "A carry-on bag became a burden when one traveller could not manage the full load between terminals. The pilot’s responsibility for the aircraft did not remove the organiser’s responsibility for access on the ground. Mei revised the baggage plan and recorded the support that had actually been agreed.",
+        "zh": "一人难在航站间搬全部负荷，随身包成负担。飞行员对飞机负责不取消组织者对地面通行责任，梅改行李计划并记已约支持。"
+      },
+      {
+        "en": "The final itinerary separated confirmed services from assumptions still awaiting verification. Those who chose to travel abroad could see the document dates, transfer conditions and alternatives. Mei’s report showed that a successful booking was an input to a journey, not evidence that every person could complete every stage in the same way.",
+        "zh": "终行程分确认服务与待核假设，出国者能见证件日期、换乘条件及备选。订票成功是输入，不证明人人同法完成每段。"
+      }
+    ],
+    "id": "ch14-hidden-01",
+    "order": 1,
+    "level": "Advanced+ · 条件与证据核对",
+    "progressionStage": 1,
+    "progressionBasis": "承接本章第六篇；核对观察与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "airline",
+        "meaning": "航空公司",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛɹˌlaɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "airplane",
+        "meaning": "飞机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛɹˌpleɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "arrive",
+        "meaning": "到达；取得成功",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ɚˈaɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "aviation",
+        "meaning": "航空；航空学；航空工业",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌeɪviˈeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "carry-on",
+        "meaning": "（可随身携带上飞机的）小包 随身携带上飞机的",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæɹi ˈɑn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cross",
+        "meaning": "穿过；越过",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɹɔs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "due",
+        "meaning": "到期的，预期的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdu/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flight",
+        "meaning": "飞行；航班",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈflaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "horsepower",
+        "meaning": "马力",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɔɹˌspaʊɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "helicopter",
+        "meaning": "直升机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɛlɪˌkɑptɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "jet",
+        "meaning": "喷气式飞机；喷射口",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒɛt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "load",
+        "meaning": "装载，装满 负荷；大量",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈloʊd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "journey",
+        "meaning": "旅行；历程",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒɝni/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pilot",
+        "meaning": "飞行员",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpaɪlət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "propeller",
+        "meaning": "螺旋桨，推进器",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/pɹəˈpɛlɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "sail",
+        "meaning": "航行；驾驶（帆船）",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈseɪl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "speed",
+        "meaning": "速度；迅速",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈspid/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "swift",
+        "meaning": "迅速的；敏捷的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈswɪft/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "travel",
+        "meaning": "旅行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɹævəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "turbine",
+        "meaning": "涡轮机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɝbaɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "velocity",
+        "meaning": "速度",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "index-headword",
+        "ipa": "/vəˈlɑsəti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "visa",
+        "meaning": "签证",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvizə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "aeroplane",
+        "meaning": "飞机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɛrəpleɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "aircraft",
+        "meaning": "飞机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɛɹˌkɹæft/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "departure",
+        "meaning": "离开",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/dɪˈpɑɹtʃɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "arrival",
+        "meaning": "到达",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɚˈaɪvəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "expiration",
+        "meaning": "截止，期满",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɛkspɚˈeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "overdue",
+        "meaning": "过期未完成的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈoʊvɚˈdu/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "travel abroad",
+        "meaning": "出国旅行",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈtɹævəl əˈbɹɔd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 29
+  },
+  {
+    "chapter": 14,
+    "title": "The Packet That Took the Wrong Route",
+    "titleZh": "走错路线的小包",
+    "story": [
+      {
+        "en": "The field visit depended on a packet of display documents, but an express delivery reached the wrong building. The envelope carried a correct street name and an incorrect postcode. Mei asked the postman to explain the recorded route before blaming the sender. Mail could be delayed at several points, and one visible mistake did not identify every cause.",
+        "zh": "考察需展示文件小包，快递却到错楼。信封街名对邮编错，梅先请邮递员说明记录路线，不先责寄件者。一个可见错不识别全部延误原因。"
+      },
+      {
+        "en": "An e-mail copy helped verify the contents of the package, while a stamp established only that postage had been paid. Staff would pack replacement documents if needed, but first had to check which originals required protection. A message that could transmit instantly was not equivalent to the safe transmission of a physical object.",
+        "zh": "邮件副本助核包裹内容，邮票只证付邮资。补寄前先辨哪些原件需保护，瞬传消息不等于实体安全传送。"
+      },
+      {
+        "en": "The delivery firm moved a load of parcels from a lorry into a van. A freighter had carried the larger cargo earlier, and a cart moved it into the store. Mei traced each handover rather than assume that the final driver had handled the whole journey. To unload an object did not establish that its condition had been checked. A routing failure could block passage of information and make an old message appear current. The clerk checked the post mark before accepting the delivery date.",
+        "zh": "配送从卡车转货到厢式车，早段由货船运，再用手推车入库。梅追每次交接，不假设末程司机掌全路。卸货也不证明已验状态。路由故障可能阻断信息传递，让旧消息看似最新。职员先核对邮戳再采纳送达日期。"
+      },
+      {
+        "en": "At a garage, a damaged rack and an old wagon belonged to a separate transport exhibition. Volunteers would bind up a demonstration bundle using practice material, not bind the original documents merely to make them easier to carry. The transitional storage arrangement needed its own record during the transition to the new building.",
+        "zh": "车库损架和旧货车属另一展览。志愿者只捆练习包，不为好搬便绑原文件。过渡储存安排需独立记录。"
+      },
+      {
+        "en": "The replacement route specified who would convey the documents, confirm receipt and report damage. Mei retained the failed route alongside the revised one. The team could now explain the repair to the delivery process without treating a reassuring tracking message as proof that the right contents had reached the right person in a usable condition.",
+        "zh": "新路线写谁递送、确认及报损，失败路线留存。团队能解释流程修复，不把安心跟踪信息当内容正确抵达且可用的证明。"
+      }
+    ],
+    "id": "ch14-hidden-02",
+    "order": 2,
+    "level": "Advanced+ · 解释比较",
+    "progressionStage": 2,
+    "progressionBasis": "比较证据及竞争解释",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "bind",
+        "meaning": "捆，绑",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbaɪnd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cart",
+        "meaning": "运货马车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɑɹt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "convey",
+        "meaning": "运送，输送；表达，传递",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "index-headword",
+        "ipa": "/kənˈveɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "express",
+        "meaning": "特快列车；快递服务 礼表示",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ɪkˈspɹɛs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "envelope",
+        "meaning": "信封",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛnvəˌloʊp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "garage",
+        "meaning": "汽车修理厂；车库",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ɡɚˈɑʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mail",
+        "meaning": "邮件，邮包；邮政 邮寄",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmeɪl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lorry",
+        "meaning": "卡车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlɔɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "package",
+        "meaning": "包裹",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpækədʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "packet",
+        "meaning": "包装盒",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpækət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "rack",
+        "meaning": "搁物架，挂物架",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹæk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stamp",
+        "meaning": "邮票；印章",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstæmp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "transmit",
+        "meaning": "传送；传播，传染；传输",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/tɹænˈzmɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "van",
+        "meaning": "厢式货车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvæn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wagon",
+        "meaning": "四轮运货马车（或牛车）",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwæɡən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "freighter",
+        "meaning": "货船，运输飞机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfɹeɪtɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "appear",
+        "meaning": "出现；显得",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈpɪɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "post",
+        "meaning": "邮件；职位",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpoʊst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "postman",
+        "meaning": "邮递员",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpoʊstmən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "postcode",
+        "meaning": "邮政编码",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpoʊstˌkoʊd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "e-mail",
+        "meaning": "电子邮件",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈi ˈmeɪl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pack",
+        "meaning": "包；背包",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpæk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unload",
+        "meaning": "从…… 卸货",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ənˈloʊd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "transmission",
+        "meaning": "传送；变速器",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/tɹænˈsmɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "transition",
+        "meaning": "过渡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/tɹænˈzɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "transitional",
+        "meaning": "过渡时期的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/tɹænˈsɪʃənəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "delivery",
+        "meaning": "递送，交付",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/dɪˈlɪvɚi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "block passage of information",
+        "meaning": "封锁消息",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈblɑk ˈpæsədʒ ˈʌv ˌɪnfɚˈmeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bind up",
+        "meaning": "包扎",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈbaɪnd ˈʌp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a load of",
+        "meaning": "大量的",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈloʊd ˈʌv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 30
+  },
+  {
+    "chapter": 14,
+    "title": "The Crossing That Changed at Night",
+    "titleZh": "夜里改变的换乘点",
+    "story": [
+      {
+        "en": "The group’s final transfer changed after dark. A rail notice directed passengers from the railroad platform to a replacement service, but the map still showed the usual carriage behind a locomotive. Mei asked the transit staff to explain the actual route. A familiar diagram could be inaccurate even when every label on it was spelled correctly.",
+        "zh": "天黑后末段换乘改变，铁路通知说需替代服务，地图却仍画机车后车厢。梅让工作人员说明实际路线，标签拼对不等于图对。"
+      },
+      {
+        "en": "Some visitors called the next stage a subway journey; others expected an underground passage rather than a train. A motor vehicle would replace part of the route. Auto and automobile appeared in two translations, while a motorist understood both but still needed to know where to collect the passengers. The team separated naming from navigation.",
+        "zh": "有人将下段理解为地铁，有人以为地下通道，实际上需机动车替代一段。两种汽车叫法虽都懂，驾驶者仍须知何处接人，命名不等同导航。"
+      },
+      {
+        "en": "A wheel near the temporary stop had a damaged tyre, and a tractor occupied part of the paved area. A volunteer proposed a cycle route and a pedicab, but neither had been checked for the group’s needs. A ditch narrowed the path where the pavement ended. Mei would not pave over a practical question with a promise that everyone could manage. The hazardous crossing remained closed to motor vehicles until the inspection ended.",
+        "zh": "候车点旁车轮轮胎损坏，拖拉机占地。自行车道和三轮车建议未按组需求检查，路面结束处沟渠使小路变窄。梅不以人人都能应付敷衍。检查结束前，这个危险路口继续禁止机动车通行。"
+      },
+      {
+        "en": "At the crossing, a driver began to honk as late passengers tried to dash across. Staff paused the transfer rather than let luggage crush into a crowded doorway. A brief lull in traffic did not establish that the whole route was clear. The original sign seemed to disappear behind a delivery vehicle, then vanish from the visitors’ view altogether.",
+        "zh": "过路时司机鸣笛，迟到者想冲过去。员工暂停，避免行李挤压门口。车流短停不证明全线清，原指牌先被送货车遮后完全看不到。"
+      },
+      {
+        "en": "The revised way through the site included a supervised crossing and a visible waiting point. Staff documented what changed at night and tested the return journey separately. Mei concluded that an accessible route was a sequence of connected conditions, not a collection of familiar transport names that could be rearranged without checking the spaces between them.",
+        "zh": "新路含监督过街与可见等候点，夜间变化记下，回程另测。路线是相连条件，不是熟悉交通名称随意排列后便可用。"
+      }
+    ],
+    "id": "ch14-hidden-03",
+    "order": 3,
+    "level": "Advanced+ · 多变量推理",
+    "progressionStage": 3,
+    "progressionBasis": "同时考虑测量、机制与参与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "auto",
+        "meaning": "汽车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɔtoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "carriage",
+        "meaning": "四轮马车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkæɹɪdʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "crush",
+        "meaning": "压碎，压坏",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɹʌʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ditch",
+        "meaning": "沟，渠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɪtʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "cycle",
+        "meaning": "骑（自行车）周期；自行车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsaɪkəl/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "dash",
+        "meaning": "猛冲；猛摔",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdæʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "honk",
+        "meaning": "汽车喇叭声；鹅叫声 按（汽车喇叭）",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɑŋk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "locomotive",
+        "meaning": "火车头，机车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌloʊkəˈmoʊtɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "lull",
+        "meaning": "暂停，暂时平静期",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlʌl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "motor",
+        "meaning": "发动机",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmoʊtɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "path",
+        "meaning": "小路",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpæθ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pave",
+        "meaning": "铺（路或地面）",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpeɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pedicab",
+        "meaning": "（人力）三轮车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɛdɪˌkæb/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "rail",
+        "meaning": "栏杆；铁路路轨",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹeɪl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "railroad",
+        "meaning": "铁路，铁路公司",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹeɪlˌɹoʊd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "subway",
+        "meaning": "地下通道",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsʌˌbweɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tyre",
+        "meaning": "轮胎",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtaɪɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "transit",
+        "meaning": "通过；运送",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 181,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɹænzɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "underground",
+        "meaning": "地下的；秘密的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈʌndɚˌɡɹaʊnd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vanish",
+        "meaning": "突然消失；绝迹",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvænɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "tractor",
+        "meaning": "拖拉机；牵引车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈtɹæktɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wheel",
+        "meaning": "方向盘；车轮",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwil/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "way",
+        "meaning": "路；方式",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈweɪ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pavement",
+        "meaning": "（硬化）路面",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpeɪvmənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "automobile",
+        "meaning": "汽车",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 175,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɔtəmoʊˌbil/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "motorist",
+        "meaning": "汽车驾驶人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈmoʊtɚɪst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hazardous",
+        "meaning": "有危险的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈhæzɚdəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "motor vehicles",
+        "meaning": "机动车辆",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈmoʊtɚ ˈvihɪkəlz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 28
+  },
+  {
+    "chapter": 14,
+    "title": "The River Voyage on the Old Chart",
+    "titleZh": "旧图上的河流航程",
+    "story": [
+      {
+        "en": "A river excursion was offered as an optional part of the visit. An old atlas made the voyage look direct, but the port had changed since the chart was printed. Mei asked a navigator to compare the proposed sailing with current arrangements. Navigation involved more than following the attractive line drawn across the water.",
+        "zh": "河上游览是可选项目，旧地图册让航程看似直达，但港口已变。梅请领航员对现行安排，航行不只是沿水上好看线走。"
+      },
+      {
+        "en": "The exhibition at the port showed a liner, a steamer and a steam ferry. A seaman’s record described how a steward organised passengers, while another account used stewardess for a female crew member. Mei preserved the historical wording with context instead of presenting every older job label as the only current way to describe a person.",
+        "zh": "港展有大客轮、汽船及蒸汽渡轮。水手记录说乘务员组织乘客，另文用旧女乘务员词。梅保留历史语境，不将旧职位叫法当唯一现用表达。"
+      },
+      {
+        "en": "A practice model distinguished the bow from the stern and compared an oar-driven raft with a larger vessel. A film crew wanted dramatic images of the model beside a wreck display. The team declined to submerge an original object or use a parachute prop in a way that suggested an unapproved water activity was part of the trip.",
+        "zh": "模型分船头船尾，比划桨筏和大船。摄制组想借残骸展拍戏剧图，团队不淹原物，也不让降落伞道具暗示未批准水上活动。"
+      },
+      {
+        "en": "The excursion’s attraction lay partly in a maritime story about the town. A separate safari advertisement had been placed nearby, although it belonged to another operator. Mei asked visitors what they thought was included. Their answers showed how proximity could create a promise that the booking document had never made.",
+        "zh": "吸引力部分来自城镇航海故事。附近越野游猎广告却属另一运营者。梅问观众以为何者包含，发现相邻陈列会造成合同未作的承诺。"
+      },
+      {
+        "en": "The revised programme named the actual vessel, responsible operator and optional nature of the journey. It separated historical interpretation from practical travel information. Mei’s report explained why an engaging voyage could remain an informed choice only when the story told on shore did not conceal the conditions of the journey people would actually take.",
+        "zh": "新节目注明实际船、责任运营者及可选性质，将历史解释与旅行信息分开。岸上故事不能隐藏真实行程条件，旅程才是知情选择。"
+      }
+    ],
+    "id": "ch14-hidden-04",
+    "order": 4,
+    "level": "Advanced+ · 反证与局限",
+    "progressionStage": 4,
+    "progressionBasis": "辨析误差、反证及证据边界",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "atlas",
+        "meaning": "地图册",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈætləs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "attraction",
+        "meaning": "吸引；具有吸引力的事物",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈtɹækʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "liner",
+        "meaning": "邮轮，客轮",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlaɪnɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "oar",
+        "meaning": "桨",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɔɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "parachute",
+        "meaning": "降落伞",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 173,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɛɹəˌʃut/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "port",
+        "meaning": "港口；左舷",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɔɹt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "raft",
+        "meaning": "木筏，木排",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹæft/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "seaman",
+        "meaning": "海员，水手",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsimən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "safari",
+        "meaning": "（尤指在东非的）观兽旅行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/səˈfɑɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "steamer",
+        "meaning": "蒸汽船",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstimɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stern",
+        "meaning": "船尾",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɝn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "steward",
+        "meaning": "男乘务员；管家",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstuɚd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "submerge",
+        "meaning": "（使）浸没；掩盖",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "index-headword",
+        "ipa": "/səbˈmɝdʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wreck",
+        "meaning": "使失事；破坏",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹɛk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "voyage",
+        "meaning": "航海，航天；航行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvɔɪədʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "navigation",
+        "meaning": "航行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌnævɪˈɡeɪʃən/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "既有课程英式音标；待真机试听"
+      },
+      {
+        "word": "navigator",
+        "meaning": "领航员",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈnævəˌɡeɪtɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "attractive",
+        "meaning": "吸引人的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈtɹæktɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "stewardess",
+        "meaning": "女乘务员",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈstuɚdəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bow",
+        "meaning": "船头",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/baʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "a film crew",
+        "meaning": "电影摄制组",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 176,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈfɪlm ˈkɹu/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a steam ferry",
+        "meaning": "蒸汽渡船",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 178,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈstim ˈfɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 22
+  },
+  {
+    "chapter": 14,
+    "title": "The Memorial at the End of the Route",
+    "titleZh": "路线终点的纪念地",
+    "story": [
+      {
+        "en": "The visit ended at a memorial near the transport museum. A monumental inscription claimed that the route had remained unchanged for generations. Mei compared that statement with maps and residents’ memory. To commemorate a journey was not the same as proving that every stage of it had always existed in its present form.",
+        "zh": "终点是交通馆旁纪念地，宏伟碑文称路线数代未变。梅对照地图与居民记忆，纪念旅程不等于证明每段一直如今日。"
+      },
+      {
+        "en": "A display linked the town’s travel collection with a pyramid exhibition on loan. The account of a pharaoh and a mummy belonged to that separate exhibition. Mei checked the labels so that a visitor would not infer a connection between objects merely because both appeared at the end of the same route.",
+        "zh": "交通藏品旁有借展金字塔，法老与木乃伊故事属于另展。梅查标签，防访客因同处终点便推两物历史相关。"
+      },
+      {
+        "en": "An abandoned station was advertised as a haunted house. A guide said its past would haunt the town, using the word figuratively. The organisers could acknowledge folklore without presenting it as a verified account of the building. A parade planned along the road created a real scheduling issue, unlike the dramatic promise in the advertisement.",
+        "zh": "废站广告称鬼屋，导游说过去萦绕城镇，为比喻。组织者可承认民间传说，不将其当已证建筑史。路上游行倒是实际排程问题。"
+      },
+      {
+        "en": "The group had to decide how much interpretation visitors could carry after a long journey. An overloaded final session could become a burden, even when every individual exhibit was worthwhile. Mei reduced duplication and checked the loan dates before a display agreement could expire. Removing an item from the programme did not require its history to disappear from the project record.",
+        "zh": "长途后访客能承多少解释需考虑。单项虽有值，末场过量也成负担。梅减重复，在借展协议到期前核日期。删节目不等于删历史记录。"
+      },
+      {
+        "en": "The final guide connected each source with the claim it actually supported. Travellers could enjoy a coherent route while seeing where its narrative had been assembled. Mei’s concluding recommendation was to review the guide when the route changed, treating an itinerary as a maintained account of real conditions rather than a permanent story made true by repeated publication.",
+        "zh": "终指南将来源连到其支持主张。路线可连贯，叙述如何拼成也可见。梅建议随实况更新，把行程当维护中的记录，而非靠重复出版便永久真实的故事。"
+      }
+    ],
+    "id": "ch14-hidden-05",
+    "order": 5,
+    "level": "Advanced+ · 综合判断",
+    "progressionStage": 5,
+    "progressionBasis": "在约束下形成可复核且可修订的判断",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "burden",
+        "meaning": "（使）担负 重担，负担",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 180,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɝdən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "disappear",
+        "meaning": "失踪；消失",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 177,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌdɪsəˈpɪɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "expire",
+        "meaning": "期满；气绝，死亡",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 179,
+        "sourceKind": "index-headword",
+        "ipa": "/ɪkˈspaɪɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "haunt",
+        "meaning": "（鬼魂等）常出没于",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɔnt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "memorial",
+        "meaning": "纪念碑",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/məˈmɔɹiəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "parade",
+        "meaning": "游行；炫耀庆祝游行；列队行进；炫耀",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/pɚˈeɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pyramid",
+        "meaning": "金字塔；棱锥体",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɪɹəmɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "memory",
+        "meaning": "记忆；回忆",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈmɛmɚi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "commemorate",
+        "meaning": "纪念",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/kəˈmɛmɚˌeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "monumental",
+        "meaning": "纪念碑上的；不朽的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌmɑnjəˈmɛntəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "pharaoh",
+        "meaning": "法老",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfɛɹoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "mummy",
+        "meaning": "木乃伊",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈmʌmi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "carry",
+        "meaning": "携带",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 174,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkæɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a haunted house",
+        "meaning": "鬼屋",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 14",
+        "sourcePage": 172,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈhɔntɪd ˈhaʊs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 14
+  },
+  {
+    "chapter": 15,
+    "title": "The Charter with Two Margins",
+    "titleZh": "留着两种批注的章程",
+    "story": [
+      {
+        "en": "After reviewing a promise in a new charter, Noor helped prepare an exhibition about how a state described its purpose. One document proposed to establish a republic, while a later republican account claimed continuity with an older regime. Noor kept the dates visible so that the word republic would not imply that every institution had remained unchanged.",
+        "zh": "诺尔筹办国家宗旨展。一文件提建立共和国，后来共和叙述称与旧政体连续。日期须可见，共和国一词不代表机构从未变。"
+      },
+      {
+        "en": "A political party’s leaflet used the phrase “serve socialism”. Another archive discussed communism, Marxism and materialism, while a conservative critic challenged the same policy. A socialist and a communist appeared as different speakers in the record. Noor separated a source’s position from the exhibition’s own explanation instead of making every quotation sound like endorsement.",
+        "zh": "政党传单写服务社会主义，另档讨论共产主义、马克思主义和唯物主义，保守批评者反对政策。社会主义者与共产主义者是不同发言者，来源立场不能混同展览背书。"
+      },
+      {
+        "en": "A governor’s reign appeared in one translation, although the original described an administrative term rather than a monarch’s rule. The team checked how the text used govern before deciding whether the translation changed the claim. Politics could not be understood simply by assigning a familiar label to an unfamiliar institution.",
+        "zh": "译文用统治期形容行政任期，却似君主在位。团队核治理用法，防熟悉标签误释陌生制度。"
+      },
+      {
+        "en": "A democrat called for a democratic process, and a revolutionary statement promised to end bureaucracy. The evidence did not establish that every change eliminated bureaucratism or prevented someone from trying to abuse authority. Material conditions and procedures mattered alongside slogans. A panel on reform and opening up was dated and kept within its historical context. An arena for debate was important, but the significant question was whether residents could prefer an alternative without losing their place in the discussion. A historical account of socialism belonged beside its evidence and competing interpretations.",
+        "zh": "民主主义者要求民主过程，革命声明称消除官僚体制。记录不证明每变革都消除官僚主义和滥权，物质条件与程序亦重要。改革开放板限定历史时间。辩论场所固然重要，更关键的是居民是否能偏好另一方案而不失去讨论资格。关于社会主义的历史叙述须与证据及不同解释并列。"
+      },
+      {
+        "en": "The final charter display distinguished what leaders would declare or proclaim from what records showed had happened. Noor left both sets of margin notes available for comparison. Visitors could examine competing arguments and their consequences without being asked to accept one political vocabulary as a complete explanation of the society it described.",
+        "zh": "展览区分宣布、宣告与实际记录，保留两种批注供比。访客可审竞争论证及后果，不须把某套政治词汇当社会全部解释。"
+      }
+    ],
+    "id": "ch15-hidden-01",
+    "order": 1,
+    "level": "Advanced+ · 条件与证据核对",
+    "progressionStage": 1,
+    "progressionBasis": "承接本章第六篇；核对观察与条件",
+    "time": "25–45 min",
+    "newCoreWords": [
+      {
+        "word": "arena",
+        "meaning": "竞技场，运动场；舞台，活动领域",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "index-headword",
+        "ipa": "/ɚˈinə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bureaucracy",
+        "meaning": "官僚制度；官僚作风",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/bjʊˈɹɑkɹəsi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "conservative",
+        "meaning": "保守的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "index-headword",
+        "ipa": "/kənˈsɝvətɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "communism",
+        "meaning": "共产主义",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɑmjəˌnɪzəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "declare",
+        "meaning": "宣布，宣告；宣称，声称",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/dɪˈklɛɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Marxism",
+        "meaning": "马克思主义",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmɑɹksɪzəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "materialism",
+        "meaning": "唯物主义；唯物论",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/məˈtɪɹiəˌlɪzəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "political",
+        "meaning": "政治的；政党的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/pəˈlɪtəkəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "proclaim",
+        "meaning": "声明；清楚地表明",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/pɹoʊˈkleɪm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "regime",
+        "meaning": "政权；制度",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/ɹəˈʒim/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "republic",
+        "meaning": "共和国，共和政体",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/ɹiˈpʌblək/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "socialism",
+        "meaning": "社会主义",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsoʊʃəˌlɪzəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "state",
+        "meaning": "国家；状态；陈述",
+        "pos": "n./v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsteɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "republican",
+        "meaning": "共和国的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɹɪˈpʌblɪkən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "socialist",
+        "meaning": "社会主义的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsoʊʃələst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "communist",
+        "meaning": "共产主义者",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkɑmjənəst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "govern",
+        "meaning": "治理；统治",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɡʌvɚn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "governor",
+        "meaning": "统治者",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɡʌvɚnɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "policy",
+        "meaning": "政策",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpɑləsi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "politics",
+        "meaning": "政治",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpɑləˌtɪks/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "democrat",
+        "meaning": "民主主义者",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdɛməˌkɹæt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "democratic",
+        "meaning": "民主的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌdɛməˈkɹætɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bureaucratism",
+        "meaning": "官僚主义",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/bjʊˈrɑkrəˌtɪzəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "material",
+        "meaning": "物质；素材；材料",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/məˈtɪɹiəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "revolutionary",
+        "meaning": "革命的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɹɛvəˈluʃəˌnɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "important",
+        "meaning": "重要的；有势力的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪmˈpɔɹtənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "significant",
+        "meaning": "有意义的,重要的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/səɡˈnɪfɪkənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "prefer",
+        "meaning": "偏好",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹəˈfɝ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "establish a republic",
+        "meaning": "建立共和国",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ɪˈstæblɪʃ ə ɹiˈpʌblək/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "serve socialism",
+        "meaning": "为社会主义服务",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈsɝv ˈsoʊʃəˌlɪzəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "abuse authority",
+        "meaning": "滥用职权",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/əˈbjuz əˈθɔrəti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "a political party",
+        "meaning": "政党",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə pəˈlɪtəkəl ˈpɑɹti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "reform and opening up",
+        "meaning": "改革开放",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ɹəˈfɔɹm ənd ˈoʊpənɪŋ ˈʌp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 33
+  },
+  {
+    "chapter": 15,
+    "title": "The Delegation That Had No Mandate",
+    "titleZh": "没有授权的代表团",
+    "story": [
+      {
+        "en": "The charter exhibition led to an invitation to attend a conference. Noor was asked to address a meeting about the project, but a draft announcement described the visitors as an official delegation. A delegate could speak for an organisation only within an agreed role. An influential speaker was not automatically authorised to negotiate on behalf of everyone present.",
+        "zh": "章程展获邀参加会议，诺尔需发言，公告却把来宾写成官方代表团。代表只能在约定角色内代言，有影响者不自动有全体谈判权。"
+      },
+      {
+        "en": "The archive compared a premier’s premiership with a president’s term and a senate’s recorded decisions. A statesman’s memoir gave one perspective; an officer’s working notes gave another. To disband a senate was a claim in a historical text, not a decision the exhibition team had power to make. Noor checked each attribution before publication.",
+        "zh": "档案比总理任期、总统任期及参议院决议。政治家回忆与官员工作笔记视角不同，解散议院是历史文本主张，非展览团队可作决定，署名须核。"
+      },
+      {
+        "en": "The host wanted bilateral negotiations between two partner organisations. A foreign minister mentioned in an older document was unrelated to those talks, and a proposal to employ a new secretary concerned the conference office alone. The team would hold a meeting to define the agenda before allowing historical titles to dominate its publicity.",
+        "zh": "主方想伙伴双边谈判，旧文外长与此无关，雇新秘书也只关会务。团队先开会定议程，不让历史头衔主导宣传。"
+      },
+      {
+        "en": "A league and a union were invited alongside a consortium of institutes. To form a league did not create identical interests among its members. The predominant organisation might predominate in attendance without earning the right to control every decision. Noor asked whether a powerful sponsor’s domination would prevent smaller groups from explaining their needs.",
+        "zh": "联盟、工会、研究机构联合体均获邀。结盟不等于成员利益相同，人数占优势不赋控制一切权利。诺尔追问强赞助方是否压制小组表达。"
+      },
+      {
+        "en": "The final announcement stated who could speak, what the session could decide and what remained outside its remit. A source phrase, “of the premier importance”, was quoted as historical wording rather than recommended as the clearest modern expression. The importance and significance of the event lay in a transparent process, not in the number of impressive titles readers could associate with it.",
+        "zh": "终公告写明谁说、可决什么及权限外事项。书中较少见最高重要性表达只作历史引文，不推荐为最清楚现代用法。价值在程序透明，不在头衔数量。"
+      }
+    ],
+    "id": "ch15-hidden-02",
+    "order": 2,
+    "level": "Advanced+ · 解释比较",
+    "progressionStage": 2,
+    "progressionBasis": "比较证据及竞争解释",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "consortium",
+        "meaning": "财团，联营企业",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/kənˈsɔɹʃiəm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "dominate",
+        "meaning": "支配，控制；占优势",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdɑməˌneɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "importance",
+        "meaning": "重要，重要性",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌɪmˈpɔɹtəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "league",
+        "meaning": "联赛；联盟，同盟",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈliɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "organisation",
+        "meaning": "组织，团体，机构",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌɔɹɡənɪˈzeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "power",
+        "meaning": "能力；权力；政权；能源",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpaʊɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "premier",
+        "meaning": "首要的；总理",
+        "pos": "adj./n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "index-headword",
+        "ipa": "/pɹɛˈmɪɹ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "president",
+        "meaning": "总统；校长；董事长",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɹɛzəˌdɛnt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "significance",
+        "meaning": "重要性，意义",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/səɡˈnɪfɪkəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "senate",
+        "meaning": "大学理事会",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsɛnət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "statesman",
+        "meaning": "政治家",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsteɪtsmən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "union",
+        "meaning": "联合；联盟；工会",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈjunjən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "premiership",
+        "meaning": "总理（或首相）职位（或任期）",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹɛˈmɪɹˌʃɪp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "delegate",
+        "meaning": "代表；委派",
+        "pos": "n./v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdɛləˌɡeɪt/ 或 /ˈdɛləɡət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "officer",
+        "meaning": "官员；军官",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɔfəsɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "domination",
+        "meaning": "控制，统治",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌdɑməˈneɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "predominate",
+        "meaning": "占主导地位",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹɪˈdɑməˌneɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "predominant",
+        "meaning": "占主导地位的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹɪˈdɑmənənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "powerful",
+        "meaning": "强有力的；强大的；有权势的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpaʊɚfəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "influential",
+        "meaning": "有影响力的，有势力的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪnfluˈɛnʃəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "associate",
+        "meaning": "联想，联系",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈsoʊsiət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "bilateral negotiations",
+        "meaning": "双边谈判",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/baɪˈlætɚəl nəˌɡoʊʃiˈeɪʃənz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "of the premier importance",
+        "meaning": "头等重要的",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈʌv ðə pɹɛˈmɪɹ ˌɪmˈpɔɹtəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "foreign minister",
+        "meaning": "外交部部长",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈfɔɹən ˈmɪnəstɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "employ a new secretary",
+        "meaning": "雇用新秘书",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ɛmˈplɔɪ ə ˈnu ˈsɛkɹəˌtɛɹi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "disband a senate",
+        "meaning": "解散理事会",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/dɪˈsbænd ə ˈsɛnət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "attend a conference",
+        "meaning": "出席大会",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/əˈtɛnd ə ˈkɑnfɚəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "address a meeting",
+        "meaning": "在会上发言",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/əˈdrɛs ə ˈmitɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "hold a meeting",
+        "meaning": "开会",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈhoʊld ə ˈmitɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "form a league",
+        "meaning": "结成联盟",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈfɔɹm ə ˈliɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 30
+  },
+  {
+    "chapter": 15,
+    "title": "The Address between Two Countries",
+    "titleZh": "两国之间的地址",
+    "story": [
+      {
+        "en": "Noor next examined letters from a family whose address changed across several borders. One member planned to emigrate, while another had already completed immigration into a different country. The words emigration and immigration described the same movement from different standpoints. An immigrant’s record abroad could not be interpreted without knowing which country had produced it.",
+        "zh": "家信地址跨多边境，一人拟移出，另一人已移入别国。同一移动从两端叫法不同，解读海外移民记录先知出具国。"
+      },
+      {
+        "en": "A foreigner’s account of a former colony stood beside a colonial official’s report. The family described a wish to liberate a relative from restrictions; the official described a wider liberation movement. Noor kept personal circumstances distinct from a campaign to fight for independence. Calling a country independent did not settle every question about a person’s status.",
+        "zh": "外国人谈旧殖民地，旁有殖民官报告。家人想使亲属脱限制，官员谈大解放运动。私人处境须与争独立分开，国家独立也不解决个人全部身份问题。"
+      },
+      {
+        "en": "Another document referred to an asylum seeker trying to seek refuge. Asylum and refuge were not interchangeable promises of an outcome. The exhibition recorded what the source said without offering visitors an account of present-day eligibility. A foreign policy discussion supplied political context, not a decision about the individual’s case. A politician described the decision to immigrate as permanent, while the family’s letter described it as conditional. The curator recorded both statements neutrally.",
+        "zh": "另一文指寻求庇护者找避难处，不能将词当结果承诺。展览只录当时来源，不提供现今资格判断，外交政策是背景而非个人裁定。一位政治人物将移民决定描述为永久，而家信说它有条件。馆员中立记录两种说法。"
+      },
+      {
+        "en": "A map of a slum area raised questions about residential conditions. Demography could help describe a population, but a proposal to populate new housing required attention to the residents’ choices. Race, nationality and membership of an ethnic minority were not identical categories. Noor refused to infer someone’s ethnic identity from an unfamiliar surname. A foreign document needed translation, but its origin alone did not make it unreliable. Racial assumptions could distort an account of a slum just as easily as an account of an affluent street.",
+        "zh": "贫民区图引住宅问题。人口学能描述人群，新居住计划仍需居民选择。种族、国籍与少数族群非同分类，不凭陌生姓氏猜族裔。外国文书需要翻译，来源本身不说明不可靠。种族假设既可歪曲贫民窟叙述，也可歪曲富裕街区叙述。"
+      },
+      {
+        "en": "The final panel linked an ordinary citizen’s letters with national and international records while preserving their different purposes. Racial equality appeared as a stated goal, not proof that every recorded interaction was equal. Visitors could see how a coherent family story depended on distinctions that a simple line moving across a map would conceal.",
+        "zh": "终板将普通公民家信连国家与国际记录，并保留用途差别。种族平等是目标，不证明每次互动平等。家庭故事需这些区别，不只地图一条线。"
+      }
+    ],
+    "id": "ch15-hidden-03",
+    "order": 3,
+    "level": "Advanced+ · 解释比较",
+    "progressionStage": 2,
+    "progressionBasis": "比较证据及竞争解释",
+    "time": "25–45 min",
+    "newCoreWords": [
+      {
+        "word": "abroad",
+        "meaning": "到国外，在国外；广为流传",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈbɹɔd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "asylum",
+        "meaning": "庇护；精神病院",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈsaɪləm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "colony",
+        "meaning": "殖民地",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɑləni/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "emigrate",
+        "meaning": "移居国外",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛməˌɡɹeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ethnic",
+        "meaning": "民族的，种族的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛθnɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "foreign",
+        "meaning": "外国的；外来的；外交的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɔɹən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "immigrate",
+        "meaning": "（从外地）移居，移入",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɪməˌɡɹeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "population",
+        "meaning": "人口，人口数量",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌpɑpjəˈleɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "racial",
+        "meaning": "种族的，人种的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹeɪʃəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "refuge",
+        "meaning": "避难，庇护；避难所",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹɛfjudʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "slum",
+        "meaning": "贫民窟",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈslʌm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "politician",
+        "meaning": "政治家",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌpɑləˈtɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "neutrally",
+        "meaning": "中立地",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈnutɹəli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "national",
+        "meaning": "民族的；国家的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈnæʃənəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "nationality",
+        "meaning": "国籍；民族",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌnæʃəˈnæləti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "international",
+        "meaning": "国际的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪntɚˈnæʃənəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "foreigner",
+        "meaning": "外国人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfɔɹənɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "emigration",
+        "meaning": "移居国外",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɛməˈɡɹeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "immigration",
+        "meaning": "移居（入境）",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪməˈɡɹeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "immigrant",
+        "meaning": "移民",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɪməɡɹənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "colonial",
+        "meaning": "生活在殖民地的宗主国居民",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/kəˈloʊniəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "liberate",
+        "meaning": "解放；使解脱；释放",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈlɪˌbɝˌeɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "liberation",
+        "meaning": "解放",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌlɪˌbɝˈeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "independent",
+        "meaning": "独立的；自主的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪndɪˈpɛndənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "populate",
+        "meaning": "居住于",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈpɑpjəˌleɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "demography",
+        "meaning": "人口统计学",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/dɪˈmɑɡɹəfi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "residential",
+        "meaning": "住宅的,适合居住的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɹɛzɪˈdɛnʃəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "race",
+        "meaning": "人种，种族",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɹeɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a foreign policy",
+        "meaning": "外交政策",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈfɔɹən ˈpɑləsi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "fight for independence",
+        "meaning": "为独立而斗争",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈfaɪt ˈfɔɹ ˌɪndɪˈpɛndəns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a slum area",
+        "meaning": "贫民区",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈslʌm ˈɛɹiə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "seek refuge",
+        "meaning": "寻求庇护",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈsik ˈɹɛfjudʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "an asylum seeker",
+        "meaning": "寻求庇护的人",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈæn əˈsaɪləm ˈsikɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "an ordinary citizen",
+        "meaning": "普通公民",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈæn ˈɔɹdəˌnɛɹi ˈsɪtəzən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "an ethnic minority",
+        "meaning": "少数民族",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈæn ˈɛθnɪk maɪˈnɔɹəti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "racial equality",
+        "meaning": "种族平等",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈɹeɪʃəl ɪˈkwɑləti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 36
+  },
+  {
+    "chapter": 15,
+    "title": "The European Labels on the Crates",
+    "titleZh": "货箱上的欧洲标签",
+    "story": [
+      {
+        "en": "Loan crates for the exhibition arrived with European labels that mixed languages, places and political descriptions. A French note concerned an object from France, while a German label named a repair completed in Germany. A British shipping address in Britain established a stage in the journey, not necessarily the object’s origin.",
+        "zh": "借展箱的欧洲标签混语言、地点与政体。法语便条关法国物，德语标签标德国维修，英国地址只证运输阶段，未必是产地。"
+      },
+      {
+        "en": "An Italian inscription from Italy stood beside a Spanish translation prepared in Spain. A Portuguese catalogue entry referred to a lender elsewhere. Noor made a table separating the language of the label from the location of the institution. Europe and European were useful geographical descriptions, but neither supplied the missing provenance.",
+        "zh": "意大利铭文旁有西班牙译文，葡语目录却指别处出借者。诺尔分标签语言与机构地点，欧洲及欧洲的一词都不能补来源缺口。"
+      },
+      {
+        "en": "A Swiss organisation in Switzerland had packed an item labelled in Greek for an exhibition in Greece. A Russian account from Russia used a soviet institutional name from an earlier period. The team dated each description rather than assume that the political language of one document remained an accurate description of the present institution.",
+        "zh": "瑞士机构装箱，希腊语标签供希腊展。俄罗斯记述用旧苏维埃机构名，团队标日期，不将旧政治叫法视当今机构准确描述。"
+      },
+      {
+        "en": "A Roman object carried a Latin inscription and a later price written in euro. The price did not belong to the ancient record. A national flag painted on a shipping box showed the sender’s chosen symbol, not the nationality of every person who handled it. A display about a federation also distinguished formal membership from a general promise of unity.",
+        "zh": "罗马物件有拉丁铭文，旁欧元价格属后记。箱上国旗是寄方符号，不是所有经手者国籍。联邦展也分正式成员与一般团结愿望。"
+      },
+      {
+        "en": "The united team retained the separate routes in the public guide. Noor’s conclusion explained what each label could establish and what it could not. Visitors could compare a rich network of exchanges without being invited to treat a country name, language, flag and political identity as four interchangeable answers to the same historical question.",
+        "zh": "协作团队保留不同路线。诺尔说明标签能证与不能证什么，防将国家名、语言、旗帜和政治身份当同一道历史问题的可互换答案。"
+      }
+    ],
+    "id": "ch15-hidden-04",
+    "order": 4,
+    "level": "Advanced+ · 多变量推理",
+    "progressionStage": 3,
+    "progressionBasis": "同时考虑测量、机制与参与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "Britain",
+        "meaning": "不列颠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbɹɪtən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "European",
+        "meaning": "欧洲的 欧洲人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌjʊɹəˈpiən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "France",
+        "meaning": "法国",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈfɹæns/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flag",
+        "meaning": "旗，旗帜",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈflæɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Greek",
+        "meaning": "希腊人；古希腊人；希腊语；古希腊语希腊的",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɡɹik/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Germany",
+        "meaning": "德国",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒɝməni/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Italian",
+        "meaning": "意大利人；意大利语意大利的",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌɪˈtæljən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Latin",
+        "meaning": "拉丁语的；拉丁人的 拉丁语；拉丁人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈlætən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Portuguese",
+        "meaning": "葡萄牙的 葡萄牙语；葡萄牙人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɔɹtʃəˌɡiz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Roman",
+        "meaning": "罗马的；古罗马帝国的 古罗马人；（现代）罗马市民",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹoʊmən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Russian",
+        "meaning": "俄罗斯人；俄语俄罗斯的",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹʌʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "soviet",
+        "meaning": "苏联的 苏维埃",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈsoʊviət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Spanish",
+        "meaning": "西班牙的西班牙语；西班牙人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈspænɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Swiss",
+        "meaning": "瑞士的 瑞士人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈswɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "united",
+        "meaning": "联合的，一致的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/juˈnaɪtɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unity",
+        "meaning": "团结；统一",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈjunəti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "federation",
+        "meaning": "联邦制国家；联盟",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌfɛdɚˈeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Spain",
+        "meaning": "西班牙",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈspeɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Switzerland",
+        "meaning": "瑞士",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈswɪtsɚlənd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Europe",
+        "meaning": "欧洲",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈjʊɹəp/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "euro",
+        "meaning": "欧元",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈjuɹoʊ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Greece",
+        "meaning": "希腊",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɡɹis/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Italy",
+        "meaning": "意大利",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɪtəli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Russia",
+        "meaning": "俄罗斯",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɹʌʃə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "French",
+        "meaning": "法语",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfɹɛntʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "British",
+        "meaning": "英国的；英国人的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈbɹɪtɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "German",
+        "meaning": "德国人；德语",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈdʒɝmən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a national flag",
+        "meaning": "国旗",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈnæʃənəl ˈflæɡ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 28
+  },
+  {
+    "chapter": 15,
+    "title": "The Map That Could Not Fit One Story",
+    "titleZh": "装不下单一故事的地图",
+    "story": [
+      {
+        "en": "A worldwide exchange map initially gave every contributor one national label. Noor challenged the design after reading an African researcher’s account of work across Africa and the Arabian Peninsula. A birthplace, a language and a professional perspective could overlap without being identical. One person could not be made representative of an entire region merely to simplify a graphic.",
+        "zh": "世界交流图给每人一国籍标签。诺尔读非洲研究者跨非洲及阿拉伯半岛工作记后质疑：出生、语言、专业视角可交叠不等同，不能为简图让一人代表全区。"
+      },
+      {
+        "en": "An Indian contributor in India compared records with an Australian colleague in Australia. A Canadian curator in Canada arranged a loan to New Zealand. A Jewish family’s account crossed several of these routes. Noor asked each contributor how they wanted their relationship to the material described instead of assigning an outlook from a geographical label.",
+        "zh": "印度贡献者与澳大利亚同行比记录，加拿大馆员安排借往新西兰，犹太家庭叙述跨多线。诺尔问本人如何描述与材料关系，不由地理标签分派观点。"
+      },
+      {
+        "en": "From one standpoint the network showed steady growth; from another it showed access concentrated among a few institutions. Numbers rose steadily while some prospective partners remained unable to join. A viewpoint of life recorded in a personal letter could illuminate experience without supplying a forecast of the project’s future prospects.",
+        "zh": "一种立场见稳定增长，另一见机会集中。数字稳增，潜在伙伴仍难参与。私人信的人生观能照亮经验，却非项目未来预测。"
+      },
+      {
+        "en": "A musician offered a harmonica performance to celebrate harmony among participants. Noor welcomed the idea but resisted a claim that every disagreement had vanished. A garden metaphor suggested that projects flourish in rich soil; the exhibition explained that flourishing collaboration also depended on funding, language access and time, not a unique ability attributed to one nationality. A project might flourish under one set of conditions without being unique. Its viewpoint still required an explanation that people from outside the group could examine.",
+        "zh": "音乐者提口琴庆和谐，诺尔欢迎却不声称分歧消失。肥土茁长比喻之外，协作繁荣还靠资金语言时间，不靠某国籍独有天赋。项目可在某些条件下兴盛，却未必独一无二。其观点仍须能供群体外的人审视。"
+      },
+      {
+        "en": "Visitors were invited to enjoy the prospect from the gallery window before returning to the map. The changing view made a useful contrast with a fixed label. Noor’s report showed how the same network could sustain several justified perspectives, provided that each account identified its evidence, its scale and the people whose experience it left out.",
+        "zh": "访客先到窗边赏景再看图，变动视野与固定标签形成对照。报告说明同网络可有多种有据视角，前提是交代证据、尺度和遗漏者。"
+      }
+    ],
+    "id": "ch15-hidden-05",
+    "order": 5,
+    "level": "Advanced+ · 多变量推理",
+    "progressionStage": 3,
+    "progressionBasis": "同时考虑测量、机制与参与条件",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "African",
+        "meaning": "非洲的 非洲人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈæfɹəkən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Arabian",
+        "meaning": "阿拉伯的",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈɹeɪbiən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Australia",
+        "meaning": "澳大利亚",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ɔˈstɹeɪljə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Canada",
+        "meaning": "加拿大",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkænədə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flourish",
+        "meaning": "繁荣，兴旺；茁壮成长",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈflɝɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "harmony",
+        "meaning": "协调，和谐；融洽；和声",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɑɹməni/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Indian",
+        "meaning": "印度的 印度人",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɪndiən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Jewish",
+        "meaning": "犹太教的；犹太人的",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈdʒuɪʃ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "New Zealand",
+        "meaning": "新西兰",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈnu ˈzilənd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "perspective",
+        "meaning": "景观；观点",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/pɚˈspɛktɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "outlook",
+        "meaning": "（对生活的）观点；展望，前景",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈaʊˌtlʊk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "prospect",
+        "meaning": "希望，可能性；风景",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpɹɑspɛkt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "standpoint",
+        "meaning": "立场，立足点",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstændˌpɔɪnt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "steady",
+        "meaning": "不摇晃的，平稳的；稳步的；稳定的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈstɛdi/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unique",
+        "meaning": "独一无二的，唯一的；独特的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/juˈnik/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "viewpoint",
+        "meaning": "观点，看法；视角",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈvjuˌpɔɪnt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "worldwide",
+        "meaning": "世界范围的，遍及全球的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwɝlˈdwaɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "harmonica",
+        "meaning": "口琴",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/hɑɹˈmɑnɪkə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "steadily",
+        "meaning": "平稳地；稳步地",
+        "pos": "adv.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈstɛdəli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flourishing",
+        "meaning": "繁荣的，兴旺的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈflɝɪʃɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "prospective",
+        "meaning": "预期的，潜在的；即将发生的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹəˈspɛktɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Africa",
+        "meaning": "非洲",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈæfɹəkɑ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "India",
+        "meaning": "印度",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɪndiə/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Australian",
+        "meaning": "澳大利亚的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɔˈstɹeɪljən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "Canadian",
+        "meaning": "加拿大的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 195,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/kəˈneɪdiən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unique ability",
+        "meaning": "独特的才能",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/juˈnik əˈbɪləˌti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "flourish in rich soil",
+        "meaning": "在肥沃的土壤中茁壮成长",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈflɝɪʃ ɪn ˈɹɪtʃ ˈsɔɪl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "enjoy the prospect",
+        "meaning": "欣赏风景",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˌɛnˈdʒɔɪ ðə ˈpɹɑspɛkt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "viewpoint of life",
+        "meaning": "人生观",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈvjuˌpɔɪnt ˈʌv ˈlaɪf/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 29
+  },
+  {
+    "chapter": 15,
+    "title": "The Common Room in the New Charter",
+    "titleZh": "新章程中的公共房间",
+    "story": [
+      {
+        "en": "The new charter promised a communal room for a neighbourhood society, but the draft confused a shared facility with a service available to everyone without conditions. Noor asked the social committee to identify its common purpose. A community centre could offer aid while still needing clear arrangements for staffing, safety and access.",
+        "zh": "新章程承诺社区团体共用房，却把共享设施与无条件服务混同。诺尔要求委员会定共同目的，社区中心援助仍需人员安全通行安排。"
+      },
+      {
+        "en": "A partner institute wanted to assist through an educational institution. Another consortium proposed to harness volunteers’ skills, but unpaid enthusiasm could not replace work requiring a steady income. The charter would encourage participation without implying that someone who declined lacked courage or concern for the community’s well-being.",
+        "zh": "伙伴研究所愿通过教育机构协助，联合体想用志愿者技能。但热情不能替代需稳定收入的工作，应鼓励而不说拒者缺勇气或关心。"
+      },
+      {
+        "en": "An old grant form asked applicants to describe a plan to control population. Noor placed that wording within its historical context and compared it with residents’ accounts of choice and housing. A statement about global warming concerned a different project; a reference to an economic meltdown described another period. Neither could be copied into the charter as current evidence without explanation.",
+        "zh": "旧补助表要求写人口控制方案，诺尔限定历史语境并对居民选择住房记述。全球变暖属另项目，经济崩溃属另时期，均不能无说明复制为当前证据。"
+      },
+      {
+        "en": "A franchiser offered a commercial model for the room, while a historian contributed a document about a movement to establish a nation. The ideas had different scales and purposes. Noor asked what would entitle a visitor to use a service and whether admission meant permission to enter or an entry fee. Staff would admit uncertainty where the rules were still undecided.",
+        "zh": "特许经营方提商业模式，历史学家供建国运动材料，两者尺度目的不同。诺尔问访客凭何获服务资格，入场是许可还是费用。未定规则须承认不确定。"
+      },
+      {
+        "en": "The final charter stated what the room could provide and who preferred a different arrangement. It did not make agreement compulsory. Noor’s recommendation linked a shared ideal to an accountable service: people could judge the promise only when they knew what had been funded, who would deliver it and how an unmet need could be raised.",
+        "zh": "终章程写能供什么及谁偏好不同安排，不强求同意。共同理想须连接可问责服务，明确资金、履约者和未满足需求的提出途径。"
+      }
+    ],
+    "id": "ch15-hidden-06",
+    "order": 6,
+    "level": "Advanced+ · 反证与局限",
+    "progressionStage": 4,
+    "progressionBasis": "辨析误差、反证及证据边界",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "admit",
+        "meaning": "供认，承认",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "index-headword",
+        "ipa": "/ədˈmɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "aid",
+        "meaning": "援助；帮助",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈeɪd/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "assist",
+        "meaning": "帮助，协助",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈsɪst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "encourage",
+        "meaning": "鼓励，激励；怂恿",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/ɛnˈkɝɪdʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "entitle",
+        "meaning": "给……权利（或资格）；给……题名",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ɛnˈtaɪtəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "harness",
+        "meaning": "控制，利用",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɑɹnəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "meltdown",
+        "meaning": "核反应堆的)堆芯熔毁；崩溃",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈmɛltˌdaʊn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "safety",
+        "meaning": "安全；安全场所",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈseɪfti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "well-being",
+        "meaning": "康乐，安宁",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈwɛl ˈbiɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "social",
+        "meaning": "社会的；社交的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsoʊʃəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "society",
+        "meaning": "社会；团体",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/səˈsaɪəti/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "common",
+        "meaning": "共同的；普通的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkɑmən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "communal",
+        "meaning": "公共的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/kəˈmjunəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "institute",
+        "meaning": "研究所，学院",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɪnstəˌtut/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "franchiser",
+        "meaning": "授予（他人）特许权者",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈfɹænˌtʃaɪzɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "courage",
+        "meaning": "勇气",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈkɝədʒ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "admission",
+        "meaning": "承认；入场费；准许进入",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 194,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ædˈmɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a community centre",
+        "meaning": "社区活动中心",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə kəˈmjunəti ˈsɛntɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "an educational institution",
+        "meaning": "教育机构",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈæn ˌɛdʒəˈkeɪʃənəl ˌɪnstɪˈtuʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "establish a nation",
+        "meaning": "建立国家",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ɪˈstæblɪʃ ə ˈneɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "global warming",
+        "meaning": "全球气候变暖",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈɡloʊbəl ˈwɔɹmɪŋ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "control population",
+        "meaning": "控制人口",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/kənˈtɹoʊl ˌpɑpjəˈleɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a steady income",
+        "meaning": "稳定的收入",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈstɛdi ˈɪnˌkʌm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 23
+  },
+  {
+    "chapter": 15,
+    "title": "The Crown in the Election Display",
+    "titleZh": "选举展里的王冠",
+    "story": [
+      {
+        "en": "A display about political succession placed a crown beside a modern election poster. Noor worried that proximity would imply a single route to power. A throne inherited through a clan’s tradition was not the same as an elective office. Rival clans appeared in one archive, but their dispute could not explain every later contest.",
+        "zh": "权力继承展把王冠放现代选举海报旁，易暗示同一路径。家族传统世袭王位不同于选任职位，一档敌对家族争端不能解释后来的所有竞争。"
+      },
+      {
+        "en": "The records distinguished the act of nomination from the process used to elect a representative. To nominate an ambitious candidate did not guarantee a successful result. A candidate’s ambition could shape a campaign without proving what decisions would follow. Noor asked which source established who would succeed to an office and which merely predicted it.",
+        "zh": "记录分提名与选代表流程，提名有抱负者不保证成功，野心也不证明未来政策。诺尔问何者证继任、何者仅预测。"
+      },
+      {
+        "en": "Successive accounts described the same leader as independent, loyal or a puppet. Noor identified the speakers and their purposes rather than choosing the most vivid label. A successful procession carrying a banner and a wreath could demonstrate organisation, yet it could not establish unanimous support for a reign or policy. A reference to revolution identified a change of political order, not evidence that every resident had supported it.",
+        "zh": "相继记述称同一人独立、忠诚或傀儡，诺尔标说者目的，不挑最鲜明标签。持横幅花圈的游行组织成功，不证全民支持统治或政策。革命一词指政体变动，并不证明每位居民都支持。"
+      },
+      {
+        "en": "An exhibition activity allowed visitors to vote against a fictional proposal as well as support it. The aim was to compare reasons, not recruit people into a real campaign. Participants could unite around a fair process while disagreeing about an outcome. A source’s appeal to unite closely remained distinguishable from evidence that everyone had done so.",
+        "zh": "展览活动允许反对虚构提案，目的比较理由，不招募现实运动。参与者可团结于公正程序而不同意结果，号召紧密团结也不等于已如此。"
+      },
+      {
+        "en": "The revised display separated inheritance, appointment, nomination and election. It showed how success in one stage differed from legitimacy claimed in another. Noor’s report made disagreement legible and kept the historical boundaries visible, allowing visitors to examine institutions without treating a symbolic object or a crowded image as a complete account of how authority had been obtained.",
+        "zh": "修订分世袭、任命、提名和选举，说明某阶段成功不同于另一阶段的正当性主张。符号物和拥挤照片不能独自解释权威如何获得。"
+      }
+    ],
+    "id": "ch15-hidden-07",
+    "order": 7,
+    "level": "Advanced+ · 反证与局限",
+    "progressionStage": 4,
+    "progressionBasis": "辨析误差、反证及证据边界",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "ambition",
+        "meaning": "雄心，抱负",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "index-headword",
+        "ipa": "/æˈmbɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "banner",
+        "meaning": "横幅，标语",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈbænɚ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "clan",
+        "meaning": "宗族，家族；帮派",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈklæn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "crown",
+        "meaning": "王冠",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkɹaʊn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "nominate",
+        "meaning": "提名；任命",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈnɑməneɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "课程编辑美式宽式音标；待真机试听"
+      },
+      {
+        "word": "puppet",
+        "meaning": "玩偶；傀儡",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈpʌpət/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "reign",
+        "meaning": "君主统治时期",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹeɪn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "revolution",
+        "meaning": "革命；巨大变化",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 184,
+        "sourceKind": "index-headword",
+        "ipa": "/ˌɹɛvəˈluʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "succeed",
+        "meaning": "成功",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/səkˈsid/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "succession",
+        "meaning": "连续；继承权，继位",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "index-headword",
+        "ipa": "/səkˈsɛʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "throne",
+        "meaning": "王位；（君王的）宝座",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈθɹoʊn/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unite",
+        "meaning": "（使）联合，（使）团结",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈjuˌnaɪt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "wreath",
+        "meaning": "花环，花冠；（祭奠用的）花圈",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 189,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɹiθ/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "procession",
+        "meaning": "队伍，行列；一连串",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 185,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹəˈsɛʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "elective",
+        "meaning": "选任的，由选举产生的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɪˈlɛktɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "election",
+        "meaning": "选举；当选",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɪˈlɛkʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ambitious",
+        "meaning": "有雄心的;有野心的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/æˈmbɪʃəs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "nomination",
+        "meaning": "提名；任命",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌnɑməˈneɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "successive",
+        "meaning": "连续的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/səkˈsɛsɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "success",
+        "meaning": "成功",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/səkˈsɛs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "successful",
+        "meaning": "成功的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/səkˈsɛsfəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "unite closely",
+        "meaning": "紧密团结",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 188,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈjuˌnaɪt ˈkloʊsli/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "rival clans",
+        "meaning": "敌对的家族",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈɹaɪvəl ˈklænz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "vote against",
+        "meaning": "投票反对",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 190,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈvoʊt əˈɡɛnst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 24
+  },
+  {
+    "chapter": 15,
+    "title": "The Promise That Needed an Explanation",
+    "titleZh": "需要解释的承诺",
+    "story": [
+      {
+        "en": "Before the charter was published, Noor tested its explanation with a respondent who had not joined the drafting group. The respondent understood the promise differently from its authors. A hint about future expansion had been read as an affirmative commitment. Noor asked the team to distinguish a statement of intention from a funded plan for implementation.",
+        "zh": "发布前，未参与起草的受访者把扩展暗示读成确定承诺。诺尔要求区分意图声明与有资金实施计划。"
+      },
+      {
+        "en": "An adviser could advise the team, but advice did not automatically authorise a change. A suggestion to alter the opening hours needed a responsible decision. Noor would propose a trial and explain why it was advisable rather than suggest that a confident recommendation removed every practical uncertainty.",
+        "zh": "顾问能建议不等于授权，改时段也需责任决定。诺尔提试行并说明为何可取，不将自信推荐当消除不确定。"
+      },
+      {
+        "en": "The group discussed a work ethic that valued keeping promises while remaining willing to correct a claim. An ethical process could not simply affirm a view because its author held a senior role. Clarification mattered when a small wording change could affect who expected a service. The effect needed to be checked with readers, not assumed from the writer’s intention.",
+        "zh": "职业道德包括守诺也包括愿纠主张。伦理流程不能只因职位高就肯定观点，小措辞会影响谁期待服务，须向读者核实际效果。"
+      },
+      {
+        "en": "One safety instruction told staff to call the police for every disagreement. Noor asked qualified organisers to replace the blanket wording with the appropriate response procedure. Police involvement was not a metaphor for making a discussion orderly. People should be able to follow the guidelines without guessing which instruction belonged to which situation. An ethic of careful reporting required the same standard for a pleasing claim and an unwelcome one.",
+        "zh": "一安全指令把所有争执都叫警察处理，诺尔请有资质组织者换适当程序。警察介入非整齐讨论的比喻，执行者不应猜情境。审慎报道的伦理要求对顺耳与不悦耳的主张用同一标准。"
+      },
+      {
+        "en": "The published charter retained its goals but stated conditions, responsibilities and review points. Noor recorded the unresolved questions alongside the agreed decisions. The project’s final promise was not that every consequence had been predicted; it was that people could see what had actually been agreed and had a clear route to challenge a mismatch between the words and the service.",
+        "zh": "终章程保目标，明条件责任与复审点，未答问题并列已议决定。承诺不是预测所有后果，而是让人看到实际约定，并可质疑文字与服务的不符。"
+      }
+    ],
+    "id": "ch15-hidden-08",
+    "order": 8,
+    "level": "Advanced+ · 综合判断",
+    "progressionStage": 5,
+    "progressionBasis": "在约束下形成可复核且可修订的判断",
+    "time": "20–35 min",
+    "newCoreWords": [
+      {
+        "word": "advise",
+        "meaning": "劝告；建议；通知",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/æˈdvaɪz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "affect",
+        "meaning": "影响；（感情上）打动，使悲伤",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "index-headword",
+        "ipa": "/əˈfɛkt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "claim",
+        "meaning": "声称；主张；索赔",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈkleɪm/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "ethic",
+        "meaning": "行为准则",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈɛθɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "hint",
+        "meaning": "暗示，提示",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "index-headword",
+        "ipa": "/ˈhɪnt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "police",
+        "meaning": "警察",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "index-headword",
+        "ipa": "/pəˈlis/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "respondent",
+        "meaning": "（民意测验等的）调查对象",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 191,
+        "sourceKind": "index-headword",
+        "ipa": "/ɹɪˈspɑndənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "suggest",
+        "meaning": "建议；暗示",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "index-headword",
+        "ipa": "/səˈdʒɛst/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "effect",
+        "meaning": "影响，作用",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 187,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ɪˈfekt/",
+        "ipaAccent": "en-GB",
+        "ipaSource": "课程编辑英式宽式音标；待真机试听"
+      },
+      {
+        "word": "ethical",
+        "meaning": "伦理的，道德的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈɛθɪkəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "suggestion",
+        "meaning": "建议",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/səˈdʒɛstʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "advice",
+        "meaning": "建议",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/æˈdvaɪs/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "advisable",
+        "meaning": "明智的，可取的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈdvaɪzəbəl/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "propose",
+        "meaning": "提议，建议",
+        "pos": "v.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/pɹəˈpoʊz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "affirmative",
+        "meaning": "肯定的，同意的",
+        "pos": "adj.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/əˈfɝmətɪv/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "statement",
+        "meaning": "声明，陈述",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˈsteɪtmənt/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "clarification",
+        "meaning": "净化；澄清",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌklɛɹəfəˈkeɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "implementation",
+        "meaning": "实施；执行",
+        "pos": "n.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "explicit-derivative",
+        "ipa": "/ˌɪmpləmɛnˈteɪʃən/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "call the police",
+        "meaning": "叫警察",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 186,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈkɔl ðə pəˈlis/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "follow the guidelines",
+        "meaning": "遵循指导方针",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ˈfɑloʊ ðə ˈɡaɪdˌlaɪnz/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "a work ethic",
+        "meaning": "职业道德观",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 192,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/ə ˈwɝk ˈɛθɪk/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      },
+      {
+        "word": "affirm a view",
+        "meaning": "证实某个观点",
+        "pos": "phr.",
+        "source": "雅思词汇真经·Chapter 15",
+        "sourcePage": 193,
+        "sourceKind": "illustration-or-collocation-candidate",
+        "ipa": "/əˈfɝm ə ˈvju/",
+        "ipaAccent": "en-US",
+        "ipaSource": "CMU Pronouncing Dictionary · broad ARPAbet mapping"
+      }
+    ],
+    "reviewWords": [],
+    "publicationStatus": "content-reviewed-device-acceptance-pending",
+    "quizCount": 22
   }
 ];
  window.IELTS_QUEST_HIDDEN_SUPPLEMENTS=extra;

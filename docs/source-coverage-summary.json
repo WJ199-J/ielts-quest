@@ -1,12 +1,12 @@
 {
   "summary": {
-    "publishedArticles": 202,
+    "publishedArticles": 230,
     "indexEntries": 3673,
-    "indexCovered": 2184,
-    "indexMissing": 1489,
-    "reviewedSupplementary": 570,
-    "reviewedSupplementaryCovered": 570,
-    "pendingSourceCandidates": 1137,
+    "indexCovered": 2633,
+    "indexMissing": 1040,
+    "reviewedSupplementary": 854,
+    "reviewedSupplementaryCovered": 854,
+    "pendingSourceCandidates": 851,
     "pendingSourceHeadings": 38,
     "fullBookComplete": false
   },
@@ -105,47 +105,47 @@
     {
       "chapter": 11,
       "indexTerms": 113,
-      "indexCovered": 41,
-      "indexMissing": 72,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 31
+      "indexCovered": 113,
+      "indexMissing": 0,
+      "reviewedNotes": 31,
+      "reviewedNotesCovered": 31,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 12,
       "indexTerms": 173,
-      "indexCovered": 51,
-      "indexMissing": 122,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 36
+      "indexCovered": 173,
+      "indexMissing": 0,
+      "reviewedNotes": 35,
+      "reviewedNotesCovered": 35,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 13,
       "indexTerms": 134,
-      "indexCovered": 58,
-      "indexMissing": 76,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 50
+      "indexCovered": 134,
+      "indexMissing": 0,
+      "reviewedNotes": 49,
+      "reviewedNotesCovered": 49,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 14,
       "indexTerms": 134,
-      "indexCovered": 52,
-      "indexMissing": 82,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 41
+      "indexCovered": 134,
+      "indexMissing": 0,
+      "reviewedNotes": 41,
+      "reviewedNotesCovered": 41,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 15,
       "indexTerms": 149,
-      "indexCovered": 52,
-      "indexMissing": 97,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 128
+      "indexCovered": 149,
+      "indexMissing": 0,
+      "reviewedNotes": 128,
+      "reviewedNotesCovered": 128,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 16,

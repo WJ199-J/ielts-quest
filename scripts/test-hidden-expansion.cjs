@@ -12,5 +12,5 @@ for(let ch=3;ch<=10;ch++){
 }
 const report=JSON.parse(zlib.gunzipSync(fs.readFileSync('docs/source-coverage-current.json.gz')));
 for(let ch=3;ch<=10;ch++){const chapter=report.chapters.find(c=>c.chapter===ch);assert.equal(chapter.indexMissing,0);assert.equal(chapter.reviewedNotes,chapter.reviewedNotesCovered);assert.equal(chapter.pendingSourceReview,0);}
-assert.equal(report.summary.fullBookComplete,false);assert.equal(report.summary.indexCovered,2184);assert.equal(report.summary.indexMissing,1489);
+assert.equal(report.summary.fullBookComplete,false);assert.equal(report.summary.indexCovered,2633);assert.equal(report.summary.indexMissing,1040);
 console.log('PASS 48 connected bilingual stories/1316 targets; 8 chapter coverage partitions; real maskable fields incl derivatives/phrases/trademark; ordered stages following base Mission 6; honest whole-book gate.');

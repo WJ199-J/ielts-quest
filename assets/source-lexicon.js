@@ -19,6 +19,10 @@
   const rows=records(item,chapter),seen=new Set(),unique=rows.filter(r=>{const k=r.chapter+':'+r.sourcePage+':'+r.meaning;if(seen.has(k))return false;seen.add(k);return true;});
   return {sourceBacked:!!unique.length,rows:unique,contextMeaning:item.meaning||'',text:unique.length?unique.map(r=>`${r.meaning}\n（词书 Chapter ${r.chapter}，第${r.sourcePage}页${r.sourceHeadword?'，词头 '+r.sourceHeadword:''}）${r.editorialNote?'\n'+r.editorialNote:''}`).join('\n\n'):`课程补充释义（非词书独立词条）\n${item.meaning||'暂无补充释义'}`};
  }
+ function pos(item,chapter){
+  const labels=[...new Set(records(item,chapter).flatMap(r=>r.meaning.match(/(?:adj|adv|vt|vi|prep|pron|conj|interj|n|v)\./gi)||[]))];
+  return labels.length?labels.join('/'):(item.pos||'');
+ }
  function text(item,chapter){return describe(item,chapter).text;}
- window.IELTS_QUEST_LEXICON=Object.freeze({records,describe,text});
+ window.IELTS_QUEST_LEXICON=Object.freeze({records,describe,text,pos});
 })();

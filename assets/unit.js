@@ -121,7 +121,7 @@
     $('nextStory').textContent=index+1>=articles.length?'本章隐藏文章已到最后一篇':'阅读下一篇';
     $('storyBody').querySelectorAll('.story-word').forEach(b=>b.onclick=()=>{
       const item=a.newCoreWords.find(w=>w.word===b.dataset.word);feedbackWord=item;
-      $('wordDetail').innerHTML=`<b>${escape(item.word)}</b><small>${escape(item.ipa)} · ${item.ipaAccent==='en-US'?'美式':'英式'} · ${escape(item.pos)}</small><p class="source-definition">${escape(window.IELTS_QUEST_LEXICON?.text(item,chapter)||item.meaning)}</p><p>本篇用法：${escape(item.meaning)}</p>${item.editorialNote?`<small>${escape(item.editorialNote)}</small>`:""}<small>原书第${item.sourcePage}页</small> <button id="speakWord" type="button">听发音</button>`;
+      $('wordDetail').innerHTML=`<b>${escape(item.word)}</b><small>${escape(item.ipa)} · ${item.ipaAccent==='en-US'?'美式':'英式'} · ${escape(window.IELTS_QUEST_LEXICON?.pos(item,chapter)||item.pos)}</small><p class="source-definition">${escape(window.IELTS_QUEST_LEXICON?.text(item,chapter)||item.meaning)}</p><p>本篇用法：${escape(item.meaning)}</p>${item.editorialNote?`<small>${escape(item.editorialNote)}</small>`:""}<small>原书第${item.sourcePage}页</small> <button id="speakWord" type="button">听发音</button>`;
       $('speakWord').onclick=()=>speak(item.word,item.ipaAccent);
     });
     $('storyBody').querySelectorAll('.story-input').forEach(input=>input.oninput=()=>{

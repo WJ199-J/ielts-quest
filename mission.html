@@ -787,7 +787,7 @@
   <script src="assets/cloud-progress.js?v=20261123-1"></script>
   <script src="data/source-lexicon.js?v=20261212-3"></script>
   <script src="assets/vocabulary-pattern.js?v=20261112-1"></script>
-  <script src="assets/source-lexicon.js?v=20261212-2"></script>
+  <script src="assets/source-lexicon.js?v=20261212-4"></script>
   <script src="assets/hidden-course.js?v=20261203-2"></script>
   <script src="assets/quiz-session.js?v=20261124-7"></script>
 
@@ -1421,7 +1421,7 @@
       const dictionaryLink = document.getElementById("dictionaryPronunciation");
       dictionaryLink.classList.toggle("hidden", !lexicalInfo?.pronunciationUrl);
       if (lexicalInfo?.pronunciationUrl) dictionaryLink.href = lexicalInfo.pronunciationUrl;
-      document.getElementById("selectedLexical").textContent = [lexicalInfo?.pos, ...(lexicalInfo?.collocations || [])].filter(Boolean).join(" · ");
+      document.getElementById("selectedLexical").textContent = [window.IELTS_QUEST_LEXICON?.pos(lexicalInfo||{word},currentMission.chapter) || lexicalInfo?.pos, ...(lexicalInfo?.collocations || [])].filter(Boolean).join(" · ");
 
       document.getElementById(
         "wordType"
@@ -1454,7 +1454,7 @@
           const word = document.createElement("strong");
           word.textContent = info.word;
           const detail = document.createElement("small");
-          detail.textContent = `${info.ipa || "音标待补"}${info.ipaAccent === "en-US" ? "（美式）" : ""} · ${info.pos || "词性待补"} · ${info.type === "review" ? "Review" : "New"}`;
+          detail.textContent = `${info.ipa || "音标待补"}${info.ipaAccent === "en-US" ? "（美式）" : ""} · ${window.IELTS_QUEST_LEXICON?.pos(info,currentMission.chapter) || info.pos || ""} · ${info.type === "review" ? "Review" : "New"}`;
           const meaning = document.createElement("small");
           meaning.textContent = window.IELTS_QUEST_LEXICON?.text(info,currentMission.chapter) || info.meaning || "释义待补";
           button.append(word, detail, meaning);

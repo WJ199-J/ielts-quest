@@ -1,34 +1,34 @@
 {
   "summary": {
-    "publishedArticles": 299,
+    "publishedArticles": 309,
     "indexEntries": 3673,
     "indexCovered": 3673,
     "indexMissing": 0,
-    "reviewedSupplementary": 1573,
-    "reviewedSupplementaryCovered": 1573,
-    "pendingSourceCandidates": 115,
-    "pendingSourceHeadings": 38,
-    "fullBookComplete": false
+    "reviewedSupplementary": 1683,
+    "reviewedSupplementaryCovered": 1683,
+    "pendingSourceCandidates": 0,
+    "pendingSourceHeadings": 0,
+    "fullBookComplete": true
   },
-  "scope": "原书索引词头＋正文明确学习词/派生词；图示及搭配候选仍需复核。覆盖为已配置学习目标的词形对照，不等于所有词义与发音已人工验收。",
+  "scope": "原书章节索引词与正文中经确认的记忆词、派生词和搭配；词卡和正文中未配置为学习目标的提及不计覆盖。排除词性 OCR 碎片；保留罕见原书用语及其编辑说明。覆盖完成不代表所有词义、音频或用户终验均完成。",
   "chapters": [
     {
       "chapter": 1,
       "indexTerms": 241,
       "indexCovered": 241,
       "indexMissing": 0,
-      "reviewedNotes": 0,
-      "reviewedNotesCovered": 0,
-      "pendingSourceReview": 108
+      "reviewedNotes": 103,
+      "reviewedNotesCovered": 103,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 2,
       "indexTerms": 130,
       "indexCovered": 130,
       "indexMissing": 0,
-      "reviewedNotes": 53,
-      "reviewedNotesCovered": 53,
-      "pendingSourceReview": 7
+      "reviewedNotes": 60,
+      "reviewedNotesCovered": 60,
+      "pendingSourceReview": 0
     },
     {
       "chapter": 3,

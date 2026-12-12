@@ -1,0 +1,2457 @@
+{
+  "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+  "reviewDate": "2026-12-12",
+  "method": "逐项核对原书图像、正文位置与公开页面实际学习目标；非词卡或单纯提及。",
+  "candidates": [
+    {
+      "chapter": 1,
+      "sourcePage": 2,
+      "original": "horizontal",
+      "word": "horizontal",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 1",
+      "pdfPage": 13,
+      "sourceColumnCrop": [
+        257.95001220703125,
+        432.23895263671875,
+        515.9000244140625,
+        484.23870849609375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 2,
+      "original": "disastrous",
+      "word": "disastrous",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 2",
+      "pdfPage": 13,
+      "sourceColumnCrop": [
+        257.95001220703125,
+        600.6990966796875,
+        515.9000244140625,
+        651.9771118164062
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "endangered",
+      "word": "endangered",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 3",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        0.0,
+        372.6390075683594,
+        257.125,
+        424.6387634277344
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "destroy",
+      "word": "destroy",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 4",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        0.0,
+        539.6834106445312,
+        257.125,
+        591.8836669921875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "magnetic",
+      "word": "magnetic",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 5",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        257.125,
+        541.1876831054688,
+        514.25,
+        592.4160766601562
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 4,
+      "original": "eruption",
+      "word": "eruption",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 6",
+      "pdfPage": 15,
+      "sourceColumnCrop": [
+        258.29998779296875,
+        609.8829345703125,
+        516.5999755859375,
+        662.0838012695312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 5,
+      "original": "misty",
+      "word": "misty",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 7",
+      "pdfPage": 16,
+      "sourceColumnCrop": [
+        257.04998779296875,
+        14.29861068725586,
+        514.0999755859375,
+        65.71609497070312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 5,
+      "original": "thermodynamics",
+      "word": "thermodynamics",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 8",
+      "pdfPage": 16,
+      "sourceColumnCrop": [
+        0.0,
+        323.2234191894531,
+        257.04998779296875,
+        376.7250061035156
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 5,
+      "original": "smoggy",
+      "word": "smoggy",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-01.png / crop 9",
+      "pdfPage": 16,
+      "sourceColumnCrop": [
+        0.0,
+        442.6955261230469,
+        257.04998779296875,
+        496.2974548339844
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 5,
+      "original": "quake",
+      "word": "quake",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 10",
+      "pdfPage": 16,
+      "sourceColumnCrop": [
+        257.04998779296875,
+        588.170166015625,
+        514.0999755859375,
+        639.8720703125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 6,
+      "original": "continental",
+      "word": "continental",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 11",
+      "pdfPage": 17,
+      "sourceColumnCrop": [
+        0.0,
+        382.6004638671875,
+        258.20001220703125,
+        434.52105712890625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "global",
+      "word": "global",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 12",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        0.0,
+        248.99551391601562,
+        256.6000061035156,
+        302.5974426269531
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "hemispheric",
+      "word": "hemispheric",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 13",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        0.0,
+        346.54913330078125,
+        256.6000061035156,
+        397.8271789550781
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "equal",
+      "word": "equal",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 14",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        0.0,
+        453.2889709472656,
+        256.6000061035156,
+        505.2887268066406
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "deterioration",
+      "word": "deterioration",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 15",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        256.6000061035156,
+        298.4049072265625,
+        513.2000122070312,
+        350.7062683105469
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "gravity",
+      "word": "gravity",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 16",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        256.6000061035156,
+        357.57952880859375,
+        513.2000122070312,
+        410.87994384765625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "degradation",
+      "word": "degradation",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 17",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        256.6000061035156,
+        453.9549255371094,
+        513.2000122070312,
+        506.25628662109375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "erosion",
+      "word": "erosion",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-02.png / crop 18",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        256.6000061035156,
+        621.5889892578125,
+        513.2000122070312,
+        673.5887451171875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 8,
+      "original": "navigator",
+      "word": "navigator",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 19",
+      "pdfPage": 19,
+      "sourceColumnCrop": [
+        0.0,
+        487.0118103027344,
+        257.125,
+        540.4494323730469
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 8,
+      "original": "tidal",
+      "word": "tidal",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 20",
+      "pdfPage": 19,
+      "sourceColumnCrop": [
+        257.125,
+        200.93899536132812,
+        514.25,
+        252.9387664794922
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 9,
+      "original": "resource",
+      "word": "resource",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 21",
+      "pdfPage": 20,
+      "sourceColumnCrop": [
+        0.0,
+        39.51497268676758,
+        257.57501220703125,
+        91.22354888916016
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 9,
+      "original": "shallow-hearted",
+      "word": "shallow-hearted",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 22",
+      "pdfPage": 20,
+      "sourceColumnCrop": [
+        0.0,
+        99.48786163330078,
+        257.57501220703125,
+        151.16696166992188
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 9,
+      "original": "unparalleled",
+      "word": "unparalleled",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 23",
+      "pdfPage": 20,
+      "sourceColumnCrop": [
+        257.57501220703125,
+        159.3878936767578,
+        515.1500244140625,
+        211.06698608398438
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 9,
+      "original": "smoothly",
+      "word": "smoothly",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 24",
+      "pdfPage": 20,
+      "sourceColumnCrop": [
+        0.0,
+        326.2729797363281,
+        257.57501220703125,
+        377.71356201171875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 9,
+      "original": "roughly",
+      "word": "roughly",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 25",
+      "pdfPage": 20,
+      "sourceColumnCrop": [
+        0.0,
+        397.9229736328125,
+        257.57501220703125,
+        449.3635559082031
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "meteorological",
+      "word": "meteorological",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 26",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        0.0,
+        59.88782501220703,
+        258.0249938964844,
+        111.56692504882812
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "heat",
+      "word": "heat",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-03.png / crop 27",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        0.0,
+        227.44248962402344,
+        258.0249938964844,
+        279.37327575683594
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "warmth",
+      "word": "warmth",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 28",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        0.0,
+        428.6611633300781,
+        258.0249938964844,
+        482.8337707519531
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "tropical",
+      "word": "tropical",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 29",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        0.0,
+        562.8004150390625,
+        258.0249938964844,
+        614.7210083007812
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "moisture",
+      "word": "moisture",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 30",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        323.1878356933594,
+        516.0499877929688,
+        374.866943359375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "dampness",
+      "word": "dampness",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 31",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        394.83782958984375,
+        516.0499877929688,
+        446.5169372558594
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "humidity",
+      "word": "humidity",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 32",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        490.787841796875,
+        516.0499877929688,
+        542.4669799804688
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "snow",
+      "word": "snow",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 33",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        586.45068359375,
+        516.0499877929688,
+        638.2420654296875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "frosty",
+      "word": "frosty",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 34",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        0.0,
+        38.653076171875,
+        256.3999938964844,
+        89.85090637207031
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "chilly",
+      "word": "chilly",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 35",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        0.0,
+        418.8082275390625,
+        256.3999938964844,
+        471.87420654296875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "freezer",
+      "word": "freezer",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-04.png / crop 36",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        0.0,
+        501.9970703125,
+        256.3999938964844,
+        556.0320434570312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "freezing",
+      "word": "freezing",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 37",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        0.0,
+        501.9970703125,
+        256.3999938964844,
+        556.0320434570312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "thunderstorm",
+      "word": "thunderstorm",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 38",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        256.3999938964844,
+        251.46902465820312,
+        512.7999877929688,
+        306.0714416503906
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "lighten",
+      "word": "lighten",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 39",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        256.3999938964844,
+        324.786376953125,
+        512.7999877929688,
+        377.40093994140625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "lighter",
+      "word": "lighter",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 40",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        256.3999938964844,
+        324.786376953125,
+        512.7999877929688,
+        377.40093994140625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "lightly",
+      "word": "lightly",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 41",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        256.3999938964844,
+        338.14495849609375,
+        512.7999877929688,
+        388.9129943847656
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "storm",
+      "word": "storm",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 42",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        256.3999938964844,
+        407.92254638671875,
+        512.7999877929688,
+        461.4799499511719
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 12,
+      "original": "Fahrenheit",
+      "word": "Fahrenheit",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 43",
+      "pdfPage": 23,
+      "sourceColumnCrop": [
+        0.0,
+        214.4878387451172,
+        256.7749938964844,
+        266.16693115234375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 12,
+      "original": "mountainous",
+      "word": "mountainous",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 44",
+      "pdfPage": 23,
+      "sourceColumnCrop": [
+        0.0,
+        609.9729614257812,
+        256.7749938964844,
+        661.41357421875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 13,
+      "original": "evitable",
+      "word": "evitable",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-05.png / crop 45",
+      "pdfPage": 24,
+      "sourceColumnCrop": [
+        0.0,
+        576.3890380859375,
+        257.125,
+        628.3887939453125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 13,
+      "original": "regularly",
+      "word": "regularly",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 46",
+      "pdfPage": 24,
+      "sourceColumnCrop": [
+        257.125,
+        123.0662841796875,
+        514.25,
+        174.4396514892578
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 13,
+      "original": "appropriate",
+      "word": "appropriate",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 47",
+      "pdfPage": 24,
+      "sourceColumnCrop": [
+        257.125,
+        195.04861450195312,
+        514.25,
+        246.46609497070312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 13,
+      "original": "mud",
+      "word": "mud",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 48",
+      "pdfPage": 24,
+      "sourceColumnCrop": [
+        257.125,
+        469.28900146484375,
+        514.25,
+        521.2887573242188
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 13,
+      "original": "dirty",
+      "word": "dirty",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 49",
+      "pdfPage": 24,
+      "sourceColumnCrop": [
+        257.125,
+        601.4491577148438,
+        514.25,
+        652.7271728515625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "suburban",
+      "word": "suburban",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 50",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        0.0,
+        144.08790588378906,
+        257.29998779296875,
+        195.76699829101562
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "distance",
+      "word": "distance",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 51",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        0.0,
+        431.73785400390625,
+        257.29998779296875,
+        483.4169616699219
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "poisonous",
+      "word": "poisonous",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 52",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        0.0,
+        588.0709228515625,
+        257.29998779296875,
+        639.1920776367188
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "pollute",
+      "word": "pollute",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 53",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        257.29998779296875,
+        287.920166015625,
+        514.5999755859375,
+        339.6220703125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "contamination",
+      "word": "contamination",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-06.png / crop 54",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        257.29998779296875,
+        431.10491943359375,
+        514.5999755859375,
+        483.4062805175781
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "geological",
+      "word": "geological",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 55",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        257.29998779296875,
+        563.3017578125,
+        514.5999755859375,
+        615.0169677734375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 15,
+      "original": "magnificence",
+      "word": "magnificence",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 56",
+      "pdfPage": 26,
+      "sourceColumnCrop": [
+        254.875,
+        251.587890625,
+        509.75,
+        303.2669982910156
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 15,
+      "original": "interested",
+      "word": "interested",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 57",
+      "pdfPage": 26,
+      "sourceColumnCrop": [
+        254.875,
+        395.38787841796875,
+        509.75,
+        447.0669860839844
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 15,
+      "original": "drama",
+      "word": "drama",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 58",
+      "pdfPage": 26,
+      "sourceColumnCrop": [
+        254.875,
+        466.5549621582031,
+        509.75,
+        518.8563232421875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 15,
+      "original": "wild",
+      "word": "wild",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 59",
+      "pdfPage": 26,
+      "sourceColumnCrop": [
+        254.875,
+        574.4878540039062,
+        509.75,
+        626.1669921875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 16,
+      "original": "desertification",
+      "word": "desertification",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 60",
+      "pdfPage": 27,
+      "sourceColumnCrop": [
+        0.0,
+        32.83289337158203,
+        255.6999969482422,
+        85.03378295898438
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 16,
+      "original": "deforestation",
+      "word": "deforestation",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 61",
+      "pdfPage": 27,
+      "sourceColumnCrop": [
+        0.0,
+        140.63287353515625,
+        255.6999969482422,
+        192.83377075195312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "shady",
+      "word": "shady",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 62",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        0.0,
+        179.4362030029297,
+        255.5,
+        230.79534912109375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "evaporation",
+      "word": "evaporation",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-07.png / crop 63",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        0.0,
+        406.13897705078125,
+        255.5,
+        458.13873291015625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "circulation",
+      "word": "circulation",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 64",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        0.0,
+        489.25,
+        255.5,
+        541.7509460449219
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "precipitation",
+      "word": "precipitation",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 65",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        0.0,
+        561.700439453125,
+        255.5,
+        613.6210327148438
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "springtime",
+      "word": "springtime",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 66",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        255.5,
+        382.787841796875,
+        511.0,
+        434.4669494628906
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "drainage",
+      "word": "drainage",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 67",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        255.5,
+        574.0390014648438,
+        511.0,
+        626.0387573242188
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 18,
+      "original": "density",
+      "word": "density",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 68",
+      "pdfPage": 29,
+      "sourceColumnCrop": [
+        0.0,
+        453.4734191894531,
+        256.32501220703125,
+        505.23553466796875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 18,
+      "original": "intense",
+      "word": "intense",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 69",
+      "pdfPage": 29,
+      "sourceColumnCrop": [
+        0.0,
+        525.4362182617188,
+        256.32501220703125,
+        576.7953491210938
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 18,
+      "original": "intensively",
+      "word": "intensively",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 70",
+      "pdfPage": 29,
+      "sourceColumnCrop": [
+        0.0,
+        609.4793090820312,
+        256.32501220703125,
+        660.589599609375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 18,
+      "original": "environmental",
+      "word": "environmental",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 71",
+      "pdfPage": 29,
+      "sourceColumnCrop": [
+        256.32501220703125,
+        464.9889831542969,
+        512.6500244140625,
+        516.9887390136719
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 19,
+      "original": "situate",
+      "word": "situate",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-08.png / crop 72",
+      "pdfPage": 30,
+      "sourceColumnCrop": [
+        0.0,
+        71.72016906738281,
+        256.1499938964844,
+        123.42206573486328
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 19,
+      "original": "naturally",
+      "word": "naturally",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 73",
+      "pdfPage": 30,
+      "sourceColumnCrop": [
+        0.0,
+        250.87298583984375,
+        256.1499938964844,
+        302.3135681152344
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 2,
+      "original": "a line of longitude",
+      "word": "a line of longitude",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 74",
+      "pdfPage": 13,
+      "sourceColumnCrop": [
+        257.95001220703125,
+        288.4504089355469,
+        515.9000244140625,
+        340.3710021972656
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 2,
+      "original": "high latitudes",
+      "word": "high latitudes",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 75",
+      "pdfPage": 13,
+      "sourceColumnCrop": [
+        257.95001220703125,
+        360.3889465332031,
+        515.9000244140625,
+        412.3887023925781
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "cause a calamity",
+      "word": "cause a calamity",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 76",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        0.0,
+        276.8890075683594,
+        257.125,
+        328.8887634277344
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "the greenhouse effect",
+      "word": "the greenhouse effect",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 77",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        257.125,
+        98.37300109863281,
+        514.25,
+        149.8135757446289
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "a greenhouse gas",
+      "word": "a greenhouse gas",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 78",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        257.125,
+        110.28791046142578,
+        514.25,
+        161.96701049804688
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "a natural phenomenon",
+      "word": "a natural phenomenon",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 79",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        257.125,
+        361.829345703125,
+        514.25,
+        412.93963623046875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 3,
+      "original": "a social phenomenon",
+      "word": "a social phenomenon",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 80",
+      "pdfPage": 14,
+      "sourceColumnCrop": [
+        257.125,
+        374.2222595214844,
+        514.25,
+        424.6330261230469
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 4,
+      "original": "bite on granite",
+      "word": "bite on granite",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-09.png / crop 81",
+      "pdfPage": 15,
+      "sourceColumnCrop": [
+        0.0,
+        466.837890625,
+        258.29998779296875,
+        518.5169982910156
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 4,
+      "original": "monsoon season",
+      "word": "monsoon season",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 82",
+      "pdfPage": 15,
+      "sourceColumnCrop": [
+        258.29998779296875,
+        58.173431396484375,
+        516.5999755859375,
+        109.935546875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 6,
+      "original": "a seismic wave",
+      "word": "a seismic wave",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 83",
+      "pdfPage": 17,
+      "sourceColumnCrop": [
+        0.0,
+        82.88788604736328,
+        258.20001220703125,
+        134.56698608398438
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 6,
+      "original": "a terrain feature",
+      "word": "a terrain feature",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 84",
+      "pdfPage": 17,
+      "sourceColumnCrop": [
+        0.0,
+        227.07301330566406,
+        258.20001220703125,
+        278.5135803222656
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 6,
+      "original": "explore a cave",
+      "word": "explore a cave",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 85",
+      "pdfPage": 17,
+      "sourceColumnCrop": [
+        0.0,
+        467.02301025390625,
+        258.20001220703125,
+        518.4635925292969
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 6,
+      "original": "plateau climate",
+      "word": "plateau climate",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 86",
+      "pdfPage": 17,
+      "sourceColumnCrop": [
+        258.20001220703125,
+        454.3734436035156,
+        516.4000244140625,
+        506.13555908203125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 7,
+      "original": "the northern hemisphere i",
+      "word": "the northern hemisphere",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。删除 OCR 多出的尾字母 i。",
+      "evidence": "pending-10.png / crop 87",
+      "pdfPage": 18,
+      "sourceColumnCrop": [
+        0.0,
+        357.8049011230469,
+        256.6000061035156,
+        410.10626220703125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 8,
+      "original": "a marine product",
+      "word": "a marine product",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 88",
+      "pdfPage": 19,
+      "sourceColumnCrop": [
+        0.0,
+        392.6329040527344,
+        257.125,
+        444.83380126953125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "a moderate climate",
+      "word": "a moderate climate",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-10.png / crop 89",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        0.0,
+        335.0328674316406,
+        258.0249938964844,
+        387.2337646484375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "ai",
+      "word": "ai",
+      "decision": "rejected",
+      "reason": "原页图像核对：词性 adj. 的 OCR 碎片，不是独立学习词或搭配。",
+      "evidence": "pending-10.png / crop 90",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        0.0,
+        365.9078674316406,
+        258.0249938964844,
+        423.9263610839844
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "a damp climate",
+      "word": "a damp climate",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-11.png / crop 91",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        406.8878173828125,
+        516.0499877929688,
+        458.5669250488281
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "humid conditions",
+      "word": "humid conditions",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-11.png / crop 92",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        502.68780517578125,
+        516.0499877929688,
+        554.366943359375
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 10,
+      "original": "at",
+      "word": "at",
+      "decision": "rejected",
+      "reason": "原页图像核对：词性 adj. 的 OCR 碎片，不是独立学习词或搭配。",
+      "evidence": "pending-11.png / crop 93",
+      "pdfPage": 21,
+      "sourceColumnCrop": [
+        258.0249938964844,
+        549.365234375,
+        516.0499877929688,
+        603.2638549804688
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 11,
+      "original": "a frigid climate",
+      "word": "a frigid climate",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-11.png / crop 94",
+      "pdfPage": 22,
+      "sourceColumnCrop": [
+        0.0,
+        588.0361938476562,
+        256.3999938964844,
+        639.3953247070312
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 12,
+      "original": "in a valley",
+      "word": "in a valley",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-11.png / crop 95",
+      "pdfPage": 23,
+      "sourceColumnCrop": [
+        256.7749938964844,
+        261.8004150390625,
+        513.5499877929688,
+        313.72100830078125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 12,
+      "original": "be easily overlooked",
+      "word": "be easily overlooked",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-11.png / crop 96",
+      "pdfPage": 23,
+      "sourceColumnCrop": [
+        256.7749938964844,
+        561.7229614257812,
+        513.5499877929688,
+        613.16357421875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 12,
+      "original": "at",
+      "word": "at",
+      "decision": "rejected",
+      "reason": "原页图像核对：词性 adj. 的 OCR 碎片，不是独立学习词或搭配。",
+      "evidence": "pending-11.png / crop 97",
+      "pdfPage": 23,
+      "sourceColumnCrop": [
+        256.7749938964844,
+        620.5409545898438,
+        513.5499877929688,
+        674.3419799804688
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "at",
+      "word": "at",
+      "decision": "rejected",
+      "reason": "原页图像核对：词性 adj. 的 OCR 碎片，不是独立学习词或搭配。",
+      "evidence": "pending-11.png / crop 98",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        0.0,
+        263.4731140136719,
+        257.29998779296875,
+        316.97509765625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "ar",
+      "word": "ar",
+      "decision": "rejected",
+      "reason": "原页图像核对：词性 adj. 的 OCR 碎片，不是独立学习词或搭配。",
+      "evidence": "pending-11.png / crop 99",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        0.0,
+        478.608154296875,
+        257.29998779296875,
+        531.8072509765625
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 14,
+      "original": "contaminated water",
+      "word": "contaminated water",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 100",
+      "pdfPage": 25,
+      "sourceColumnCrop": [
+        257.29998779296875,
+        443.822998046875,
+        514.5999755859375,
+        495.2635803222656
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 16,
+      "original": "a cultural desert",
+      "word": "a cultural desert",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 101",
+      "pdfPage": 27,
+      "sourceColumnCrop": [
+        0.0,
+        45.038978576660156,
+        255.6999969482422,
+        97.03874206542969
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 16,
+      "original": "lunar calendar",
+      "word": "lunar calendar",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 102",
+      "pdfPage": 27,
+      "sourceColumnCrop": [
+        255.6999969482422,
+        33.74493408203125,
+        511.3999938964844,
+        84.51298522949219
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 16,
+      "original": "at sunrise",
+      "word": "at sunrise",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 103",
+      "pdfPage": 27,
+      "sourceColumnCrop": [
+        255.6999969482422,
+        285.2310485839844,
+        511.3999938964844,
+        336.2102355957031
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 16,
+      "original": "by dusk",
+      "word": "by dusk",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 104",
+      "pdfPage": 27,
+      "sourceColumnCrop": [
+        255.6999969482422,
+        524.4729614257812,
+        511.3999938964844,
+        575.91357421875
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "be bathed in sunshine",
+      "word": "be bathed in sunshine",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 105",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        0.0,
+        107.33289337158203,
+        255.5,
+        159.53378295898438
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 17,
+      "original": "provide shade",
+      "word": "provide shade",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 106",
+      "pdfPage": 28,
+      "sourceColumnCrop": [
+        0.0,
+        191.27296447753906,
+        255.5,
+        242.71353149414062
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 18,
+      "original": "surrounding environment",
+      "word": "surrounding environment",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 107",
+      "pdfPage": 29,
+      "sourceColumnCrop": [
+        256.32501220703125,
+        548.7504272460938,
+        512.6500244140625,
+        600.6710205078125
+      ]
+    },
+    {
+      "chapter": 1,
+      "sourcePage": 18,
+      "original": "accept a condition",
+      "word": "accept a condition",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-12.png / crop 108",
+      "pdfPage": 29,
+      "sourceColumnCrop": [
+        256.32501220703125,
+        620.9378662109375,
+        512.6500244140625,
+        672.6170043945312
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 23,
+      "original": "cultivate a creative mind",
+      "word": "cultivate a creative mind",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 109",
+      "pdfPage": 34,
+      "sourceColumnCrop": [
+        258.57501220703125,
+        517.3389892578125,
+        517.1500244140625,
+        569.3387451171875
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 24,
+      "original": "at the harvest",
+      "word": "at the harvest",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 110",
+      "pdfPage": 35,
+      "sourceColumnCrop": [
+        0.0,
+        239.3378448486328,
+        257.8500061035156,
+        291.0169372558594
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 25,
+      "original": "get sunlight",
+      "word": "get sunlight",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 111",
+      "pdfPage": 36,
+      "sourceColumnCrop": [
+        0.0,
+        87.00463104248047,
+        258.29998779296875,
+        137.82466888427734
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 26,
+      "original": "a rainforest reserve",
+      "word": "a rainforest reserve",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 112",
+      "pdfPage": 37,
+      "sourceColumnCrop": [
+        0.0,
+        502.93896484375,
+        257.95001220703125,
+        554.938720703125
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 26,
+      "original": "in the jungle",
+      "word": "in the jungle",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 113",
+      "pdfPage": 37,
+      "sourceColumnCrop": [
+        0.0,
+        575.463623046875,
+        257.95001220703125,
+        626.5941162109375
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 26,
+      "original": "extend the olive branch",
+      "word": "extend the olive branch",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 114",
+      "pdfPage": 37,
+      "sourceColumnCrop": [
+        257.95001220703125,
+        610.6878051757812,
+        515.9000244140625,
+        662.366943359375
+      ]
+    },
+    {
+      "chapter": 2,
+      "sourcePage": 30,
+      "original": "a dress pattern",
+      "word": "a dress pattern",
+      "decision": "approved",
+      "reason": "逐项对照原书图像：明确的记忆词或搭配；保留印刷页码。",
+      "evidence": "pending-13.png / crop 115",
+      "pdfPage": 41,
+      "sourceColumnCrop": [
+        0.0,
+        271.7378845214844,
+        254.875,
+        323.4169921875
+      ]
+    }
+  ],
+  "headingAnchors": [
+    {
+      "chapter": 1,
+      "word": "eclipse",
+      "sourcePage": 16,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 27,
+      "evidence": "anchors-01.png / crop 1",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        255.6999969482422,
+        386.0368957519531,
+        511.3999938964844,
+        445.83453369140625
+      ]
+    },
+    {
+      "chapter": 1,
+      "word": "northwest",
+      "sourcePage": 13,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 24,
+      "evidence": "anchors-01.png / crop 2",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        247.35687255859375,
+        257.125,
+        307.2576599121094
+      ]
+    },
+    {
+      "chapter": 1,
+      "word": "overlook",
+      "sourcePage": 12,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 23,
+      "evidence": "anchors-01.png / crop 3",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.7749938964844,
+        506.20574951171875,
+        513.5499877929688,
+        566.10791015625
+      ]
+    },
+    {
+      "chapter": 1,
+      "word": "situation",
+      "sourcePage": 19,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 30,
+      "evidence": "anchors-01.png / crop 4",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        4.786945343017578,
+        256.1499938964844,
+        64.5845832824707
+      ]
+    },
+    {
+      "chapter": 1,
+      "word": "superficial",
+      "sourcePage": 9,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 20,
+      "evidence": "anchors-01.png / crop 5",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        128.05227661132812,
+        257.57501220703125,
+        188.15219116210938
+      ]
+    },
+    {
+      "chapter": 1,
+      "word": "weather",
+      "sourcePage": 9,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 20,
+      "evidence": "anchors-01.png / crop 6",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        257.57501220703125,
+        571.1940307617188,
+        515.1500244140625,
+        630.595947265625
+      ]
+    },
+    {
+      "chapter": 2,
+      "word": "hybridisation",
+      "sourcePage": 23,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 34,
+      "evidence": "anchors-01.png / crop 7",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        282.1023864746094,
+        258.57501220703125,
+        342.2021789550781
+      ]
+    },
+    {
+      "chapter": 12,
+      "word": "cafeteria",
+      "sourcePage": 146,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 157,
+      "evidence": "anchors-01.png / crop 8",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        255.77499389648438,
+        362.12335205078125,
+        511.54998779296875,
+        422.324951171875
+      ]
+    },
+    {
+      "chapter": 13,
+      "word": "apparatus",
+      "sourcePage": 166,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 177,
+      "evidence": "anchors-01.png / crop 9",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        255.77499389648438,
+        575.1868896484375,
+        511.54998779296875,
+        634.9845581054688
+      ]
+    },
+    {
+      "chapter": 13,
+      "word": "vicinity",
+      "sourcePage": 165,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 176,
+      "evidence": "anchors-02.png / crop 10",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        313.44024658203125,
+        509.75,
+        373.0403747558594
+      ]
+    },
+    {
+      "chapter": 14,
+      "word": "aviation",
+      "sourcePage": 172,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 183,
+      "evidence": "anchors-02.png / crop 11",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        201.45242309570312,
+        254.875,
+        261.55223083496094
+      ]
+    },
+    {
+      "chapter": 14,
+      "word": "disappear",
+      "sourcePage": 177,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 188,
+      "evidence": "anchors-02.png / crop 12",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.04998779296875,
+        172.53973388671875,
+        512.0999755859375,
+        232.14047241210938
+      ]
+    },
+    {
+      "chapter": 15,
+      "word": "delegation",
+      "sourcePage": 186,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 197,
+      "evidence": "anchors-02.png / crop 13",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.2250061035156,
+        337.0024108886719,
+        512.4500122070312,
+        397.1022033691406
+      ]
+    },
+    {
+      "chapter": 15,
+      "word": "independence",
+      "sourcePage": 189,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 200,
+      "evidence": "anchors-02.png / crop 14",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        602.7369384765625,
+        509.75,
+        662.5346069335938
+      ]
+    },
+    {
+      "chapter": 15,
+      "word": "organisation",
+      "sourcePage": 187,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 198,
+      "evidence": "anchors-02.png / crop 15",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        530.0734252929688,
+        509.75,
+        590.2750244140625
+      ]
+    },
+    {
+      "chapter": 15,
+      "word": "revolution",
+      "sourcePage": 184,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 195,
+      "evidence": "anchors-02.png / crop 16",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.3999938964844,
+        539.6568603515625,
+        512.7999877929688,
+        599.5576171875
+      ]
+    },
+    {
+      "chapter": 16,
+      "word": "acquisition",
+      "sourcePage": 204,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 215,
+      "evidence": "anchors-02.png / crop 17",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        49.123382568359375,
+        254.875,
+        109.32498168945312
+      ]
+    },
+    {
+      "chapter": 16,
+      "word": "economy",
+      "sourcePage": 198,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 209,
+      "evidence": "anchors-02.png / crop 18",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        0.0,
+        256.3999938964844,
+        58.857614517211914
+      ]
+    },
+    {
+      "chapter": 16,
+      "word": "recommend",
+      "sourcePage": 209,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 220,
+      "evidence": "anchors-03.png / crop 19",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        339.70233154296875,
+        509.75,
+        399.80224609375
+      ]
+    },
+    {
+      "chapter": 17,
+      "word": "obligation",
+      "sourcePage": 215,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 226,
+      "evidence": "anchors-03.png / crop 20",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        325.15240478515625,
+        509.75,
+        385.252197265625
+      ]
+    },
+    {
+      "chapter": 18,
+      "word": "escape",
+      "sourcePage": 237,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 248,
+      "evidence": "anchors-03.png / crop 21",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.8500061035156,
+        255.1068115234375,
+        513.7000122070312,
+        315.0075988769531
+      ]
+    },
+    {
+      "chapter": 18,
+      "word": "event",
+      "sourcePage": 233,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 244,
+      "evidence": "anchors-03.png / crop 22",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        566.3402099609375,
+        509.75,
+        625.9403076171875
+      ]
+    },
+    {
+      "chapter": 19,
+      "word": "deputy",
+      "sourcePage": 248,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 259,
+      "evidence": "anchors-03.png / crop 23",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.5,
+        564.0023803710938,
+        513.0,
+        624.1021728515625
+      ]
+    },
+    {
+      "chapter": 19,
+      "word": "pioneer",
+      "sourcePage": 242,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 253,
+      "evidence": "anchors-03.png / crop 24",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        0.7897319793701172,
+        255.5,
+        60.39047813415527
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "disregard",
+      "sourcePage": 262,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 273,
+      "evidence": "anchors-03.png / crop 25",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        466.60687255859375,
+        509.75,
+        526.5076599121094
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "differentiate",
+      "sourcePage": 274,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 285,
+      "evidence": "anchors-03.png / crop 26",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        60.30579376220703,
+        509.75,
+        120.20796203613281
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "erase",
+      "sourcePage": 267,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 278,
+      "evidence": "anchors-03.png / crop 27",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        254.875,
+        555.3869018554688,
+        509.75,
+        615.1845703125
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "overshadow",
+      "sourcePage": 271,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 282,
+      "evidence": "anchors-04.png / crop 28",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        255.5,
+        578.4368896484375,
+        511.0,
+        638.2345581054688
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "recollect",
+      "sourcePage": 273,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 284,
+      "evidence": "anchors-04.png / crop 29",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        40.03973388671875,
+        254.875,
+        99.6404800415039
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "retell",
+      "sourcePage": 273,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 284,
+      "evidence": "anchors-04.png / crop 30",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        422.3524169921875,
+        254.875,
+        482.45220947265625
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "update",
+      "sourcePage": 269,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 280,
+      "evidence": "anchors-04.png / crop 31",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        255.4250030517578,
+        243.6369171142578,
+        510.8500061035156,
+        303.4345703125
+      ]
+    },
+    {
+      "chapter": 20,
+      "word": "upset",
+      "sourcePage": 262,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 273,
+      "evidence": "anchors-04.png / crop 32",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        443.240234375,
+        254.875,
+        502.8403625488281
+      ]
+    },
+    {
+      "chapter": 21,
+      "word": "awful",
+      "sourcePage": 301,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 312,
+      "evidence": "anchors-04.png / crop 33",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.5,
+        86.60240936279297,
+        513.0,
+        146.7022247314453
+      ]
+    },
+    {
+      "chapter": 21,
+      "word": "optimistic",
+      "sourcePage": 291,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 302,
+      "evidence": "anchors-04.png / crop 34",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0.0,
+        360.0522766113281,
+        255.5,
+        420.1521911621094
+      ]
+    },
+    {
+      "chapter": 21,
+      "word": "penicillin",
+      "sourcePage": 290,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 301,
+      "evidence": "penicillin.png",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        0,
+        540,
+        275,
+        620
+      ]
+    },
+    {
+      "chapter": 22,
+      "word": "everlasting",
+      "sourcePage": 310,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 321,
+      "evidence": "anchors-04.png / crop 36",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        257.3999938964844,
+        468.6733703613281,
+        514.7999877929688,
+        528.8749694824219
+      ]
+    },
+    {
+      "chapter": 22,
+      "word": "immediately",
+      "sourcePage": 309,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 320,
+      "evidence": "anchors-05.png / crop 37",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        256.3999938964844,
+        482.1369323730469,
+        512.7999877929688,
+        541.9345703125
+      ]
+    },
+    {
+      "chapter": 22,
+      "word": "intermediate",
+      "sourcePage": 310,
+      "resolution": "原书图像确认词头与印刷页码；原解析器误读音标分隔符。",
+      "pdfPage": 321,
+      "evidence": "anchors-05.png / crop 38",
+      "reviewDate": "2026-12-12",
+      "sourceSha256": "c9c404fbc58896ffaad7a2cb723e58a115de5a6a4c678192fe88036c32fafb19",
+      "sourceColumnCrop": [
+        257.3999938964844,
+        86.05686950683594,
+        514.7999877929688,
+        145.95764923095703
+      ]
+    }
+  ]
+}

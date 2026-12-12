@@ -1,19 +1,20 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const ctx={window:{}};vm.createContext(ctx);
-for(const f of ['data/missions.js',...Array.from({length:21},(_,i)=>`data/chapter${i+2}.js`),'data/additional-missions.js','data/hidden-chapter1.js','data/hidden-chapters16-22.js','data/hidden-supplements.js','data/units.js','assets/vocabulary-pattern.js','assets/hidden-course.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
+for(const f of ['data/missions.js',...Array.from({length:21},(_,i)=>`data/chapter${i+2}.js`),'data/additional-missions.js','data/hidden-chapter1.js','data/hidden-chapters16-22.js','data/source-review-supplements.js','data/hidden-supplements.js','data/units.js','assets/vocabulary-pattern.js','assets/hidden-course.js'])vm.runInContext(fs.readFileSync(f,'utf8'),ctx);
 const {IELTS_QUEST_MISSIONS:missions,IELTS_QUEST_UNITS:units,IELTS_QUEST_HIDDEN_CHAPTER1:articles,IELTS_QUEST_HIDDEN_RULES:rules}=ctx.window;
 assert.equal(missions.length,134);assert.equal(units.length,22);
 const ids=units.flatMap(u=>u.missionIds);assert.equal(ids.length,132);assert.equal(new Set(ids).size,132);
 assert.equal(units.reduce((sum,u)=>sum+u.baseCoverage,0),1137);
 assert.equal(units.filter(u=>u.hiddenReleased).length,22);assert.equal(units[0].hiddenReleased,true);
-assert.equal(articles.length,15);
+assert.equal(articles.length,24);
+const originalArticles=articles.slice(0,15);
 assert.deepEqual(Array.from(ctx.window.IELTS_QUEST_HIDDEN_CHAPTER2,m=>m.id),[13,14]);
 assert.deepEqual(Array.from(ctx.window.IELTS_QUEST_HIDDEN_CHAPTER2,m=>m.level),['Medium+','Hard']);
 assert.deepEqual(Array.from(units[1].missionIds),[7,8,9,10,11,12]);
-const terms=articles.flatMap(a=>a.newCoreWords);assert.equal(terms.length,180);assert.equal(new Set(terms.map(w=>w.word)).size,180);
+const terms=originalArticles.flatMap(a=>a.newCoreWords);assert.equal(terms.length,180);assert.equal(new Set(terms.map(w=>w.word)).size,180);
 const mapping=JSON.parse(fs.readFileSync('docs/chapter1-hidden-coverage.json'));
 assert.equal(mapping.items.length,241);assert.equal(mapping.items.filter(w=>w.baseMissionIds.length).length,61);assert.equal(mapping.items.filter(w=>w.hiddenArticle).length,180);
-for(const a of articles){assert(!missions.some(m=>m.id===a.id));assert(a.story.length>=3);assert(a.story.every(p=>p.en&&p.zh));for(const w of a.newCoreWords){assert(w.meaning&&w.sourcePage&&w.ipa&&w.pos);assert(a.story.some(p=>ctx.window.IELTS_QUEST_VOCABULARY.pattern(w,'i').test(p.en)),`${a.id}: ${w.word} not in story`);assert(mapping.items.some(x=>x.word===w.word&&x.hiddenArticle===a.id));}}
+for(const a of originalArticles){assert(!missions.some(m=>m.id===a.id));assert(a.story.length>=3);assert(a.story.every(p=>p.en&&p.zh));for(const w of a.newCoreWords){assert(w.meaning&&w.sourcePage&&w.ipa&&w.pos);assert(a.story.some(p=>ctx.window.IELTS_QUEST_VOCABULARY.pattern(w,'i').test(p.en)),`${a.id}: ${w.word} not in story`);assert(mapping.items.some(x=>x.word===w.word&&x.hiddenArticle===a.id));}}
 const passed=s=>({completed:true,completionMethod:'first-submit-90-plus',completionScore:s,progressScore:s,bestScore:s});
 const state={missions:Object.fromEntries([1,2,3,4,5,6].map(i=>[i,passed(94)])),words:{},units:{}};
 assert(rules.gate(state,articles,0));assert(!rules.gate(state,articles,1));

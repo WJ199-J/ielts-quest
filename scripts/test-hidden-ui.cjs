@@ -8,7 +8,7 @@ function setup(seed,search='?chapter=1',extra=[]){
  e.querySelectorAll=selector=>e.children.filter(x=>selector.includes('input')?x.type==='input':selector.includes('data-index')?'index'in x.dataset:x.type==='button');elements.set(id,e);return e;}
  const document={getElementById:element,documentElement:{dataset:{}},querySelectorAll:()=>[]};const window={document,addEventListener:(name,fn)=>events[name]=fn,IELTS_QUEST_SYNC:{schedule(){}}};
  const context={window,document,localStorage:{getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)},location:{search,get href(){return href},set href(v){href=v}},history:{replaceState:(_a,_b,u)=>href=String(u)},URL,URLSearchParams,console,confirm:()=>true,Date};vm.createContext(context);
- for(const file of ['data/missions.js',...Array.from({length:21},(_,i)=>`data/chapter${i+2}.js`),'data/additional-missions.js','data/hidden-chapter1.js','data/hidden-chapters16-22.js','data/source-review-supplements.js','data/hidden-supplements.js','assets/vocabulary-pattern.js','assets/quiz-session.js','assets/hidden-course.js','assets/unit.js'])vm.runInContext(fs.readFileSync(file,'utf8'),context);
+ for(const file of ['data/missions.js',...Array.from({length:21},(_,i)=>`data/chapter${i+2}.js`),'data/additional-missions.js','data/hidden-chapter1.js','data/hidden-chapters16-22.js','data/source-review-supplements.js','data/hidden-supplements.js','data/source-lexicon.js','assets/vocabulary-pattern.js','assets/source-lexicon.js','assets/quiz-session.js','assets/hidden-course.js','assets/unit.js'])vm.runInContext(fs.readFileSync(file,'utf8'),context);
  return {context,element,memory,events,record:()=>JSON.parse(memory.get('ieltsQuestV1')),href:()=>href};
 }
 const base={missions:Object.fromEntries([1,2,3,4,5,6].map(id=>[id,{bestScore:94,lastScore:94,progressScore:94,completed:true,completionScore:94,completionRuleVersion:3,completionMethod:'first-submit-90-plus',attempts:3}])),words:{beach:{seen:3}},units:{'unit-ch1':{bestScore:100,completed:true,attempts:1}}};
@@ -48,6 +48,8 @@ for(let chapter=3;chapter<=22;chapter++){
  for(let i=0;i<allCourses[chapter].length;i++){
   const article=allCourses[chapter][i],trial=setup(seed,`?chapter=${chapter}&article=${i+1}`),el=trial.element;
   assert(!el('articleShell').hidden,article.id);assert(el('articleTitle').textContent===article.title);
+  const wordButtons=el('storyBody').querySelectorAll('.story-word');
+  for(const button of wordButtons){button.onclick();const item=article.newCoreWords.find(w=>w.word===button.dataset.word),book=catalog.IELTS_QUEST_LEXICON.describe(item,chapter);for(const row of book.rows)assert(el('wordDetail').innerHTML.includes(row.meaning.replaceAll('&','&amp;').replaceAll('\"','&quot;').replaceAll("'",'&#39;').replaceAll('<','&lt;').replaceAll('>','&gt;')),article.id+'/'+item.word+' truncated sense');}
   el('startStoryQuiz').onclick();let fields=el('storyBody').querySelectorAll('.story-input');
   const words=new Set(fields.map(f=>f.dataset.word));assert.equal(words.size,article.newCoreWords.length,article.id+': obscured/overlapping target has no field');
   const wrong=article.newCoreWords[0].word;fields.forEach(f=>{f.value=f.dataset.word===wrong?'deliberately-wrong':f.dataset.word;f.oninput();});

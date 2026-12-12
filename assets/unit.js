@@ -110,7 +110,7 @@
       $('resultHeading').textContent=draft.submissions>1?'本轮纠错结果':'本轮正式结果';
       $('roundScore').textContent=`${draft.score}%`;
       $('resultMessage').textContent=`首次正式分：${draft.firstScore}% · 本轮${draft.correct}/${a.newCoreWords.length}正确。纠错不改变正式最高分、进度和测试次数。下一步由你选择。`;
-      $('answerList').innerHTML=a.newCoreWords.filter(w=>!draft.feedback?.[w.word]).map(w=>`<li>${escape(w.word)}：${escape(w.meaning)}</li>`).join('')||'<li>本轮全部答对。</li>';
+      $('answerList').innerHTML=a.newCoreWords.filter(w=>!draft.feedback?.[w.word]).map(w=>`<li>${escape(w.word)}：${escape(window.IELTS_QUEST_LEXICON?.text(w,chapter)||w.meaning)}</li>`).join('')||'<li>本轮全部答对。</li>';
     }
     const record=progress()[a.id]||{};
     $('formalBest').textContent=`${Number(record.bestScore)||0}%`;
@@ -121,7 +121,7 @@
     $('nextStory').textContent=index+1>=articles.length?'本章隐藏文章已到最后一篇':'阅读下一篇';
     $('storyBody').querySelectorAll('.story-word').forEach(b=>b.onclick=()=>{
       const item=a.newCoreWords.find(w=>w.word===b.dataset.word);feedbackWord=item;
-      $('wordDetail').innerHTML=`<b>${escape(item.word)}</b><small>${escape(item.ipa)} · ${item.ipaAccent==='en-US'?'美式':'英式'} · ${escape(item.pos)}</small><p>${escape(item.meaning)}</p><small>原书第${item.sourcePage}页</small> <button id="speakWord" type="button">听发音</button>`;
+      $('wordDetail').innerHTML=`<b>${escape(item.word)}</b><small>${escape(item.ipa)} · ${item.ipaAccent==='en-US'?'美式':'英式'} · ${escape(item.pos)}</small><p class="source-definition">${escape(window.IELTS_QUEST_LEXICON?.text(item,chapter)||item.meaning)}</p><p>本篇用法：${escape(item.meaning)}</p>${item.editorialNote?`<small>${escape(item.editorialNote)}</small>`:""}<small>原书第${item.sourcePage}页</small> <button id="speakWord" type="button">听发音</button>`;
       $('speakWord').onclick=()=>speak(item.word,item.ipaAccent);
     });
     $('storyBody').querySelectorAll('.story-input').forEach(input=>input.oninput=()=>{

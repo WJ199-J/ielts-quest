@@ -247,7 +247,11 @@
       margin-bottom: 10px;
     }
 
+    .vocabulary-item small { white-space: pre-line; }
+
     .meaning {
+      white-space: pre-line;
+      overflow-wrap: anywhere;
       font-size: 16px;
       margin-bottom: 14px;
     }
@@ -781,7 +785,9 @@
   <script src="assets/auth-config.js?v=20261105-1"></script>
   <script src="assets/auth-client.js?v=20261105-1"></script>
   <script src="assets/cloud-progress.js?v=20261123-1"></script>
+  <script src="data/source-lexicon.js?v=20261212-2"></script>
   <script src="assets/vocabulary-pattern.js?v=20261112-1"></script>
+  <script src="assets/source-lexicon.js?v=20261212-2"></script>
   <script src="assets/hidden-course.js?v=20261203-2"></script>
   <script src="assets/quiz-session.js?v=20261124-7"></script>
 
@@ -1025,6 +1031,8 @@
     function findVocabulary(wordText) {
 
       const target = wordText.toLowerCase();
+      const local = currentMission.newCoreWords.find(item => item.word.toLowerCase() === target);
+      if (local) return local;
 
       for (const mission of missions) {
 
@@ -1407,7 +1415,7 @@
 
       document.getElementById(
         "selectedMeaning"
-      ).textContent = meaning;
+      ).textContent = window.IELTS_QUEST_LEXICON?.text(findVocabulary(word) || findSupportWord(word) || {word,meaning}, currentMission.chapter) || meaning;
 
       const lexicalInfo = findVocabulary(word) || findSupportWord(word);
       const dictionaryLink = document.getElementById("dictionaryPronunciation");
@@ -1448,7 +1456,7 @@
           const detail = document.createElement("small");
           detail.textContent = `${info.ipa || "音标待补"}${info.ipaAccent === "en-US" ? "（美式）" : ""} · ${info.pos || "词性待补"} · ${info.type === "review" ? "Review" : "New"}`;
           const meaning = document.createElement("small");
-          meaning.textContent = info.meaning || "释义待补";
+          meaning.textContent = window.IELTS_QUEST_LEXICON?.text(info,currentMission.chapter) || info.meaning || "释义待补";
           button.append(word, detail, meaning);
           if (info.collocations?.length) {
             const collocations = document.createElement("small");

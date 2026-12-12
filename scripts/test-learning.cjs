@@ -19,7 +19,7 @@ const ctx = { window: { location: { search: '?id=4' }, matchMedia: () => ({ matc
   localStorage: { getItem: k => memory.get(k) ?? null, setItem: (k, v) => memory.set(k, v) },
   URLSearchParams, URL, console, Date, Set, Map };
 vm.createContext(ctx);
-for (const file of ['data/missions.js', ...Array.from({ length: 21 }, (_, i) => `data/chapter${i + 2}.js`), 'data/additional-missions.js', 'data/hidden-chapters16-22.js','data/source-review-supplements.js','data/hidden-supplements.js','data/review-vocabulary.js', 'assets/vocabulary-pattern.js', 'assets/quiz-session.js','assets/hidden-course.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), ctx);
+for (const file of ['data/missions.js', ...Array.from({ length: 21 }, (_, i) => `data/chapter${i + 2}.js`), 'data/additional-missions.js', 'data/hidden-chapters16-22.js','data/source-review-supplements.js','data/hidden-supplements.js','data/review-vocabulary.js', 'data/source-lexicon.js','assets/vocabulary-pattern.js','assets/source-lexicon.js', 'assets/quiz-session.js','assets/hidden-course.js']) vm.runInContext(fs.readFileSync(path.join(root, file), 'utf8'), ctx);
 const html = fs.readFileSync(path.join(root, 'mission.html'), 'utf8');
 const inline = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)].map(m => m[1]).find(s => s.includes('function gradeQuiz'));
 new Function(inline);
@@ -120,3 +120,11 @@ ctx.fixture = ninety;
 assert.equal(run('window.testMerge(5,fixture,{}).completed'), true, 'Keep accepted 90-plus completion');
 assert.equal(run('window.testMerge(5,fixture,{}).completionScore'), 94, 'Keep real completion score in cloud merge');
 console.log('PASS: syntax, 90-plus formal completion, real-score progress, correction isolation, attempt count, local draft, source signature, account separation, assisted attempt, inflected forms');
+
+run('showWordDetail("core", "/kɔː/", "中心", "New")');
+assert(elements.get('selectedMeaning').textContent.includes('地核'));
+assert(elements.get('selectedMeaning').textContent.includes('果核'));
+run('showWordDetail("perennial", "/pəˈreniəl/", "多年生植物", "New")');
+assert(elements.get('selectedMeaning').textContent.includes('长期的'));
+assert(elements.get('selectedMeaning').textContent.includes('持久的'));
+console.log('PASS actual Mission detail: full multi-sense and cross-chapter source definitions displayed.');

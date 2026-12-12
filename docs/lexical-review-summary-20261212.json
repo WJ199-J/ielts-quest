@@ -1,0 +1,407 @@
+{
+  "summary": {
+    "articles": 309,
+    "sourceEntries": 5356,
+    "wordAppearances": 5623,
+    "sourceBackedAppearances": 5557,
+    "nonBookSupplementaryWords": 64,
+    "missingIpa": 0,
+    "sourceOnlyLabelled": true,
+    "articleObjectsUnchanged": true
+  },
+  "chapterChecks": [
+    {
+      "chapter": 1,
+      "articles": 30,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 2,
+      "articles": 13,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 3,
+      "articles": 12,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 4,
+      "articles": 10,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 5,
+      "articles": 23,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 6,
+      "articles": 11,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 7,
+      "articles": 9,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 8,
+      "articles": 8,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 9,
+      "articles": 12,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 10,
+      "articles": 11,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 11,
+      "articles": 10,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 12,
+      "articles": 12,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 13,
+      "articles": 11,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 14,
+      "articles": 11,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 15,
+      "articles": 14,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 16,
+      "articles": 16,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 17,
+      "articles": 12,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 18,
+      "articles": 17,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 19,
+      "articles": 12,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 20,
+      "articles": 19,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 21,
+      "articles": 28,
+      "base": 6,
+      "bilingual": true
+    },
+    {
+      "chapter": 22,
+      "articles": 8,
+      "base": 6,
+      "bilingual": true
+    }
+  ],
+  "courseSupplementaryWords": [
+    {
+      "word": "formed",
+      "meaning": "形成；构成"
+    },
+    {
+      "word": "island",
+      "meaning": "岛；岛屿"
+    },
+    {
+      "word": "exact",
+      "meaning": "准确的；精确的"
+    },
+    {
+      "word": "groundwater",
+      "meaning": "地下水"
+    },
+    {
+      "word": "eventually",
+      "meaning": "最终"
+    },
+    {
+      "word": "gradually",
+      "meaning": "逐渐地"
+    },
+    {
+      "word": "continuously",
+      "meaning": "持续地；连续地"
+    },
+    {
+      "word": "meteorologist",
+      "meaning": "气象学家"
+    },
+    {
+      "word": "upstream",
+      "meaning": "向上游；上游的"
+    },
+    {
+      "word": "texture",
+      "meaning": "质地；纹理"
+    },
+    {
+      "word": "property",
+      "meaning": "性质；特性"
+    },
+    {
+      "word": "shoot",
+      "meaning": "嫩芽；新枝"
+    },
+    {
+      "word": "variety",
+      "meaning": "品种"
+    },
+    {
+      "word": "uncontrolled",
+      "meaning": "未受控制的"
+    },
+    {
+      "word": "balance",
+      "meaning": "平衡"
+    },
+    {
+      "word": "irrigation",
+      "meaning": "灌溉"
+    },
+    {
+      "word": "breeding season",
+      "meaning": "繁殖季节"
+    },
+    {
+      "word": "survival",
+      "meaning": "存活"
+    },
+    {
+      "word": "planet",
+      "meaning": "行星"
+    },
+    {
+      "word": "solar system",
+      "meaning": "太阳系"
+    },
+    {
+      "word": "satellite",
+      "meaning": "卫星"
+    },
+    {
+      "word": "constellation",
+      "meaning": "星座"
+    },
+    {
+      "word": "rocket",
+      "meaning": "火箭"
+    },
+    {
+      "word": "thrust",
+      "meaning": "推力；猛推"
+    },
+    {
+      "word": "control room",
+      "meaning": "控制室"
+    },
+    {
+      "word": "electromagnetic",
+      "meaning": "电磁的"
+    },
+    {
+      "word": "wavelength",
+      "meaning": "波长"
+    },
+    {
+      "word": "elliptical",
+      "meaning": "椭圆形的"
+    },
+    {
+      "word": "planetary",
+      "meaning": "行星的"
+    },
+    {
+      "word": "rocky",
+      "meaning": "多岩石的"
+    },
+    {
+      "word": "astronomer",
+      "meaning": "天文学家"
+    },
+    {
+      "word": "asteroid",
+      "meaning": "小行星"
+    },
+    {
+      "word": "trajectory",
+      "meaning": "轨迹；弹道"
+    },
+    {
+      "word": "meteor",
+      "meaning": "流星"
+    },
+    {
+      "word": "streak",
+      "meaning": "条纹；光迹"
+    },
+    {
+      "word": "simulation",
+      "meaning": "模拟"
+    },
+    {
+      "word": "scientific research",
+      "meaning": "科学研究"
+    },
+    {
+      "word": "panel",
+      "meaning": "评审小组"
+    },
+    {
+      "word": "dashboard",
+      "meaning": "仪表板"
+    },
+    {
+      "word": "reliability",
+      "meaning": "可靠性"
+    },
+    {
+      "word": "curator",
+      "meaning": "策展人"
+    },
+    {
+      "word": "findings",
+      "meaning": "研究结果"
+    },
+    {
+      "word": "broadcast",
+      "meaning": "广播；播送"
+    },
+    {
+      "word": "shuttlecock",
+      "meaning": "羽毛球"
+    },
+    {
+      "word": "budget",
+      "meaning": "预算"
+    },
+    {
+      "word": "cardboard",
+      "meaning": "硬纸板"
+    },
+    {
+      "word": "workshop",
+      "meaning": "工作室"
+    },
+    {
+      "word": "gemstone",
+      "meaning": "宝石"
+    },
+    {
+      "word": "durability",
+      "meaning": "耐用性"
+    },
+    {
+      "word": "embroidery",
+      "meaning": "刺绣"
+    },
+    {
+      "word": "craftsmanship",
+      "meaning": "工艺"
+    },
+    {
+      "word": "nutritious",
+      "meaning": "有营养的"
+    },
+    {
+      "word": "pod",
+      "meaning": "豆荚"
+    },
+    {
+      "word": "balanced",
+      "meaning": "均衡的"
+    },
+    {
+      "word": "transport",
+      "meaning": "运输"
+    },
+    {
+      "word": "business",
+      "meaning": "商业"
+    },
+    {
+      "word": "army",
+      "meaning": "军队"
+    },
+    {
+      "word": "war",
+      "meaning": "战争"
+    },
+    {
+      "word": "danger",
+      "meaning": "危险"
+    },
+    {
+      "word": "heart",
+      "meaning": "心脏"
+    },
+    {
+      "word": "health",
+      "meaning": "健康"
+    },
+    {
+      "word": "sleep",
+      "meaning": "睡眠"
+    },
+    {
+      "word": "healthy",
+      "meaning": "健康的"
+    },
+    {
+      "word": "date",
+      "meaning": "日期"
+    }
+  ],
+  "scope": "源词书完整释义展示、语境释义分离、跨章节同词义项保留、课程结构/双语/音标元数据/评分与草稿稳定性检查。不是宣称所有故事经独立逐句语义评审或真机音频验收。",
+  "sourceDefinitions": 5356,
+  "exceptionTranscriptions": 133
+}
